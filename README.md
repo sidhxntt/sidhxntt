@@ -103,11 +103,11 @@ So, don't wait up—because I'm on my way.
 ### 📡 Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#128](https://github.com/sidhxntt/rudder/pull/128) in [sidhxntt/rudder](https://github.com/sidhxntt/rudder)
-2. 💪 Opened PR [#128](https://github.com/sidhxntt/rudder/pull/128) in [sidhxntt/rudder](https://github.com/sidhxntt/rudder)
-3. 🎉 Merged PR [#70](https://github.com/sidhxntt/Praxis/pull/70) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-4. ❌ Closed PR [#42](https://github.com/sidhxntt/Praxis/pull/42) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-5. ❌ Closed PR [#52](https://github.com/sidhxntt/Praxis/pull/52) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+1. 🗣 Commented on [#15](https://github.com/sidhxntt/Veya-Money/pull/15#issuecomment-7843101278) in [sidhxntt/Veya-Money](https://github.com/sidhxntt/Veya-Money)
+2. 🗣 Commented on [#12](https://github.com/sidhxntt/Veya-Money/pull/12#issuecomment-7843100502) in [sidhxntt/Veya-Money](https://github.com/sidhxntt/Veya-Money)
+3. 🗣 Commented on [#11](https://github.com/sidhxntt/Veya-Money/pull/11#issuecomment-7843099820) in [sidhxntt/Veya-Money](https://github.com/sidhxntt/Veya-Money)
+4. 🗣 Commented on [#10](https://github.com/sidhxntt/Veya-Money/pull/10#issuecomment-7843099004) in [sidhxntt/Veya-Money](https://github.com/sidhxntt/Veya-Money)
+5. 🗣 Commented on [#9](https://github.com/sidhxntt/Veya-Money/pull/9#issuecomment-7843098216) in [sidhxntt/Veya-Money](https://github.com/sidhxntt/Veya-Money)
 <!--END_SECTION:activity-->
 
 </td>
