@@ -103,11 +103,11 @@ So, don't wait up—because I'm on my way.
 ### 📡 Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#167](https://github.com/sidhxntt/Praxis/pull/167) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-2. 💪 Opened PR [#167](https://github.com/sidhxntt/Praxis/pull/167) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-3. 🎉 Merged PR [#166](https://github.com/sidhxntt/Praxis/pull/166) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-4. 💪 Opened PR [#166](https://github.com/sidhxntt/Praxis/pull/166) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-5. 🎉 Merged PR [#165](https://github.com/sidhxntt/Praxis/pull/165) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+1. 💪 Opened PR [#169](https://github.com/sidhxntt/Praxis/pull/169) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+2. 🎉 Merged PR [#168](https://github.com/sidhxntt/Praxis/pull/168) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+3. 💪 Opened PR [#168](https://github.com/sidhxntt/Praxis/pull/168) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+4. 🎉 Merged PR [#167](https://github.com/sidhxntt/Praxis/pull/167) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+5. 💪 Opened PR [#167](https://github.com/sidhxntt/Praxis/pull/167) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
 <!--END_SECTION:activity-->
 
 </td>
