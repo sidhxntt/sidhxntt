@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Databricks map" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="330" rx="14" fill="#ffffff"/>
+<rect x="20" y="76" width="880" height="150" rx="12" fill="#d97706" fill-opacity="0.05" stroke="#d97706" stroke-width="2"/>
+<rect x="36" y="110" width="152" height="66" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="112.0" y="140.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Sources</text>
+<text x="112.0" y="160.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">files, databases, Kafka</text>
+<line x1="190" y1="143" x2="207" y2="143" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="210" y="110" width="152" height="66" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="286.0" y="140.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Fetch</text>
+<text x="286.0" y="160.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">Auto Loader, Connect</text>
+<line x1="364" y1="143" x2="381" y2="143" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="384" y="110" width="152" height="66" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="140.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Clean</text>
+<text x="460.0" y="160.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">silver, checks</text>
+<line x1="538" y1="143" x2="555" y2="143" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="558" y="110" width="152" height="66" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="634.0" y="140.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Summarise</text>
+<text x="634.0" y="160.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">gold</text>
+<line x1="712" y1="143" x2="729" y2="143" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="732" y="110" width="152" height="66" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="808.0" y="140.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Use</text>
+<text x="808.0" y="160.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">SQL, dashboards</text>
+<text x="460" y="206" font-size="14" fill="#d97706" text-anchor="middle" font-weight="700">described as a Lakeflow pipeline, tables as Delta Lake</text>
+<rect x="200" y="16" width="520" height="42" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="42.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Lakeflow Jobs: when, in which order, what if it fails?</text>
+<line x1="460" y1="60" x2="460" y2="74" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<rect x="120" y="244" width="680" height="34" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="460.0" y="266.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Unity Catalog: names, rights, where does this come from?</text>
+<rect x="120" y="286" width="680" height="34" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="460.0" y="308.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Your cloud: storage and computers (AWS, Azure, Google)</text>
+</svg>

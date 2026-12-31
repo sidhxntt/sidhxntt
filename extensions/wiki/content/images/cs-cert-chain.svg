@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Certificate chain: root signs intermediate signs server" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="250" rx="14" fill="#ffffff"/>
+<rect x="30" y="60" width="250" height="80" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="155.0" y="97.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">Root</text>
+<text x="155.0" y="117.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">already in your computer</text>
+<line x1="284" y1="100" x2="331" y2="100" stroke="#6b7280" stroke-width="2.4" marker-end="url(#a6b7280)"/>
+<text x="307" y="48" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="600">signs</text>
+<rect x="335" y="60" width="250" height="80" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="97.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">Middle authority</text>
+<text x="460.0" y="117.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">signed by the root</text>
+<line x1="589" y1="100" x2="636" y2="100" stroke="#6b7280" stroke-width="2.4" marker-end="url(#a6b7280)"/>
+<text x="612" y="48" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="600">signs</text>
+<rect x="640" y="60" width="250" height="80" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="765.0" y="97.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">mybank.com</text>
+<text x="765.0" y="117.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">signed by the middle one</text>
+<text x="155" y="172" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">key kept offline in a vault</text>
+<text x="460" y="172" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">does the daily signing</text>
+<text x="765" y="172" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">sent by the server</text>
+<text x="460" y="222" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The browser checks from right to left until it meets a root it knows.</text>
+</svg>

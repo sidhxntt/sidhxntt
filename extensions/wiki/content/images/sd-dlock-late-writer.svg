@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 268" width="920" height="268" role="img" aria-label="A worker checks its lock, freezes, and writes after the lock has moved to someone else" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="268" rx="14" fill="#ffffff"/>
+<text x="24" y="61" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">Worker A</text>
+<line x1="130" y1="56" x2="900" y2="56" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="24" y="127" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">Worker B</text>
+<line x1="130" y1="122" x2="900" y2="122" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="24" y="193" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">Storage</text>
+<line x1="130" y1="188" x2="900" y2="188" stroke="#cbd5e1" stroke-width="1.8"/>
+<line x1="475" y1="26" x2="475" y2="228" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="479.7" y="22" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="400">the lease of A ends here</text>
+<rect x="145.32" y="37" width="99.58" height="38" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="195.10999999999999" y="61.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">takes the lock</text>
+<rect x="252.56" y="37" width="107.24000000000001" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="306.18" y="61.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">checks: mine</text>
+<rect x="367.46000000000004" y="37" width="314.06" height="38" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="524.49" y="61.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">frozen (nothing runs, not even the renewal thread)</text>
+<rect x="712.16" y="37" width="160.86" height="38" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="792.5899999999999" y="61.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">writes, too late</text>
+<rect x="513.0" y="103" width="107.24000000000001" height="38" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="566.62" y="127.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">takes the lock</text>
+<rect x="627.9000000000001" y="103" width="76.6" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="666.2" y="127.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">writes</text>
+<rect x="627.9000000000001" y="169" width="76.6" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="666.2" y="193.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">B saved</text>
+<rect x="742.8" y="169" width="130.22" height="38" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="807.91" y="193.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">overwritten by A</text>
+<text x="460.0" y="254" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">The check was honest when it was made. It was simply old by the time of the write.</text>
+</svg>

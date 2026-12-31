@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Hilbert curve growing from 4 to 16 to 64 squares" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="140" y="28" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">4 squares</text>
+<rect x="40" y="42" width="200" height="200" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M140.0 42V242M40 142.0H240" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" points="90.0,192.0 90.0,92.0 190.0,92.0 190.0,192.0"/>
+<circle cx="90.0" cy="192.0" r="4.5" fill="#1f2937"/>
+<text x="460" y="28" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">16 squares</text>
+<rect x="360" y="42" width="200" height="200" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M410.0 42V242M360 92.0H560" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M460.0 42V242M360 142.0H560" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M510.0 42V242M360 192.0H560" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" points="385.0,217.0 435.0,217.0 435.0,167.0 385.0,167.0 385.0,117.0 385.0,67.0 435.0,67.0 435.0,117.0 485.0,117.0 485.0,67.0 535.0,67.0 535.0,117.0 535.0,167.0 485.0,167.0 485.0,217.0 535.0,217.0"/>
+<circle cx="385.0" cy="217.0" r="4.5" fill="#1f2937"/>
+<text x="780" y="28" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">64 squares</text>
+<rect x="680" y="42" width="200" height="200" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M705.0 42V242M680 67.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M730.0 42V242M680 92.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M755.0 42V242M680 117.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M780.0 42V242M680 142.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M805.0 42V242M680 167.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M830.0 42V242M680 192.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M855.0 42V242M680 217.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" points="692.5,229.5 692.5,204.5 717.5,204.5 717.5,229.5 742.5,229.5 767.5,229.5 767.5,204.5 742.5,204.5 742.5,179.5 767.5,179.5 767.5,154.5 742.5,154.5 717.5,154.5 717.5,179.5 692.5,179.5 692.5,154.5 692.5,129.5 717.5,129.5 717.5,104.5 692.5,104.5 692.5,79.5 692.5,54.5 717.5,54.5 717.5,79.5 742.5,79.5 742.5,54.5 767.5,54.5 767.5,79.5 767.5,104.5 742.5,104.5 742.5,129.5 767.5,129.5 792.5,129.5 817.5,129.5 817.5,104.5 792.5,104.5 792.5,79.5 792.5,54.5 817.5,54.5 817.5,79.5 842.5,79.5 842.5,54.5 867.5,54.5 867.5,79.5 867.5,104.5 842.5,104.5 842.5,129.5 867.5,129.5 867.5,154.5 867.5,179.5 842.5,179.5 842.5,154.5 817.5,154.5 792.5,154.5 792.5,179.5 817.5,179.5 817.5,204.5 792.5,204.5 792.5,229.5 817.5,229.5 842.5,229.5 842.5,204.5 867.5,204.5 867.5,229.5"/>
+<circle cx="692.5" cy="229.5" r="4.5" fill="#1f2937"/>
+<line x1="250" y1="142" x2="350" y2="142" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="570" y1="142" x2="670" y2="142" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="276" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Each step takes four copies of the shape before.</text>
+</svg>

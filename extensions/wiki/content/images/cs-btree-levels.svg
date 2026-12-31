@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="B-tree with 500 branches per node reaches 125 million keys in three levels" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="340" rx="14" fill="#ffffff"/>
+<rect x="330" y="24" width="260" height="52" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="55.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">100 | 200 | 300 | ...</text>
+<text x="608" y="56" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">1 block, always in memory</text>
+<rect x="60" y="130" width="240" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="180.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">110 | 120 | 130 ...</text>
+<line x1="400" y1="78" x2="180" y2="126" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="340" y="130" width="240" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">210 | 220 | 230 ...</text>
+<line x1="460" y1="78" x2="460" y2="126" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="620" y="130" width="240" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="740.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">310 | 320 | 330 ...</text>
+<line x1="520" y1="78" x2="740" y2="126" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="40" y="236" width="130" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="105.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">111, 112...</text>
+<rect x="182" y="236" width="130" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="247.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">121, 122...</text>
+<rect x="324" y="236" width="130" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="389.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">211, 212...</text>
+<rect x="466" y="236" width="130" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="531.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">221, 222...</text>
+<rect x="608" y="236" width="130" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="673.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">311, 312...</text>
+<rect x="750" y="236" width="130" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="815.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">321, 322...</text>
+<line x1="140" y1="182" x2="105" y2="232" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="220" y1="182" x2="247" y2="232" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="420" y1="182" x2="389" y2="232" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="500" y1="182" x2="531" y2="232" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="700" y1="182" x2="673" y2="232" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="780" y1="182" x2="815" y2="232" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="171" y1="259" x2="180" y2="259" stroke="#059669" stroke-width="1.6" marker-end="url(#a059669)"/>
+<line x1="313" y1="259" x2="322" y2="259" stroke="#059669" stroke-width="1.6" marker-end="url(#a059669)"/>
+<line x1="455" y1="259" x2="464" y2="259" stroke="#059669" stroke-width="1.6" marker-end="url(#a059669)"/>
+<line x1="597" y1="259" x2="606" y2="259" stroke="#059669" stroke-width="1.6" marker-end="url(#a059669)"/>
+<line x1="739" y1="259" x2="748" y2="259" stroke="#059669" stroke-width="1.6" marker-end="url(#a059669)"/>
+<text x="24" y="308" font-size="14" fill="#1f2937" text-anchor="start" font-weight="500">500 × 500 × 500 = 125 million entries in three levels. The leaves are linked, so ranges just walk right.</text>
+<text x="24" y="216" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">500 blocks</text>
+<text x="24" y="330" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">250,000 leaf blocks</text>
+</svg>

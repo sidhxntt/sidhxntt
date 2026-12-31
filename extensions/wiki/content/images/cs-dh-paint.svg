@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Diffie-Hellman explained with paint" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<text x="170" y="30" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">You</text>
+<text x="750" y="30" font-size="17" fill="#059669" text-anchor="middle" font-weight="700">Server</text>
+<text x="460" y="30" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="700">Everyone can see this</text>
+<rect x="330" y="44" width="260" height="250" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="6 4"/>
+<circle cx="170" cy="76" r="20" fill="#fde047" stroke="#334155" stroke-width="1.4"/>
+<circle cx="460" cy="76" r="20" fill="#fde047" stroke="#334155" stroke-width="1.4"/>
+<circle cx="750" cy="76" r="20" fill="#fde047" stroke="#334155" stroke-width="1.4"/>
+<text x="460" y="112" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">common colour</text>
+<text x="130" y="81" font-size="13.5" fill="#6b7280" text-anchor="end" font-weight="400">start</text>
+<text x="792" y="81" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="400">start</text>
+<circle cx="170" cy="146" r="20" fill="#3b82f6" stroke="#334155" stroke-width="1.4"/>
+<circle cx="750" cy="146" r="20" fill="#ef4444" stroke="#334155" stroke-width="1.4"/>
+<text x="130" y="151" font-size="13.5" fill="#6b7280" text-anchor="end" font-weight="400">secret colour</text>
+<text x="792" y="151" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="400">secret colour</text>
+<circle cx="170" cy="216" r="20" fill="#4ade80" stroke="#334155" stroke-width="1.4"/>
+<circle cx="750" cy="216" r="20" fill="#fb923c" stroke="#334155" stroke-width="1.4"/>
+<text x="130" y="221" font-size="13.5" fill="#6b7280" text-anchor="end" font-weight="400">mixture</text>
+<text x="792" y="221" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="400">mixture</text>
+<line x1="194" y1="216" x2="722" y2="256" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)"/>
+<line x1="726" y1="216" x2="198" y2="256" stroke="#059669" stroke-width="2" marker-end="url(#a059669)"/>
+<circle cx="400" cy="231" r="14" fill="#4ade80" stroke="#334155" stroke-width="1.4"/>
+<circle cx="520" cy="231" r="14" fill="#fb923c" stroke="#334155" stroke-width="1.4"/>
+<circle cx="170" cy="330" r="28" fill="#92714a" stroke="#334155" stroke-width="1.4"/>
+<circle cx="750" cy="330" r="28" fill="#92714a" stroke="#334155" stroke-width="1.4"/>
+<text x="170" y="376" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">received mixture + my secret</text>
+<text x="750" y="376" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">received mixture + my secret</text>
+<text x="460" y="326" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="700">same colour on both sides</text>
+<text x="460" y="348" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">and it was never sent</text>
+<line x1="330" y1="330" x2="206" y2="330" stroke="#7c3aed" stroke-width="2" marker-end="url(#a7c3aed)"/>
+<line x1="590" y1="330" x2="714" y2="330" stroke="#7c3aed" stroke-width="2" marker-end="url(#a7c3aed)"/>
+</svg>

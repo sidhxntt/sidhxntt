@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Three receipts of a chat message" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="30" y="14" width="120" height="38" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="38.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Asha</text>
+<line x1="90" y1="52" x2="90" y2="240" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="400" y="14" width="120" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="38.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Server</text>
+<line x1="460" y1="52" x2="460" y2="240" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="770" y="14" width="120" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="830.0" y="38.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Ravi</text>
+<line x1="830" y1="52" x2="830" y2="240" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="96" y1="78" x2="454" y2="92" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="275" y="75" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="400">81: "tea?"</text>
+<rect x="470" y="92" width="130" height="28" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="535.0" y="111.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">stored</text>
+<line x1="454" y1="124" x2="96" y2="138" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="275" y="121" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="400">one tick: safe</text>
+<line x1="466" y1="136" x2="824" y2="150" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="645" y="133" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="400">"tea?"</text>
+<line x1="824" y1="172" x2="466" y2="186" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="645" y="169" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="400">have it</text>
+<line x1="454" y1="192" x2="96" y2="206" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="275" y="189" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="400">two ticks: delivered</text>
+<line x1="824" y1="222" x2="96" y2="236" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<text x="460" y="219" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="400">blue: read</text>
+<text x="460" y="274" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">If a receipt is missing, it is sent again. Numbers recognise the doubles.</text>
+</svg>

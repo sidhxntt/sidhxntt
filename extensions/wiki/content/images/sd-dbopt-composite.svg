@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Index on customer and date: entries sorted by customer then by date" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="16" y="60" width="104" height="64" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="68.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">76</text>
+<text x="68.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">30 Apr</text>
+<rect x="128" y="60" width="104" height="64" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="180.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">76</text>
+<text x="180.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">12 May</text>
+<circle cx="180" cy="142" r="6" fill="#d97706"/>
+<rect x="240" y="60" width="104" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="292.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">77</text>
+<text x="292.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">03 Mar</text>
+<rect x="352" y="60" width="104" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="404.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">77</text>
+<text x="404.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">05 May</text>
+<circle cx="404" cy="142" r="6" fill="#d97706"/>
+<rect x="464" y="60" width="104" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="516.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">77</text>
+<text x="516.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">19 May</text>
+<circle cx="516" cy="142" r="6" fill="#d97706"/>
+<rect x="576" y="60" width="104" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="628.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">77</text>
+<text x="628.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">31 Dec</text>
+<rect x="688" y="60" width="104" height="64" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="740.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">78</text>
+<text x="740.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">07 May</text>
+<circle cx="740" cy="142" r="6" fill="#d97706"/>
+<rect x="800" y="60" width="104" height="64" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="852.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">78</text>
+<text x="852.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">02 Jun</text>
+<text x="16" y="40" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700">Index (customer, at)</text>
+<path d="M240 168 H680" stroke="#2563eb" stroke-width="3"/>
+<text x="460" y="190" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="400">customer 77: all next to each other, the newest on the right</text>
+<text x="460" y="226" font-size="14" fill="#d97706" text-anchor="middle" font-weight="400">Orange dots: everybody in May. Scattered over the whole index.</text>
+<text x="460" y="262" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">So put first what you compare with "=", and then the range or the sorting.</text>
+</svg>

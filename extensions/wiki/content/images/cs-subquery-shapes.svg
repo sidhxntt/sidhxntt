@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="920" height="230" role="img" aria-label="Shapes of subqueries" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="230" rx="14" fill="#ffffff"/>
+<rect x="108" y="101" width="32" height="22" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125" y="32" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">Scalar</text>
+<text x="125" y="200" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">> (SELECT avg ...)</text>
+<rect x="332" y="65" width="32" height="22" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="332" y="89" width="32" height="22" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="332" y="113" width="32" height="22" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="332" y="137" width="32" height="22" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="349" y="32" font-size="17" fill="#059669" text-anchor="middle" font-weight="700">Column</text>
+<text x="349" y="200" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">IN (SELECT id ...)</text>
+<rect x="522" y="101" width="32" height="22" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="556" y="101" width="32" height="22" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="590" y="101" width="32" height="22" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="573" y="32" font-size="17" fill="#d97706" text-anchor="middle" font-weight="700">Row</text>
+<text x="573" y="200" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">(a, b, c) = (SELECT ...)</text>
+<rect x="746" y="65" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="780" y="65" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="814" y="65" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="746" y="89" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="780" y="89" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="814" y="89" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="746" y="113" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="780" y="113" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="814" y="113" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="746" y="137" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="780" y="137" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="814" y="137" width="32" height="22" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="797" y="32" font-size="17" fill="#7c3aed" text-anchor="middle" font-weight="700">Table</text>
+<text x="797" y="200" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">FROM (SELECT ...) t</text>
+</svg>

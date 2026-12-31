@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Seven OSI layers next to the four TCP/IP layers" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="390" rx="14" fill="#ffffff"/>
+<text x="210" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">OSI model</text>
+<text x="560" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">TCP/IP model</text>
+<rect x="80" y="46" width="260" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="210.0" y="70.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">7 Application</text>
+<rect x="80" y="90" width="260" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="210.0" y="114.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">6 Presentation</text>
+<rect x="80" y="134" width="260" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="210.0" y="158.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">5 Session</text>
+<rect x="80" y="178" width="260" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="210.0" y="202.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">4 Transport</text>
+<rect x="80" y="222" width="260" height="38" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="210.0" y="246.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">3 Network</text>
+<rect x="80" y="266" width="260" height="38" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="210.0" y="290.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">2 Data link</text>
+<rect x="80" y="310" width="260" height="38" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="210.0" y="334.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">1 Physical</text>
+<rect x="430" y="46" width="260" height="126" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="560.0" y="106.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Application</text>
+<text x="560.0" y="126.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the program does all three</text>
+<text x="716" y="114.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="600">HTTP, DNS, TLS</text>
+<rect x="430" y="178" width="260" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="560.0" y="202.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Transport</text>
+<text x="716" y="202.0" font-size="14" fill="#059669" text-anchor="start" font-weight="600">TCP, UDP, ports</text>
+<rect x="430" y="222" width="260" height="38" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="560.0" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Internet</text>
+<text x="716" y="246.0" font-size="14" fill="#d97706" text-anchor="start" font-weight="600">IP, routers</text>
+<rect x="430" y="266" width="260" height="82" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="560.0" y="304.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Link</text>
+<text x="560.0" y="324.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">cable or radio, next neighbour</text>
+<text x="716" y="312.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="600">Ethernet, Wi-Fi</text>
+<text x="460" y="376" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">People speak in OSI numbers and build with TCP/IP.</text>
+</svg>

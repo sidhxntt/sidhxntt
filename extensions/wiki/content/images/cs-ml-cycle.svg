@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Machine learning life cycle as a circle" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<line x1="535.969223498965" y1="72.6826774263487" x2="618.580221241444" y2="91.91130130413492" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="709.0678013038348" y1="140.33836557909763" x2="737.9600170911212" y2="201.5211485750516" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="685.7735407570162" y1="272.6940559025612" x2="656.8699546327983" y2="290.21196536695516" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="512.1651217352675" y1="330.6404858458508" x2="407.8348782647326" y2="330.6404858458508" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="263.1300453672017" y1="290.21196536695516" x2="234.22645924298376" y2="272.6940559025612" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="182.03998290887873" y1="201.5211485750516" x2="210.9321986961652" y2="140.33836557909765" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="301.41977875855605" y1="91.91130130413494" x2="384.030776501035" y2="72.68267742634872" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="390.0" y="31.0" width="140" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="60.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">1. Problem</text>
+<rect x="624.549444740409" y="85.59397873048364" width="140" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="694.549444740409" y="114.59397873048364" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">2. Data</text>
+<rect x="682.4783736545471" y="208.2655354236656" width="140" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="752.4783736545471" y="237.2655354236656" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">3. Prepare</text>
+<rect x="520.1651217352675" y="306.6404858458508" width="140" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="590.1651217352675" y="335.6404858458508" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">4. Split</text>
+<rect x="259.8348782647326" y="306.6404858458508" width="140" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="329.8348782647326" y="335.6404858458508" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">5. Train</text>
+<rect x="97.52162634545289" y="208.2655354236656" width="140" height="48" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="167.5216263454529" y="237.2655354236656" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">6. Evaluate</text>
+<rect x="155.45055525959103" y="85.59397873048366" width="140" height="48" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="225.45055525959103" y="114.59397873048366" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">7. Operate</text>
+<text x="460" y="196" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="600">most of the time goes into 2 and 3</text>
+<text x="460" y="220" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="600">the world changes, so start again</text>
+</svg>

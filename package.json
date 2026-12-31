@@ -13,7 +13,8 @@
     "newsletter:keys": "node scripts/newsletter-auth-keys.mjs",
     "newsletter:agent-key": "node scripts/newsletter-agent-key.mjs",
     "newsletter": "tsx extensions/newsletter/agent/cli.ts",
-    "newsletter:mcp": "tsx extensions/newsletter/agent/mcp.ts"
+    "newsletter:mcp": "tsx extensions/newsletter/agent/mcp.ts",
+    "wiki:load": "tsx extensions/wiki/load.ts"
   },
   "dependencies": {
     "@auth/core": "^0.41.3",

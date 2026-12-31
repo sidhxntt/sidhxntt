@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Two regions each keep all pieces but change only their own" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="30" y="16" width="390" height="180" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="50" y="44" font-size="16" fill="#1f2937" text-anchor="start" font-weight="700">India</text>
+<rect x="50" y="62" width="168" height="60" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="134.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">India piece: 700</text>
+<text x="134.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">this region adds here</text>
+<rect x="230" y="62" width="168" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="314.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Europe piece: 300</text>
+<text x="314.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">copy, read only</text>
+<text x="225" y="164" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">total = 700 + 300 = 1,000</text>
+<rect x="500" y="16" width="390" height="180" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="520" y="44" font-size="16" fill="#1f2937" text-anchor="start" font-weight="700">Europe</text>
+<rect x="520" y="62" width="168" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="604.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">India piece: 700</text>
+<text x="604.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">copy, read only</text>
+<rect x="700" y="62" width="168" height="60" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="784.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Europe piece: 300</text>
+<text x="784.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">this region adds here</text>
+<text x="695" y="164" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">total = 700 + 300 = 1,000</text>
+<line x1="424" y1="80" x2="496" y2="80" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="496" y1="104" x2="424" y2="104" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="232" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">When a copy arrives, keep the higher number: max(old, new).</text>
+<text x="460" y="256" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Late, repeated or mixed-up messages can then do no harm.</text>
+</svg>

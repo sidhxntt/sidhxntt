@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="Places in Git" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="270" rx="14" fill="#ffffff"/>
+<rect x="30" y="20" width="170" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="115.0" y="45.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Your folder</text>
+<text x="115.0" y="65.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">working tree</text>
+<line x1="115" y1="80" x2="115" y2="255" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="260" y="20" width="170" height="56" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="345.0" y="45.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">The tray</text>
+<text x="345.0" y="65.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">staging area</text>
+<line x1="345" y1="80" x2="345" y2="255" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="490" y="20" width="170" height="56" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="575.0" y="45.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">The album</text>
+<text x="575.0" y="65.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">local repository</text>
+<line x1="575" y1="80" x2="575" y2="255" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="720" y="20" width="170" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="805.0" y="45.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">GitHub</text>
+<text x="805.0" y="65.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">remote repository</text>
+<line x1="805" y1="80" x2="805" y2="255" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+<line x1="121" y1="110" x2="339" y2="110" stroke="#1f2937" stroke-width="2.2" marker-end="url(#a1f2937)"/>
+<text x="230" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">git add</text>
+<line x1="351" y1="110" x2="569" y2="110" stroke="#1f2937" stroke-width="2.2" marker-end="url(#a1f2937)"/>
+<text x="460" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">git commit</text>
+<line x1="581" y1="110" x2="799" y2="110" stroke="#1f2937" stroke-width="2.2" marker-end="url(#a1f2937)"/>
+<text x="690" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700">git push</text>
+<line x1="799" y1="150" x2="581" y2="150" stroke="#059669" stroke-width="2.2" marker-end="url(#a059669)"/>
+<text x="690" y="143" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">git fetch</text>
+<line x1="799" y1="190" x2="121" y2="190" stroke="#059669" stroke-width="2.2" marker-end="url(#a059669)"/>
+<text x="460" y="183" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">git pull</text>
+<line x1="339" y1="235" x2="121" y2="235" stroke="#dc2626" stroke-width="2.2" marker-end="url(#adc2626)"/>
+<text x="230" y="228" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">git restore</text>
+<line x1="569" y1="150" x2="351" y2="150" stroke="#dc2626" stroke-width="2.2" marker-end="url(#adc2626)"/>
+<text x="460" y="143" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">restore --staged</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="Name only inside the cluster" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="270" rx="14" fill="#ffffff"/>
+<rect x="480" y="20" width="420" height="230" rx="12" fill="#7c3aed" fill-opacity="0.05" stroke="#7c3aed" stroke-width="2"/>
+<text x="498" y="44" font-size="14.5" fill="#7c3aed" text-anchor="start" font-weight="700">cluster</text>
+<rect x="40" y="100" width="160" height="64" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="120.0" y="129.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">Browser</text>
+<text x="120.0" y="149.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">at the visitor</text>
+<rect x="520" y="70" width="150" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="595.0" y="103.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Ingress</text>
+<rect x="720" y="70" width="150" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="795.0" y="103.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">frontend</text>
+<rect x="720" y="172" width="150" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="795.0" y="205.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">backend</text>
+<line x1="672" y1="98" x2="717" y2="98" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="640" y1="128" x2="717" y2="190" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="202" y1="122" x2="517" y2="96" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="350" y="88" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="700">/api/notes: works</text>
+<path d="M202 146 L420 200" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="7 6"/>
+<text x="436" y="212" font-size="26" fill="#dc2626" text-anchor="middle" font-weight="700">?</text>
+<text x="230" y="226" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">http://backend-service:5000: unknown name</text>
+</svg>

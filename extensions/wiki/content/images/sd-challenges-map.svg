@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="Three solutions create a fourth problem" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<line x1="224.0" y1="59.0" x2="306.0" y2="59.0" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<line x1="224.0" y1="159.0" x2="306.0" y2="159.0" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="224.0" y1="259.0" x2="306.0" y2="259.0" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<line x1="514.0" y1="88.1" x2="636.0" y2="122.1" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<line x1="514.0" y1="159.0" x2="636.0" y2="159.0" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<line x1="514.0" y1="229.9" x2="636.0" y2="195.9" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<rect x="20" y="30" width="200" height="58" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="120.0" y="56.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">1. Too many people</text>
+<text x="120.0" y="76.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">share the crowd</text>
+<rect x="20" y="130" width="200" height="58" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="120.0" y="156.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">2. Too much data</text>
+<text x="120.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">cut into slices</text>
+<rect x="20" y="230" width="200" height="58" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="120.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">3. Too slow</text>
+<text x="120.0" y="276.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">do it later</text>
+<rect x="310" y="30" width="200" height="58" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="410.0" y="56.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Copies</text>
+<text x="410.0" y="76.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">of program and data</text>
+<rect x="310" y="130" width="200" height="58" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="410.0" y="156.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Shards</text>
+<text x="410.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one slice per machine</text>
+<rect x="310" y="230" width="200" height="58" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="410.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Queues</text>
+<text x="410.0" y="276.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">workers finish later</text>
+<rect x="640" y="118" width="256" height="82" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="768.0" y="156.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">4. Different truths</text>
+<text x="768.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">some see old, some see new</text>
+<text x="460.0" y="334" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">The fourth problem cannot be removed. You choose where it is allowed.</text>
+</svg>

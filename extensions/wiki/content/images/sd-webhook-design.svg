@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Webhook receiver, queue and workers" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<rect x="16" y="80" width="120" height="64" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="76.0" y="109.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Sender</text>
+<text x="76.0" y="129.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">payment provider</text>
+<rect x="236" y="80" width="150" height="64" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="311.0" y="109.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Receiver</text>
+<text x="311.0" y="129.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">check, store</text>
+<rect x="476" y="80" width="150" height="64" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="551.0" y="109.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Queue</text>
+<text x="551.0" y="129.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">safe</text>
+<rect x="720" y="40" width="170" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="805.0" y="70.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Worker</text>
+<rect x="720" y="132" width="170" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="805.0" y="162.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Worker</text>
+<line x1="140" y1="96" x2="232" y2="96" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="232" y1="128" x2="140" y2="128" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="186" y="86" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">message</text>
+<text x="186" y="146" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">"200"</text>
+<line x1="390" y1="112" x2="472" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="630" y1="106" x2="716" y2="70" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<line x1="630" y1="118" x2="716" y2="152" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="8" y="30" width="390" height="170" rx="12" fill="none" stroke="#d97706" stroke-dasharray="6 5"/>
+<text x="203" y="190" font-size="13" fill="#d97706" text-anchor="middle" font-weight="400">the sender is waiting: 20 ms</text>
+<text x="640" y="216" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">nobody is waiting: may take time, may be repeated</text>
+<text x="460" y="256" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">"200" is only sent when the message lies safely in the queue.</text>
+</svg>

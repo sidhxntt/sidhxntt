@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Transactions around a checkpoint and a crash" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="60" y="65" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="700">T1</text>
+<line x1="130" y1="60" x2="300" y2="60" stroke="#6b7280" stroke-width="9" stroke-linecap="round"/>
+<circle cx="300" cy="60" r="9" fill="#fff" stroke="#6b7280" stroke-width="3"/>
+<text x="790" y="65" font-size="16" fill="#6b7280" text-anchor="start" font-weight="700">nothing to do</text>
+<text x="60" y="107" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="700">T2</text>
+<line x1="210" y1="102" x2="560" y2="102" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+<circle cx="560" cy="102" r="9" fill="#fff" stroke="#059669" stroke-width="3"/>
+<text x="790" y="107" font-size="16" fill="#059669" text-anchor="start" font-weight="700">redo</text>
+<text x="60" y="149" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="700">T3</text>
+<line x1="440" y1="144" x2="640" y2="144" stroke="#059669" stroke-width="9" stroke-linecap="round"/>
+<circle cx="640" cy="144" r="9" fill="#fff" stroke="#059669" stroke-width="3"/>
+<text x="790" y="149" font-size="16" fill="#059669" text-anchor="start" font-weight="700">redo</text>
+<text x="60" y="191" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="700">T4</text>
+<line x1="300" y1="186" x2="760" y2="186" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+<text x="790" y="191" font-size="16" fill="#dc2626" text-anchor="start" font-weight="700">undo</text>
+<text x="60" y="233" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="700">T5</text>
+<line x1="600" y1="228" x2="760" y2="228" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+<text x="790" y="233" font-size="16" fill="#dc2626" text-anchor="start" font-weight="700">undo</text>
+<line x1="400" y1="35" x2="400" y2="255" stroke="#7c3aed" stroke-width="2.4" stroke-dasharray="6 5"/>
+<text x="400" y="26" font-size="14.5" fill="#7c3aed" text-anchor="middle" font-weight="700">checkpoint</text>
+<line x1="760" y1="35" x2="760" y2="255" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 5"/>
+<text x="760" y="26" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="700">crash</text>
+<line x1="110" y1="270" x2="770" y2="270" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="440" y="291" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">time (circle = commit)</text>
+</svg>

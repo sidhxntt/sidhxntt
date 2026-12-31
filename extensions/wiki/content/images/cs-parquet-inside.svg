@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="Inside a Parquet file: row groups with column chunks and a footer at the end" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<rect x="40" y="20" width="520" height="290" rx="12" fill="#fff" stroke="#1f2937" stroke-width="1.8"/>
+<text x="56" y="50" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="600">Row group 1</text>
+<rect x="56" y="60" width="114" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="113.0" y="81.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">day</text>
+<text x="113.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">Jan to Mar</text>
+<rect x="180" y="60" width="114" height="48" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="237.0" y="81.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">city</text>
+<text x="237.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">column chunk</text>
+<rect x="304" y="60" width="114" height="48" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="361.0" y="81.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">item</text>
+<text x="361.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">column chunk</text>
+<rect x="428" y="60" width="114" height="48" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="485.0" y="81.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">price</text>
+<text x="485.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">column chunk</text>
+<text x="56" y="146" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="600">Row group 2</text>
+<rect x="56" y="156" width="114" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="113.0" y="177.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">day</text>
+<text x="113.0" y="197.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">Apr to Jun</text>
+<rect x="180" y="156" width="114" height="48" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="237.0" y="177.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">city</text>
+<text x="237.0" y="197.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">column chunk</text>
+<rect x="304" y="156" width="114" height="48" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="361.0" y="177.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">item</text>
+<text x="361.0" y="197.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">column chunk</text>
+<rect x="428" y="156" width="114" height="48" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="485.0" y="177.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">price</text>
+<text x="485.0" y="197.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">column chunk</text>
+<rect x="56" y="232" width="486" height="62" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="299.0" y="260.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Footer</text>
+<text x="299.0" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">schema, positions, smallest and largest value of each piece</text>
+<rect x="630" y="40" width="250" height="52" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="755.0" y="71.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">1. Read the footer</text>
+<rect x="630" y="126" width="250" height="52" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="755.0" y="149.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">2. Skip group 1</text>
+<text x="755.0" y="169.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">question is about May</text>
+<rect x="630" y="212" width="250" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="755.0" y="235.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">3. Read day and price</text>
+<text x="755.0" y="255.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">from group 2 only</text>
+<line x1="755" y1="94" x2="755" y2="124" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="755" y1="180" x2="755" y2="210" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="628" y1="66" x2="546" y2="256" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#adc2626)"/>
+<line x1="628" y1="238" x2="546" y2="184" stroke="#059669" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a059669)"/>
+<text x="460" y="336" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">"Sum of price in May" touches the footer and two small pieces: day and price.</text>
+</svg>

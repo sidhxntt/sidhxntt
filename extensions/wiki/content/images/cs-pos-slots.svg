@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Proof of stake: slots, epochs and finality" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="30" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="64" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="98" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="132" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="166" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="200" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="234" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="268" y="70" width="29" height="38" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="282.5" y="94.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="600">...</text>
+<line x1="30" y1="124" x2="298" y2="124" stroke="#059669" stroke-width="2.4"/>
+<text x="164" y="146" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="600">epoch 1: 32 slots, 6.4 minutes</text>
+<text x="164" y="52" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">final</text>
+<rect x="322" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="356" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="390" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="424" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="458" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="492" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="526" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="560" y="70" width="29" height="38" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="574.5" y="94.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="600">...</text>
+<line x1="322" y1="124" x2="590" y2="124" stroke="#d97706" stroke-width="2.4"/>
+<text x="456" y="146" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="600">epoch 2: 32 slots, 6.4 minutes</text>
+<text x="456" y="52" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">justified</text>
+<rect x="614" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="648" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="682" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="716" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="750" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="784" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="818" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="852" y="70" width="29" height="38" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="866.5" y="94.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="600">...</text>
+<line x1="614" y1="124" x2="882" y2="124" stroke="#2563eb" stroke-width="2.4"/>
+<text x="748" y="146" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">epoch 3: 32 slots, 6.4 minutes</text>
+<text x="748" y="52" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">running</text>
+<rect x="90" y="190" width="220" height="46" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="200.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">a validator proposes</text>
+<rect x="350" y="190" width="220" height="46" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">a group confirms</text>
+<rect x="610" y="190" width="220" height="46" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="720.0" y="218.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">2/3 of the stake: checkpoint</text>
+<line x1="312" y1="213" x2="348" y2="213" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="572" y1="213" x2="608" y2="213" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="272" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Two confirmed checkpoints in a row make everything before the first one final.</text>
+</svg>

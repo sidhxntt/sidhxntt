@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Bronze silver gold" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="20" y="20" width="260" height="190" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="150" y="46" font-size="16.5" fill="#d97706" text-anchor="middle" font-weight="700">Bronze</text>
+<text x="150" y="66" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">exactly as it arrived</text>
+<rect x="38" y="80" width="224" height="24" rx="4" fill="#fff" stroke="#d97706"/>
+<text x="50" y="97" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">e1  order  49900</text>
+<rect x="38" y="110" width="224" height="24" rx="4" fill="#fff" stroke="#dc2626"/>
+<text x="50" y="127" font-size="13" fill="#dc2626" text-anchor="start" font-weight="400">e1  order  49900</text>
+<rect x="38" y="140" width="224" height="24" rx="4" fill="#fff" stroke="#dc2626"/>
+<text x="50" y="157" font-size="13" fill="#dc2626" text-anchor="start" font-weight="400">e3  order  abc</text>
+<rect x="38" y="170" width="224" height="24" rx="4" fill="#fff" stroke="#d97706"/>
+<text x="50" y="187" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">e2  order  19900</text>
+<line x1="284" y1="115" x2="326" y2="115" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="330" y="20" width="260" height="190" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="460" y="46" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="700">Silver</text>
+<text x="460" y="66" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">clean, each thing once</text>
+<rect x="348" y="80" width="224" height="24" rx="4" fill="#fff" stroke="#6b7280"/>
+<text x="360" y="97" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">e1  499.00</text>
+<rect x="348" y="110" width="224" height="24" rx="4" fill="#fff" stroke="#6b7280"/>
+<text x="360" y="127" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">e2  199.00</text>
+<line x1="594" y1="115" x2="636" y2="115" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="640" y="20" width="260" height="190" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="770" y="46" font-size="16.5" fill="#059669" text-anchor="middle" font-weight="700">Gold</text>
+<text x="770" y="66" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">answers</text>
+<rect x="658" y="80" width="224" height="24" rx="4" fill="#fff" stroke="#059669"/>
+<text x="670" y="97" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">Revenue 30 Dec: 499</text>
+<rect x="658" y="110" width="224" height="24" rx="4" fill="#fff" stroke="#059669"/>
+<text x="670" y="127" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">Revenue 31 Dec: 199</text>
+<text x="460" y="244" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="400">double and broken rows: put aside with the reason, never thrown away</text>
+<text x="460" y="274" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">As long as bronze is still there, every mistake further to the right can be repaired.</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Primary keys and foreign keys linking three tables" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="115.0" y="50" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">pupil</text>
+<rect x="30" y="60" width="60" height="28" fill="#eff6ff" stroke="#2563eb"/>
+<text x="60.0" y="79" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="700">id</text>
+<rect x="30" y="88" width="60" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="60.0" y="107" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">7</text>
+<rect x="30" y="116" width="60" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="60.0" y="135" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">8</text>
+<rect x="90" y="60" width="110" height="28" fill="#eff6ff" stroke="#2563eb"/>
+<text x="145.0" y="79" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="700">name</text>
+<rect x="90" y="88" width="110" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="145.0" y="107" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">Asha</text>
+<rect x="90" y="116" width="110" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="145.0" y="135" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">Ben</text>
+<text x="460.0" y="50" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">takes</text>
+<rect x="370" y="60" width="90" height="28" fill="#fffbeb" stroke="#d97706"/>
+<text x="415.0" y="79" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="700">pupil_id</text>
+<rect x="370" y="88" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="415.0" y="107" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">7</text>
+<rect x="370" y="116" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="415.0" y="135" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">7</text>
+<rect x="370" y="144" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="415.0" y="163" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">8</text>
+<rect x="460" y="60" width="90" height="28" fill="#fffbeb" stroke="#d97706"/>
+<text x="505.0" y="79" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="700">course_id</text>
+<rect x="460" y="88" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="505.0" y="107" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">3</text>
+<rect x="460" y="116" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="505.0" y="135" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">5</text>
+<rect x="460" y="144" width="90" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="505.0" y="163" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">3</text>
+<text x="795.0" y="50" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">course</text>
+<rect x="710" y="60" width="60" height="28" fill="#ecfdf5" stroke="#059669"/>
+<text x="740.0" y="79" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="700">id</text>
+<rect x="710" y="88" width="60" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="740.0" y="107" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">3</text>
+<rect x="710" y="116" width="60" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="740.0" y="135" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">5</text>
+<rect x="770" y="60" width="110" height="28" fill="#ecfdf5" stroke="#059669"/>
+<text x="825.0" y="79" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="700">title</text>
+<rect x="770" y="88" width="110" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="825.0" y="107" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">Maths</text>
+<rect x="770" y="116" width="110" height="28" fill="#fff" stroke="#cbd5e1"/>
+<text x="825.0" y="135" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="400">Art</text>
+<line x1="368" y1="102" x2="204" y2="102" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<line x1="368" y1="130" x2="204" y2="106" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<line x1="368" y1="158" x2="204" y2="132" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a2563eb)"/>
+<line x1="552" y1="102" x2="706" y2="102" stroke="#059669" stroke-width="2.2" marker-end="url(#a059669)"/>
+<line x1="552" y1="130" x2="706" y2="130" stroke="#059669" stroke-width="2.2" marker-end="url(#a059669)"/>
+<line x1="552" y1="158" x2="706" y2="106" stroke="#059669" stroke-width="2.2" marker-end="url(#a059669)"/>
+<text x="115" y="200" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">primary key: id</text>
+<text x="460" y="216" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">two foreign keys,</text>
+<text x="460" y="235" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">together the primary key</text>
+<text x="795" y="200" font-size="14" fill="#059669" text-anchor="middle" font-weight="600">primary key: id</text>
+<text x="460" y="280" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">An arrow must always end at a row that exists.</text>
+</svg>

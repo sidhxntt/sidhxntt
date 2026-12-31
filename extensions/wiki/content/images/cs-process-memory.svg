@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="Process memory: text, data, heap growing up, stack growing down" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<rect x="60" y="24" width="330" height="62" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="225.0" y="52.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Stack</text>
+<text x="225.0" y="72.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">function calls, local variables</text>
+<rect x="60" y="86" width="330" height="62" fill="#fff" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+<text x="225" y="122" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">free space</text>
+<line x1="100" y1="90" x2="100" y2="110" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<line x1="350" y1="144" x2="350" y2="124" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="60" y="148" width="330" height="62" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="225.0" y="176.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Heap</text>
+<text x="225.0" y="196.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">objects you create while running</text>
+<rect x="60" y="210" width="330" height="46" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="225.0" y="230.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Data</text>
+<text x="225.0" y="250.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">global variables</text>
+<rect x="60" y="256" width="330" height="46" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="225.0" y="276.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Text</text>
+<text x="225.0" y="296.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the instructions, read only</text>
+<text x="48" y="44" font-size="12" fill="#6b7280" text-anchor="end" font-weight="400">high</text>
+<text x="48" y="296" font-size="12" fill="#6b7280" text-anchor="end" font-weight="400">low</text>
+<text x="225" y="326" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">memory addresses</text>
+<rect x="500" y="24" width="390" height="278" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="695" y="52" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="700">The note the OS keeps (PCB)</text>
+<text x="524" y="84" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">id and state</text>
+<text x="866" y="84" font-size="14" fill="#6b7280" text-anchor="end" font-weight="400">4127, waiting</text>
+<line x1="524" y1="94" x2="866" y2="94" stroke="#cbd5e1" stroke-width="1"/>
+<text x="524" y="120" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">program counter</text>
+<text x="866" y="120" font-size="14" fill="#6b7280" text-anchor="end" font-weight="400">next instruction</text>
+<line x1="524" y1="130" x2="866" y2="130" stroke="#cbd5e1" stroke-width="1"/>
+<text x="524" y="156" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">registers</text>
+<text x="866" y="156" font-size="14" fill="#6b7280" text-anchor="end" font-weight="400">saved values</text>
+<line x1="524" y1="166" x2="866" y2="166" stroke="#cbd5e1" stroke-width="1"/>
+<text x="524" y="192" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">priority</text>
+<text x="866" y="192" font-size="14" fill="#6b7280" text-anchor="end" font-weight="400">who goes first</text>
+<line x1="524" y1="202" x2="866" y2="202" stroke="#cbd5e1" stroke-width="1"/>
+<text x="524" y="228" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">memory map</text>
+<text x="866" y="228" font-size="14" fill="#6b7280" text-anchor="end" font-weight="400">what belongs to it</text>
+<line x1="524" y1="238" x2="866" y2="238" stroke="#cbd5e1" stroke-width="1"/>
+<text x="524" y="264" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">open files</text>
+<text x="866" y="264" font-size="14" fill="#6b7280" text-anchor="end" font-weight="400">0, 1, 2, 3...</text>
+<line x1="524" y1="274" x2="866" y2="274" stroke="#cbd5e1" stroke-width="1"/>
+</svg>

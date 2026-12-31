@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="An object consists of key, data and metadata in a flat bucket" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="260" rx="14" fill="#ffffff"/>
+<rect x="16" y="14" width="560" height="190" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="34" y="40" font-size="14" fill="#6b7280" text-anchor="start" font-weight="600">bucket: my-videos</text>
+<rect x="34" y="56" width="254" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="161.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">2026/paris.mp4</text>
+<rect x="300" y="56" width="254" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="427.0" y="89.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">2026/delhi.mp4</text>
+<rect x="34" y="126" width="254" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="161.0" y="159.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">logo.png</text>
+<rect x="300" y="126" width="254" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="427.0" y="159.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">backup/monday.zip</text>
+<line x1="292" y1="84" x2="300" y2="84" stroke="#cbd5e1" stroke-width="1.8"/>
+<rect x="626" y="18" width="276" height="52" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="764.0" y="41.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Key</text>
+<text x="764.0" y="61.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">2026/paris.mp4</text>
+<rect x="626" y="82" width="276" height="52" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="764.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Data</text>
+<text x="764.0" y="125.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the bytes, 1.4 GB</text>
+<rect x="626" y="146" width="276" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="764.0" y="169.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Notes</text>
+<text x="764.0" y="189.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">video/mp4, 31 Dec, owner 42</text>
+<text x="460" y="238" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The slash in the name is only a character. There are no real folders.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-label="Wrangling" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="220" rx="14" fill="#ffffff"/>
+<rect x="16" y="60" width="134" height="66" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="83.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">3 files</text>
+<text x="83.0" y="110.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">all different</text>
+<line x1="152" y1="93" x2="165" y2="93" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="167" y="60" width="134" height="66" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="234.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Clean</text>
+<text x="234.0" y="110.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">units, formats</text>
+<line x1="303" y1="93" x2="316" y2="93" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="318" y="60" width="134" height="66" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="385.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Reshape</text>
+<text x="385.0" y="110.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one row each</text>
+<line x1="454" y1="93" x2="467" y2="93" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="469" y="60" width="134" height="66" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="536.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Join</text>
+<text x="536.0" y="110.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">count the rows!</text>
+<line x1="605" y1="93" x2="618" y2="93" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="620" y="60" width="134" height="66" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="687.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Check</text>
+<text x="687.0" y="110.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">rules</text>
+<line x1="756" y1="93" x2="769" y2="93" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="771" y="60" width="134" height="66" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="838.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">1 table</text>
+<text x="838.0" y="110.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">usable</text>
+<path d="M688 129 C 680 185, 260 185, 236 130" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#adc2626)"/>
+<text x="462" y="196" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="400">a rule is broken: back</text>
+<text x="460" y="34" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="700">everything as a script, the originals stay untouched</text>
+</svg>

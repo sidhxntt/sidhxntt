@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="One truth, processed in batches and as a stream, into derived data" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<rect x="16" y="96" width="160" height="70" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="96.0" y="128.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">The truth</text>
+<text x="96.0" y="148.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">orders, clicks</text>
+<rect x="280" y="30" width="220" height="66" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="390.0" y="60.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Batch</text>
+<text x="390.0" y="80.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">every night, the whole heap</text>
+<rect x="280" y="166" width="220" height="66" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="390.0" y="196.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Stream</text>
+<text x="390.0" y="216.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">each event at once</text>
+<line x1="180" y1="118" x2="276" y2="70" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="180" y1="146" x2="276" y2="194" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="640" y="16" width="250" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="765.0" y="44.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Sales report</text>
+<line x1="504" y1="63" x2="636" y2="39" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<rect x="640" y="74" width="250" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="765.0" y="102.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Suggestions</text>
+<line x1="504" y1="63" x2="636" y2="97" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<rect x="640" y="132" width="250" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="765.0" y="160.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Live dashboard</text>
+<line x1="504" y1="199" x2="636" y2="155" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="640" y="190" width="250" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="765.0" y="218.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Fraud alarm</text>
+<line x1="504" y1="199" x2="636" y2="213" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="460" y="264" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Everything on the right may be thrown away and calculated again.</text>
+</svg>

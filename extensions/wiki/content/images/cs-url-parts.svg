@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="920" height="230" role="img" aria-label="Parts of a URL" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="230" rx="14" fill="#ffffff"/>
+<rect x="69.0" y="60" width="90" height="46" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="114.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">https</text>
+<line x1="114.0" y1="108" x2="114.0" y2="120" stroke="#2563eb" stroke-width="1.4"/>
+<text x="114.0" y="136" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">how to talk</text>
+<rect x="165.0" y="60" width="36" height="46" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="183.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">://</text>
+<rect x="207.0" y="60" width="210" height="46" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="312.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">shop.example.com</text>
+<line x1="312.0" y1="108" x2="312.0" y2="120" stroke="#d97706" stroke-width="1.4"/>
+<text x="312.0" y="136" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="600">which server (DNS)</text>
+<rect x="423.0" y="60" width="64" height="46" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="455.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">:443</text>
+<line x1="455.0" y1="108" x2="455.0" y2="152" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="455.0" y="168" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">which door</text>
+<rect x="493.0" y="60" width="130" height="46" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="558.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">/items/17</text>
+<line x1="558.0" y1="108" x2="558.0" y2="120" stroke="#059669" stroke-width="1.4"/>
+<text x="558.0" y="136" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="600">which thing</text>
+<rect x="629.0" y="60" width="120" height="46" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="689.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">?lang=en</text>
+<line x1="689.0" y1="108" x2="689.0" y2="152" stroke="#dc2626" stroke-width="1.4"/>
+<text x="689.0" y="168" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="600">extra wishes</text>
+<rect x="755.0" y="60" width="90" height="46" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="800.0" y="88.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">#price</text>
+<line x1="800.0" y1="108" x2="800.0" y2="120" stroke="#6b7280" stroke-width="1.4"/>
+<text x="800.0" y="136" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="600">spot on the page</text>
+<text x="460" y="212" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">443 is the normal door for https, so it is usually left out.</text>
+</svg>

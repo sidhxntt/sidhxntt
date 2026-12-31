@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="The N+1 problem" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<text x="225" y="28" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="700">Lazy: 101 trips</text>
+<rect x="30" y="130" width="120" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Program</text>
+<rect x="300" y="130" width="120" height="60" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="360.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Database</text>
+<text x="695" y="28" font-size="17" fill="#059669" text-anchor="middle" font-weight="700">Eager: 2 trips</text>
+<rect x="500" y="130" width="120" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="560.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Program</text>
+<rect x="770" y="130" width="120" height="60" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="830.0" y="165.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Database</text>
+<line x1="152" y1="70" x2="298" y2="70" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="225" y="64" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">all authors</text>
+<line x1="152" y1="108" x2="298" y2="108" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<text x="225" y="102" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">books of author 1</text>
+<line x1="152" y1="146" x2="298" y2="146" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<text x="225" y="140" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">books of author 2</text>
+<line x1="152" y1="184" x2="298" y2="184" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<text x="225" y="178" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">books of author 3</text>
+<text x="225" y="222" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">...</text>
+<line x1="152" y1="260" x2="298" y2="260" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<text x="225" y="254" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">books of author 100</text>
+<line x1="622" y1="142" x2="768" y2="142" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="695" y="132" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">all authors</text>
+<line x1="622" y1="178" x2="768" y2="178" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="695" y="168" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">books of 1 to 100</text>
+<text x="695" y="300" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">the same result</text>
+<text x="225" y="300" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">every arrow costs a round trip</text>
+</svg>

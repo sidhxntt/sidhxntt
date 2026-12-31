@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Two paths of RAG" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="16" y="14" width="888" height="96" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="6 4"/>
+<text x="28" y="34" font-size="13" fill="#6b7280" text-anchor="start" font-weight="600"></text>
+<rect x="16" y="170" width="888" height="96" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="6 4"/>
+<text x="28" y="190" font-size="13" fill="#6b7280" text-anchor="start" font-weight="600"></text>
+<line x1="154.0" y1="69.0" x2="186.0" y2="69.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="314.0" y1="69.0" x2="346.0" y2="69.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="484.0" y1="69.0" x2="516.0" y2="69.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="154.0" y1="225.0" x2="186.0" y2="225.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="314.0" y1="225.0" x2="346.0" y2="225.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="484.0" y1="225.0" x2="516.0" y2="225.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="674.0" y1="225.0" x2="706.0" y2="225.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="561.5" y1="98.0" x2="448.5" y2="196.0" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="30" y="44" width="120" height="50" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="90.0" y="74.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Documents</text>
+<rect x="190" y="44" width="120" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="250.0" y="74.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Clean up</text>
+<rect x="350" y="44" width="130" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="415.0" y="74.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Cut, label</text>
+<rect x="520" y="44" width="150" height="50" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="595.0" y="66.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Two registers</text>
+<text x="595.0" y="86.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">meaning + words</text>
+<rect x="30" y="200" width="120" height="50" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="90.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Question</text>
+<rect x="190" y="200" width="120" height="50" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="250.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Rewrite</text>
+<rect x="350" y="200" width="130" height="50" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="415.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Search</text>
+<text x="415.0" y="242.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">and filter</text>
+<rect x="520" y="200" width="150" height="50" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="595.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Look closely</text>
+<text x="595.0" y="242.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">50 become 5</text>
+<rect x="710" y="200" width="180" height="50" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="800.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Answer</text>
+<text x="800.0" y="242.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">with source</text>
+<text x="790" y="66" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="400">beforehand,</text>
+<text x="790" y="86" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="400">in peace</text>
+<text x="460.0" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">The answer can only be as good as the five pieces that arrive on the right.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Map cells with the store that serves them and the riding time; a river cuts the area" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="390" rx="14" fill="#ffffff"/>
+<polygon points="84.0,22.0 122.1,44.0 122.1,88.0 84.0,110.0 45.9,88.0 45.9,44.0" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+<text x="84" y="72" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="700">14 min</text>
+<polygon points="162.0,22.0 200.1,44.0 200.1,88.0 162.0,110.0 123.9,88.0 123.9,44.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="162" y="72" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">9 min</text>
+<polygon points="240.0,22.0 278.1,44.0 278.1,88.0 240.0,110.0 201.9,88.0 201.9,44.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="240" y="72" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">10 min</text>
+<polygon points="318.0,22.0 356.1,44.0 356.1,88.0 318.0,110.0 279.9,88.0 279.9,44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="318" y="72" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">24 min</text>
+<polygon points="396.0,22.0 434.1,44.0 434.1,88.0 396.0,110.0 357.9,88.0 357.9,44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="396" y="72" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">27 min</text>
+<polygon points="123.0,90.0 161.1,112.0 161.1,156.0 123.0,178.0 84.9,156.0 84.9,112.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="123" y="140" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">10 min</text>
+<polygon points="201.0,90.0 239.1,112.0 239.1,156.0 201.0,178.0 162.9,156.0 162.9,112.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="201" y="140" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">5 min</text>
+<polygon points="279.0,90.0 317.1,112.0 317.1,156.0 279.0,178.0 240.9,156.0 240.9,112.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="279" y="140" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">6 min</text>
+<polygon points="357.0,90.0 395.1,112.0 395.1,156.0 357.0,178.0 318.9,156.0 318.9,112.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="357" y="140" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">21 min</text>
+<polygon points="435.0,90.0 473.1,112.0 473.1,156.0 435.0,178.0 396.9,156.0 396.9,112.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="435" y="140" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">25 min</text>
+<polygon points="84.0,158.0 122.1,180.0 122.1,224.0 84.0,246.0 45.9,224.0 45.9,180.0" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+<text x="84" y="208" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="700">11 min</text>
+<polygon points="162.0,158.0 200.1,180.0 200.1,224.0 162.0,246.0 123.9,224.0 123.9,180.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="162" y="208" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">6 min</text>
+<polygon points="240.0,158.0 278.1,180.0 278.1,224.0 240.0,246.0 201.9,224.0 201.9,180.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="240" y="216" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">2 min</text>
+<text x="240" y="196" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="700">STORE 7</text>
+<polygon points="318.0,158.0 356.1,180.0 356.1,224.0 318.0,246.0 279.9,224.0 279.9,180.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="318" y="208" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">19 min</text>
+<polygon points="396.0,158.0 434.1,180.0 434.1,224.0 396.0,246.0 357.9,224.0 357.9,180.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="396" y="208" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">23 min</text>
+<polygon points="123.0,226.0 161.1,248.0 161.1,292.0 123.0,314.0 84.9,292.0 84.9,248.0" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+<text x="123" y="276" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="700">13 min</text>
+<polygon points="201.0,226.0 239.1,248.0 239.1,292.0 201.0,314.0 162.9,292.0 162.9,248.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="201" y="276" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">8 min</text>
+<polygon points="279.0,226.0 317.1,248.0 317.1,292.0 279.0,314.0 240.9,292.0 240.9,248.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="279" y="276" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="700">7 min</text>
+<polygon points="357.0,226.0 395.1,248.0 395.1,292.0 357.0,314.0 318.9,292.0 318.9,248.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="357" y="276" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">20 min</text>
+<polygon points="435.0,226.0 473.1,248.0 473.1,292.0 435.0,314.0 396.9,292.0 396.9,248.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.4"/>
+<text x="435" y="276" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="700">26 min</text>
+<path d="M 279 14 L 279 88 L 318 112 L 318 156 L 279 180 L 279 224 L 318 248 L 318 330" fill="none" stroke="#2563eb" stroke-width="7" opacity=".6" stroke-linejoin="round"/>
+<text x="318" y="352" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">river, no bridge nearby</text>
+<text x="520" y="60" font-size="16" fill="#1f2937" text-anchor="start" font-weight="700">What the lookup table says</text>
+<rect x="520" y="84" width="110" height="44" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="575.0" y="111.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">cell 8a1f</text>
+<rect x="640" y="84" width="256" height="44" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="768.0" y="111.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">store 7, 6 min</text>
+<rect x="520" y="142" width="110" height="44" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="575.0" y="169.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">cell 8a20</text>
+<rect x="640" y="142" width="256" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="768.0" y="169.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">store 7, 14 min</text>
+<rect x="520" y="200" width="110" height="44" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="575.0" y="227.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">cell 8a21</text>
+<rect x="640" y="200" width="256" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="768.0" y="227.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">another store: riding is 21 min</text>
+<text x="520" y="290" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">The cell over the river is close on the map</text>
+<text x="520" y="312" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">and far away for a rider.</text>
+</svg>

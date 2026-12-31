@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Four different failures all look like silence to the client" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="340" rx="14" fill="#ffffff"/>
+<rect x="24" y="30" width="90" height="40" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="69.0" y="55.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<rect x="500" y="30" width="90" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="545.0" y="55.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Server</text>
+<line x1="116" y1="42" x2="285.9" y2="42" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="299.9" y="48" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="700">✕</text>
+<text x="620" y="48" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700">Request got lost</text>
+<text x="620" y="67" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="400">the server never heard of it</text>
+<rect x="24" y="100" width="90" height="40" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="69.0" y="125.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<rect x="500" y="100" width="90" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="545.0" y="125.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Server</text>
+<line x1="116" y1="112" x2="496" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="620" y="118" font-size="15" fill="#d97706" text-anchor="start" font-weight="700">Server is dead or stuck</text>
+<text x="620" y="137" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="400">it got the request and did nothing</text>
+<rect x="24" y="170" width="90" height="40" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="69.0" y="195.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<rect x="500" y="170" width="90" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="545.0" y="195.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Server</text>
+<line x1="116" y1="182" x2="496" y2="182" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<line x1="498" y1="200" x2="307.0" y2="200" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="295.0" y="206" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="700">✕</text>
+<text x="620" y="188" font-size="15" fill="#dc2626" text-anchor="start" font-weight="700">Answer got lost</text>
+<text x="620" y="207" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="600">the work WAS done</text>
+<rect x="24" y="240" width="90" height="40" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="69.0" y="265.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<rect x="500" y="240" width="90" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="545.0" y="265.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Server</text>
+<line x1="116" y1="252" x2="496" y2="252" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<line x1="498" y1="270" x2="192.39999999999998" y2="270" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="178.39999999999998" y="275" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="700">...</text>
+<text x="620" y="258" font-size="15" fill="#2563eb" text-anchor="start" font-weight="700">It is just slow</text>
+<text x="620" y="277" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="400">the answer is still coming</text>
+<text x="460" y="326" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">From the left side you cannot tell these apart. You only notice that time passes.</text>
+</svg>

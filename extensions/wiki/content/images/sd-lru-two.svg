@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Table plus doubly linked list" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<rect x="20" y="40" width="150" height="180" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="95" y="64" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="700">Table</text>
+<rect x="40" y="78" width="110" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="95.0" y="101.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">"a"</text>
+<rect x="40" y="124" width="110" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="95.0" y="147.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">"b"</text>
+<rect x="40" y="170" width="110" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="95.0" y="193.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">"c"</text>
+<rect x="230" y="110" width="90" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="350" y="110" width="90" height="60" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="395.0" y="145.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">c: value</text>
+<rect x="500" y="110" width="90" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="545.0" y="145.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">a: value</text>
+<rect x="650" y="110" width="90" height="60" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="695.0" y="145.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">b: value</text>
+<rect x="800" y="110" width="90" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="322" y1="130" x2="347" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="347" y1="150" x2="322" y2="150" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="442" y1="130" x2="497" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="497" y1="150" x2="442" y2="150" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="592" y1="130" x2="647" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="647" y1="150" x2="592" y2="150" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="742" y1="130" x2="797" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="797" y1="150" x2="742" y2="150" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="154" y1="96" x2="540" y2="106" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a2563eb)"/>
+<text x="395" y="196" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="400">just used</text>
+<text x="695" y="196" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="400">goes out next</text>
+<text x="275" y="196" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">bookend</text>
+<text x="845" y="196" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">bookend</text>
+<text x="460" y="256" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The table finds the link in one step, and the chain moves it to the front in one step.</text>
+</svg>

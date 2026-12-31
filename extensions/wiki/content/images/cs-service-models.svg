@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Who looks after what" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<text x="238" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Own computers</text>
+<rect x="170" y="50" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="238" y="77" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="170" y="102" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="238" y="129" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="170" y="154" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="238" y="181" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="170" y="206" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="238" y="233" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="170" y="258" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="238" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="170" y="310" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="238" y="337" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<text x="388" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">IaaS</text>
+<rect x="320" y="50" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="388" y="77" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="320" y="102" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="388" y="129" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="320" y="154" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="388" y="181" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="320" y="206" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="388" y="233" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="320" y="258" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="388" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="320" y="310" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="388" y="337" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<text x="538" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">PaaS</text>
+<rect x="470" y="50" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="538" y="77" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="470" y="102" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="538" y="129" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="470" y="154" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="538" y="181" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="470" y="206" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="538" y="233" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="470" y="258" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="538" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="470" y="310" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="538" y="337" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<text x="688" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">FaaS</text>
+<rect x="620" y="50" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="688" y="77" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="620" y="102" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="688" y="129" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you: functions</text>
+<rect x="620" y="154" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="688" y="181" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="620" y="206" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="688" y="233" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="620" y="258" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="688" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="620" y="310" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="688" y="337" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<text x="838" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">SaaS</text>
+<rect x="770" y="50" width="136" height="44" rx="6" fill="#2563eb" fill-opacity="0.16" stroke="#2563eb" stroke-width="1.8"/>
+<text x="838" y="77" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">you</text>
+<rect x="770" y="102" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="838" y="129" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="770" y="154" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="838" y="181" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="770" y="206" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="838" y="233" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="770" y="258" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="838" y="285" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<rect x="770" y="310" width="136" height="44" rx="6" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="1.8"/>
+<text x="838" y="337" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">provider</text>
+<text x="158" y="77" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="400">Data and access</text>
+<text x="158" y="129" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="400">Application</text>
+<text x="158" y="181" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="400">Runtime</text>
+<text x="158" y="233" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="400">Operating system</text>
+<text x="158" y="285" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="400">Virtualisation</text>
+<text x="158" y="337" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="400">Hardware, building</text>
+<text x="460" y="388" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="700">the first row stays blue everywhere</text>
+</svg>

@@ -111,4 +111,43 @@ export default defineSchema({
   })
     .index("by_post_and_day", ["postId", "day"])
     .index("by_day", ["day"]),
+
+  // The wiki (extensions/wiki). Read-only on the site: nothing in this
+  // deployment writes these three tables. `npm run wiki:load` fills them with
+  // `convex import`, from the files in extensions/wiki/content.
+  wikiPages: defineTable({
+    book: v.string(),
+    slug: v.string(),
+    title: v.string(),
+    section: v.string(),
+    group: v.string(),
+    // position in the whole book, so previous/next follow the reading order
+    order: v.number(),
+    icon: v.string(),
+    // a picture's address, or a plain colour (#rrggbb)
+    cover: v.string(),
+    coverPosition: v.string(),
+    summary: v.string(),
+    minutes: v.number(),
+  })
+    .index("by_book_and_slug", ["book", "slug"])
+    .index("by_book_and_order", ["book", "order"])
+    .searchIndex("search_title", { searchField: "title" }),
+
+  // The text of each page, apart from the rest so lists stay small.
+  wikiBodies: defineTable({
+    book: v.string(),
+    slug: v.string(),
+    html: v.string(),
+    toc: v.array(v.object({ id: v.string(), text: v.string() })),
+    // plain words, for search
+    text: v.string(),
+  })
+    .index("by_book_and_slug", ["book", "slug"])
+    .searchIndex("search_text", { searchField: "text" }),
+
+  wikiPictures: defineTable({
+    name: v.string(),
+    svg: v.string(),
+  }).index("by_name", ["name"]),
 });

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Bagging versus boosting" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="340" rx="14" fill="#ffffff"/>
+<text x="220" y="28" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">Bagging: side by side</text>
+<text x="690" y="28" font-size="16" fill="#d97706" text-anchor="middle" font-weight="700">Boosting: one after another</text>
+<rect x="150" y="46" width="140" height="38" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="220.0" y="70.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Data</text>
+<line x1="190" y1="86" x2="90" y2="116" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="35" y="120" width="110" height="38" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="90.0" y="144.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">sample 1</text>
+<line x1="90" y1="160" x2="90" y2="184" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="35" y="188" width="110" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="215.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">tree 1</text>
+<line x1="90" y1="234" x2="190" y2="264" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="220" y1="86" x2="220" y2="116" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="165" y="120" width="110" height="38" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="220.0" y="144.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">sample 2</text>
+<line x1="220" y1="160" x2="220" y2="184" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="165" y="188" width="110" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="220.0" y="215.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">tree 2</text>
+<line x1="220" y1="234" x2="220" y2="264" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="250" y1="86" x2="350" y2="116" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="295" y="120" width="110" height="38" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="350.0" y="144.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">sample 3</text>
+<line x1="350" y1="160" x2="350" y2="184" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="295" y="188" width="110" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="350.0" y="215.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">tree 3</text>
+<line x1="350" y1="234" x2="250" y2="264" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="150" y="268" width="140" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="220.0" y="294.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">vote</text>
+<rect x="520" y="50" width="120" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="580.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">small tree 1</text>
+<line x1="642" y1="72" x2="696" y2="72" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="700" y="50" width="170" height="44" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="785.0" y="77.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">error left</text>
+<line x1="760" y1="96" x2="610" y2="118" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="520" y="120" width="120" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="580.0" y="147.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">small tree 2</text>
+<line x1="642" y1="142" x2="696" y2="142" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="700" y="120" width="170" height="44" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="785.0" y="147.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">less left</text>
+<line x1="760" y1="166" x2="610" y2="188" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="520" y="190" width="120" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="580.0" y="217.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">small tree 3</text>
+<line x1="642" y1="212" x2="696" y2="212" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="700" y="190" width="170" height="44" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="785.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">little left</text>
+<rect x="520" y="268" width="350" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="695.0" y="294.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">sum of all trees</text>
+<line x1="580" y1="236" x2="580" y2="266" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+</svg>

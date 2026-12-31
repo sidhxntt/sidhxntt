@@ -20,6 +20,7 @@ export function Header({ current }: { current?: "home" | "admin" }) {
           <Link href={`${BASE}#series`}>Series</Link>
           <Link href={`${BASE}#posts`}>Posts</Link>
           <Link href={`${BASE}#topics`}>Topics</Link>
+          <a href="/wiki">Wiki</a>
           <a href="/">Website</a>
         </nav>
         <div className="nl-header__end">

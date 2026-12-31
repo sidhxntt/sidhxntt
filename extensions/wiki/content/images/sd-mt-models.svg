@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Silo, bridge and pool" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<text x="156" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Silo</text>
+<text x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Bridge</text>
+<text x="764" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Pool</text>
+<rect x="20" y="60" width="84" height="140" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="62" y="84" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<rect x="32" y="98" width="60" height="20" rx="3" fill="#fff" stroke="#2563eb"/>
+<rect x="32" y="128" width="60" height="20" rx="3" fill="#fff" stroke="#2563eb"/>
+<rect x="32" y="158" width="60" height="20" rx="3" fill="#fff" stroke="#2563eb"/>
+<rect x="114" y="60" width="84" height="140" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="156" y="84" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">B</text>
+<rect x="126" y="98" width="60" height="20" rx="3" fill="#fff" stroke="#059669"/>
+<rect x="126" y="128" width="60" height="20" rx="3" fill="#fff" stroke="#059669"/>
+<rect x="126" y="158" width="60" height="20" rx="3" fill="#fff" stroke="#059669"/>
+<rect x="208" y="60" width="84" height="140" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="250" y="84" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">C</text>
+<rect x="220" y="98" width="60" height="20" rx="3" fill="#fff" stroke="#d97706"/>
+<rect x="220" y="128" width="60" height="20" rx="3" fill="#fff" stroke="#d97706"/>
+<rect x="220" y="158" width="60" height="20" rx="3" fill="#fff" stroke="#d97706"/>
+<rect x="324" y="60" width="272" height="140" rx="9" fill="#f8fafc" stroke="#6b7280" stroke-width="1.6"/>
+<rect x="334" y="74" width="78" height="112" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="373" y="96" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<rect x="344" y="108" width="58" height="16" rx="3" fill="#fff" stroke="#2563eb"/>
+<rect x="344" y="132" width="58" height="16" rx="3" fill="#fff" stroke="#2563eb"/>
+<rect x="344" y="156" width="58" height="16" rx="3" fill="#fff" stroke="#2563eb"/>
+<rect x="420" y="74" width="78" height="112" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="459" y="96" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">B</text>
+<rect x="430" y="108" width="58" height="16" rx="3" fill="#fff" stroke="#059669"/>
+<rect x="430" y="132" width="58" height="16" rx="3" fill="#fff" stroke="#059669"/>
+<rect x="430" y="156" width="58" height="16" rx="3" fill="#fff" stroke="#059669"/>
+<rect x="506" y="74" width="78" height="112" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="545" y="96" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">C</text>
+<rect x="516" y="108" width="58" height="16" rx="3" fill="#fff" stroke="#d97706"/>
+<rect x="516" y="132" width="58" height="16" rx="3" fill="#fff" stroke="#d97706"/>
+<rect x="516" y="156" width="58" height="16" rx="3" fill="#fff" stroke="#d97706"/>
+<rect x="628" y="60" width="272" height="140" rx="9" fill="#f8fafc" stroke="#6b7280" stroke-width="1.6"/>
+<rect x="644" y="70" width="240" height="16" rx="3" fill="#eff6ff" stroke="#2563eb"/>
+<text x="656" y="82" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<rect x="644" y="90" width="240" height="16" rx="3" fill="#ecfdf5" stroke="#059669"/>
+<text x="656" y="102" font-size="12" fill="#059669" text-anchor="middle" font-weight="700">B</text>
+<rect x="644" y="110" width="240" height="16" rx="3" fill="#eff6ff" stroke="#2563eb"/>
+<text x="656" y="122" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<rect x="644" y="130" width="240" height="16" rx="3" fill="#fffbeb" stroke="#d97706"/>
+<text x="656" y="142" font-size="12" fill="#d97706" text-anchor="middle" font-weight="700">C</text>
+<rect x="644" y="150" width="240" height="16" rx="3" fill="#ecfdf5" stroke="#059669"/>
+<text x="656" y="162" font-size="12" fill="#059669" text-anchor="middle" font-weight="700">B</text>
+<rect x="644" y="170" width="240" height="16" rx="3" fill="#eff6ff" stroke="#2563eb"/>
+<text x="656" y="182" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<text x="156" y="224" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">a house each</text>
+<text x="460" y="224" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">own rooms, one house</text>
+<text x="764" y="224" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">all rows in one table</text>
+<text x="460" y="262" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">cheaper to the right, stronger walls to the left</text>
+</svg>

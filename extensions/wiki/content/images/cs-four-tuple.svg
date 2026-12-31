@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Three clients connect to the same server port, each connection is unique" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="40" y="40" width="250" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="165.0" y="64.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">203.0.113.7 : 51000</text>
+<text x="165.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">Asha, first tab</text>
+<line x1="292" y1="67" x2="596" y2="147" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)"/>
+<rect x="40" y="116" width="250" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="165.0" y="140.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">203.0.113.7 : 51001</text>
+<text x="165.0" y="160.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">Asha, second tab</text>
+<line x1="292" y1="143" x2="596" y2="147" stroke="#2563eb" stroke-width="2" marker-end="url(#a2563eb)"/>
+<rect x="40" y="192" width="250" height="54" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="165.0" y="216.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">198.51.100.4 : 51000</text>
+<text x="165.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">Ben</text>
+<line x1="292" y1="219" x2="596" y2="147" stroke="#d97706" stroke-width="2" marker-end="url(#ad97706)"/>
+<rect x="600" y="110" width="280" height="74" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="740.0" y="144.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">93.184.216.34 : 443</text>
+<text x="740.0" y="164.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one listening port, three connections</text>
+<text x="460" y="300" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Change any one of the four numbers and it is a different conversation.</text>
+</svg>

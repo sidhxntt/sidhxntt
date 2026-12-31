@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Memory pyramid from registers to archive" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<polygon points="415.0,24 505.0,24 549.0,84 371.0,84" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460" y="60" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600"></text>
+<text x="170" y="60" font-size="14.5" fill="#7c3aed" text-anchor="end" font-weight="600">about 0.3 ns</text>
+<text x="752" y="60" font-size="14.5" fill="#7c3aed" text-anchor="start" font-weight="600">bytes</text>
+<polygon points="371.0,90 549.0,90 593.0,150 327.0,150" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460" y="126" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">CPU cache</text>
+<text x="170" y="126" font-size="14.5" fill="#2563eb" text-anchor="end" font-weight="600">1 to 20 ns</text>
+<text x="752" y="126" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="600">KB to MB</text>
+<polygon points="327.0,156 593.0,156 637.0,216 283.0,216" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="460" y="192" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">RAM</text>
+<text x="170" y="192" font-size="14.5" fill="#059669" text-anchor="end" font-weight="600">about 100 ns</text>
+<text x="752" y="192" font-size="14.5" fill="#059669" text-anchor="start" font-weight="600">GB</text>
+<polygon points="283.0,222 637.0,222 681.0,282 239.0,282" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460" y="258" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">SSD, hard disk</text>
+<text x="170" y="258" font-size="14.5" fill="#d97706" text-anchor="end" font-weight="600">0.1 to 10 ms</text>
+<text x="752" y="258" font-size="14.5" fill="#d97706" text-anchor="start" font-weight="600">TB</text>
+<polygon points="239.0,288 681.0,288 725.0,348 195.0,348" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="460" y="324" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Tape archive</text>
+<text x="170" y="324" font-size="14.5" fill="#6b7280" text-anchor="end" font-weight="600">seconds to minutes</text>
+<text x="752" y="324" font-size="14.5" fill="#6b7280" text-anchor="start" font-weight="600">PB</text>
+<text x="460" y="60" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Registers</text>
+<text x="170" y="14" font-size="12.5" fill="#6b7280" text-anchor="end" font-weight="400">time to read</text>
+<text x="752" y="14" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">typical size</text>
+<text x="460" y="382" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Down: larger, cheaper, slower. Everything above the orange line forgets when the power goes.</text>
+<line x1="120" y1="221" x2="800" y2="221" stroke="#d97706" stroke-width="1.8" stroke-dasharray="6 5"/>
+</svg>

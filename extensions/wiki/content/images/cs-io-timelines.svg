@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Polling, interrupt and DMA over time" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="95" y="67" font-size="16" fill="#1f2937" text-anchor="end" font-weight="700">Polling</text>
+<rect x="110" y="40" width="620" height="42" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" fill-opacity="1"/>
+<text x="420.0" y="67" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="400">asking all the time</text>
+<rect x="730" y="40" width="120" height="42" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" fill-opacity="1"/>
+<text x="790.0" y="67" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="400">carry the data</text>
+<rect x="850" y="40" width="50" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<text x="95" y="147" font-size="16" fill="#1f2937" text-anchor="end" font-weight="700">Interrupt</text>
+<rect x="110" y="120" width="180" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<text x="200.0" y="147" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="400">other work</text>
+<rect x="290" y="120" width="50" height="42" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" fill-opacity="1"/>
+<rect x="340" y="120" width="120" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<rect x="460" y="120" width="50" height="42" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" fill-opacity="1"/>
+<rect x="510" y="120" width="120" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<rect x="630" y="120" width="50" height="42" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" fill-opacity="1"/>
+<rect x="680" y="120" width="220" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<text x="790.0" y="147" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="400">other work</text>
+<line x1="290" y1="104" x2="290" y2="117" stroke="#dc2626" stroke-width="2.6" marker-end="url(#adc2626)"/>
+<line x1="460" y1="104" x2="460" y2="117" stroke="#dc2626" stroke-width="2.6" marker-end="url(#adc2626)"/>
+<line x1="630" y1="104" x2="630" y2="117" stroke="#dc2626" stroke-width="2.6" marker-end="url(#adc2626)"/>
+<text x="95" y="227" font-size="16" fill="#1f2937" text-anchor="end" font-weight="700">DMA</text>
+<rect x="110" y="200" width="30" height="42" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" fill-opacity="1"/>
+<rect x="140" y="200" width="560" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<text x="420.0" y="227" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="400">other work, undisturbed</text>
+<rect x="700" y="200" width="30" height="42" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" fill-opacity="1"/>
+<rect x="730" y="200" width="170" height="42" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" fill-opacity="1"/>
+<text x="815.0" y="227" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="400">other work</text>
+<line x1="700" y1="184" x2="700" y2="197" stroke="#dc2626" stroke-width="2.6" marker-end="url(#adc2626)"/>
+<text x="110" y="286" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">red arrow: the bell rings · orange: the processor carries data itself · purple: give the order, finish</text>
+</svg>

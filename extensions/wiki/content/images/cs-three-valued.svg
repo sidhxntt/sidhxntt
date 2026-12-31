@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="Three-valued logic" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="270" rx="14" fill="#ffffff"/>
+<text x="255" y="28" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">AND: the weakest wins</text>
+<text x="210" y="60" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">true</text>
+<text x="145" y="96" font-size="14" fill="#059669" text-anchor="end" font-weight="700">true</text>
+<rect x="164" y="70" width="90" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="209" y="101" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">true</text>
+<rect x="260" y="70" width="90" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="305" y="101" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">unknown</text>
+<rect x="356" y="70" width="90" height="52" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="401" y="101" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">false</text>
+<text x="306" y="60" font-size="14" fill="#d97706" text-anchor="middle" font-weight="700">unknown</text>
+<text x="145" y="156" font-size="14" fill="#d97706" text-anchor="end" font-weight="700">unknown</text>
+<rect x="164" y="130" width="90" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="209" y="161" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">unknown</text>
+<rect x="260" y="130" width="90" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="305" y="161" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">unknown</text>
+<rect x="356" y="130" width="90" height="52" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="401" y="161" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">false</text>
+<text x="402" y="60" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">false</text>
+<text x="145" y="216" font-size="14" fill="#dc2626" text-anchor="end" font-weight="700">false</text>
+<rect x="164" y="190" width="90" height="52" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="209" y="221" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">false</text>
+<rect x="260" y="190" width="90" height="52" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="305" y="221" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">false</text>
+<rect x="356" y="190" width="90" height="52" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="401" y="221" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">false</text>
+<text x="705" y="28" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">OR: the strongest wins</text>
+<text x="660" y="60" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">true</text>
+<text x="595" y="96" font-size="14" fill="#059669" text-anchor="end" font-weight="700">true</text>
+<rect x="614" y="70" width="90" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="659" y="101" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">true</text>
+<rect x="710" y="70" width="90" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="755" y="101" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">true</text>
+<rect x="806" y="70" width="90" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="851" y="101" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">true</text>
+<text x="756" y="60" font-size="14" fill="#d97706" text-anchor="middle" font-weight="700">unknown</text>
+<text x="595" y="156" font-size="14" fill="#d97706" text-anchor="end" font-weight="700">unknown</text>
+<rect x="614" y="130" width="90" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="659" y="161" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">true</text>
+<rect x="710" y="130" width="90" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="755" y="161" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">unknown</text>
+<rect x="806" y="130" width="90" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="851" y="161" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">unknown</text>
+<text x="852" y="60" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="700">false</text>
+<text x="595" y="216" font-size="14" fill="#dc2626" text-anchor="end" font-weight="700">false</text>
+<rect x="614" y="190" width="90" height="52" rx="7" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="659" y="221" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">true</text>
+<rect x="710" y="190" width="90" height="52" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="755" y="221" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">unknown</text>
+<rect x="806" y="190" width="90" height="52" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="851" y="221" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">false</text>
+</svg>

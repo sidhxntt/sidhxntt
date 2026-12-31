@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="A paused client keeps working after its lock expired, and a fencing token stops it" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<text x="24" y="75" font-size="15" fill="#1f2937" text-anchor="start" font-weight="600">Worker A</text>
+<line x1="120" y1="70" x2="896" y2="70" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="24" y="175" font-size="15" fill="#1f2937" text-anchor="start" font-weight="600">Worker B</text>
+<line x1="120" y1="170" x2="896" y2="170" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="24" y="295" font-size="15" fill="#1f2937" text-anchor="start" font-weight="600">Database</text>
+<line x1="120" y1="290" x2="896" y2="290" stroke="#cbd5e1" stroke-width="1.8"/>
+<rect x="140" y="50" width="250" height="40" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="265.0" y="75.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A holds the lock, token 33</text>
+<line x1="390" y1="28" x2="390" y2="330" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="396" y="36" font-size="13" fill="#dc2626" text-anchor="start" font-weight="400">lock expires</text>
+<rect x="220" y="98" width="400" height="28" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="420.0" y="117.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">A is frozen (GC pause, slow disk, lost network)</text>
+<rect x="430" y="150" width="220" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="540.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">B holds the lock, token 34</text>
+<line x1="560" y1="192" x2="560" y2="266" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="478" y="270" width="166" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="561.0" y="296.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">write, token 34</text>
+<text x="561" y="334" font-size="13" fill="#059669" text-anchor="middle" font-weight="600">accepted</text>
+<rect x="690" y="50" width="150" height="40" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="765.0" y="75.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A wakes up</text>
+<line x1="766" y1="92" x2="766" y2="266" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<rect x="684" y="270" width="166" height="42" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="767.0" y="296.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">write, token 33</text>
+<text x="767" y="334" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="600">refused: 33 &lt; 34</text>
+<text x="460" y="378" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">The lock could not stop A. The database could, because it remembers the highest token it has seen.</text>
+</svg>

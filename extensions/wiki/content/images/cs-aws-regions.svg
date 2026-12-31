@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Regions and zones" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="190" y="24" width="430" height="270" rx="12" fill="#2563eb" fill-opacity="0.05" stroke="#2563eb" stroke-width="2"/>
+<text x="210" y="48" font-size="15.5" fill="#2563eb" text-anchor="start" font-weight="700">Region eu-central-1 (Frankfurt)</text>
+<rect x="210" y="64" width="124" height="170" rx="8" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="1.8"/>
+<text x="272" y="86" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">Zone a</text>
+<rect x="222" y="98" width="100" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="272.0" y="123.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Data centre</text>
+<rect x="222" y="146" width="100" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="272.0" y="171.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Data centre</text>
+<rect x="348" y="64" width="124" height="170" rx="8" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="1.8"/>
+<text x="410" y="86" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">Zone b</text>
+<rect x="360" y="98" width="100" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="410.0" y="123.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Data centre</text>
+<rect x="360" y="146" width="100" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="410.0" y="171.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Data centre</text>
+<rect x="486" y="64" width="124" height="170" rx="8" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="1.8"/>
+<text x="548" y="86" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">Zone c</text>
+<rect x="498" y="98" width="100" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="548.0" y="123.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Data centre</text>
+<rect x="498" y="146" width="100" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="548.0" y="171.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Data centre</text>
+<text x="405" y="282" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">own power, own network, some kilometres apart</text>
+<text x="405" y="258" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">connected by very fast lines, about 1 ms</text>
+<text x="405" y="280" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400"></text>
+<rect x="20" y="70" width="130" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="85.0" y="98.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Edge: Hamburg</text>
+<line x1="152" y1="93" x2="187" y2="93" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<rect x="20" y="140" width="130" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="85.0" y="168.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Edge: Vienna</text>
+<line x1="152" y1="163" x2="187" y2="163" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<rect x="20" y="210" width="130" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="85.0" y="238.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Edge: Milan</text>
+<line x1="152" y1="233" x2="187" y2="233" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<rect x="690" y="24" width="210" height="270" rx="12" fill="#7c3aed" fill-opacity="0.05" stroke="#7c3aed" stroke-width="2"/>
+<text x="795" y="48" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="700">Region ap-south-1</text>
+<text x="795" y="70" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="400">(Mumbai)</text>
+<rect x="715" y="100" width="160" height="46" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="795.0" y="128.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">3 zones of its own</text>
+<text x="795" y="190" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">knows nothing about</text>
+<text x="795" y="210" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">Frankfurt, unless you copy</text>
+<path d="M622 160 L686 160" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>

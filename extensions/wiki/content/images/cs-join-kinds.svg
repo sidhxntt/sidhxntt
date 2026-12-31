@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="Four kinds of join on the same two tables" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<text x="70" y="52" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="700">customer</text>
+<rect x="20" y="60" width="100" height="27" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="78.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1 Asha</text>
+<rect x="20" y="92" width="100" height="27" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="110.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">2 Ben</text>
+<rect x="20" y="124" width="100" height="27" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="142.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">3 Chen</text>
+<text x="190" y="52" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="700">orders</text>
+<rect x="140" y="60" width="100" height="27" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="190.0" y="78.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">10 for 1</text>
+<rect x="140" y="92" width="100" height="27" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="190.0" y="110.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">11 for 1</text>
+<rect x="140" y="124" width="100" height="27" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="190.0" y="142.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">12 for 2</text>
+<rect x="140" y="156" width="100" height="27" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="190.0" y="174.5" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">13 for ?</text>
+<text x="360" y="34" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">INNER</text>
+<rect x="290" y="60" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="360.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 10</text>
+<rect x="290" y="96" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="360.0" y="116.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 11</text>
+<rect x="290" y="132" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="360.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Ben + 12</text>
+<text x="516" y="34" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">LEFT</text>
+<rect x="446" y="60" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="516.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 10</text>
+<rect x="446" y="96" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="516.0" y="116.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 11</text>
+<rect x="446" y="132" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="516.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Ben + 12</text>
+<rect x="446" y="168" width="140" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="516.0" y="188.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Chen + empty</text>
+<text x="672" y="34" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">RIGHT</text>
+<rect x="602" y="60" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="672.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 10</text>
+<rect x="602" y="96" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="672.0" y="116.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 11</text>
+<rect x="602" y="132" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="672.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Ben + 12</text>
+<rect x="602" y="168" width="140" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="672.0" y="188.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">empty + 13</text>
+<text x="828" y="34" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">FULL</text>
+<rect x="758" y="60" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="828.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 10</text>
+<rect x="758" y="96" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="828.0" y="116.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Asha + 11</text>
+<rect x="758" y="132" width="140" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="828.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Ben + 12</text>
+<rect x="758" y="168" width="140" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="828.0" y="188.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Chen + empty</text>
+<rect x="758" y="204" width="140" height="30" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="828.0" y="224.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">empty + 13</text>
+<text x="580" y="290" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Green: rows with a partner, the same in all four.</text>
+<text x="580" y="314" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Red: rows without a partner. The kind of join decides who may stay.</text>
+</svg>

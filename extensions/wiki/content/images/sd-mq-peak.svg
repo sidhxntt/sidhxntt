@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Requests arriving in a peak and the steady rate of the database" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="330" rx="14" fill="#ffffff"/>
+<line x1="80" y1="260" x2="890" y2="260" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="80" y1="260" x2="80" y2="28" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="880" y="284" font-size="13" fill="#6b7280" text-anchor="end" font-weight="400">time</text>
+<polygon points="220,180.0 256,60.0 384,55.0 436,180.0" fill="#d97706" opacity=".18"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,220.0 200,215.0 256,60.0 384,55.0 448,210.0 640,225.0 880,225.0"/>
+<polyline fill="none" stroke="#059669" stroke-width="3" points="80,220.0 200,215.0 220,180.0 768,180.0 776,225.0 880,225.0"/>
+<text x="320" y="130.0" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">waits in the queue</text>
+<text x="416" y="70.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="600">work arriving</text>
+<text x="576" y="170.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="600">work done, always the same pace</text>
+<text x="460" y="316" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The orange mountain is worked off during the quiet time after it.</text>
+</svg>

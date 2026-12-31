@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Two writes on servers whose clocks differ by 50 ms" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="24" y="90" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700">Server A</text>
+<text x="24" y="108" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">clock is right</text>
+<line x1="190" y1="92" x2="890" y2="92" stroke="#cbd5e1" stroke-width="1.8" marker-end="url(#acbd5e1)"/>
+<text x="24" y="190" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700">Server B</text>
+<text x="24" y="208" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">clock is 50 ms behind</text>
+<line x1="190" y1="192" x2="890" y2="192" stroke="#cbd5e1" stroke-width="1.8" marker-end="url(#acbd5e1)"/>
+<rect x="280" y="62" width="230" height="58" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="395.0" y="88.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">address = Delhi</text>
+<text x="395.0" y="108.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">stamped 10:00:00.100</text>
+<rect x="560" y="162" width="230" height="58" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="675.0" y="188.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">address = Pune</text>
+<text x="675.0" y="208.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">stamped 10:00:00.080</text>
+<text x="395" y="48" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">happens first</text>
+<text x="675" y="240" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">happens 30 ms later</text>
+<line x1="512" y1="100" x2="570" y2="158" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a6b7280)"/>
+<text x="460" y="282" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="600">"Keep the newest time stamp" keeps Delhi and silently loses Pune.</text>
+</svg>

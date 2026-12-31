@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 190" width="920" height="190" role="img" aria-label="ECS pipeline" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="190" rx="14" fill="#ffffff"/>
+<rect x="20" y="30" width="152" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="96.0" y="57.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">git push</text>
+<text x="96.0" y="77.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">commit e4f5a6b</text>
+<line x1="174" y1="60" x2="199" y2="60" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="202" y="30" width="152" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="278.0" y="57.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Tests</text>
+<text x="278.0" y="77.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">green?</text>
+<line x1="356" y1="60" x2="381" y2="60" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="384" y="30" width="152" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="57.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Image</text>
+<text x="460.0" y="77.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">to ECR</text>
+<line x1="538" y1="60" x2="563" y2="60" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="566" y="30" width="152" height="60" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="642.0" y="57.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">New recipe</text>
+<text x="642.0" y="77.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">revision 8</text>
+<line x1="720" y1="60" x2="745" y2="60" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="748" y="30" width="152" height="60" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="824.0" y="57.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Service</text>
+<text x="824.0" y="77.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">new ones first</text>
+<path d="M824 92 C 824 150, 650 150, 642 93" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#adc2626)"/>
+<text x="733" y="160" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="400">not healthy? back to revision 7</text>
+<text x="260" y="140" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">nobody has to log in anywhere</text>
+</svg>

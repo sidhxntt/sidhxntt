@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Column encodings: dictionary, run length and delta" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<text x="155" y="28" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">Dictionary</text>
+<text x="460" y="28" font-size="16" fill="#d97706" text-anchor="middle" font-weight="700">Run length</text>
+<text x="765" y="28" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">Differences</text>
+<rect x="30" y="44" width="80" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="62.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Pune</text>
+<rect x="200" y="44" width="40" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="220.0" y="62.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="30" y="74" width="80" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="92.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Delhi</text>
+<rect x="200" y="74" width="40" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="220.0" y="92.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="30" y="104" width="80" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="122.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Pune</text>
+<rect x="200" y="104" width="40" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="220.0" y="122.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="30" y="134" width="80" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="152.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Pune</text>
+<rect x="200" y="134" width="40" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="220.0" y="152.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="30" y="164" width="80" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="70.0" y="182.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Delhi</text>
+<rect x="200" y="164" width="40" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="220.0" y="182.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<line x1="116" y1="117" x2="192" y2="117" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="155" y="224" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">0 = Pune, 1 = Delhi</text>
+<rect x="345" y="44" width="80" height="26" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="385.0" y="62.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">March</text>
+<rect x="345" y="74" width="80" height="26" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="385.0" y="92.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">March</text>
+<rect x="345" y="104" width="80" height="26" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="385.0" y="122.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">March</text>
+<rect x="345" y="134" width="80" height="26" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="385.0" y="152.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">March</text>
+<rect x="345" y="164" width="80" height="26" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="385.0" y="182.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">March</text>
+<line x1="432" y1="117" x2="488" y2="117" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="494" y="98" width="90" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="539.0" y="122.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">March × 5</text>
+<text x="460" y="224" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">one entry for many</text>
+<rect x="650" y="44" width="80" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="62.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1000</text>
+<rect x="810" y="44" width="66" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="843.0" y="62.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1000</text>
+<rect x="650" y="74" width="80" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="92.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1001</text>
+<rect x="810" y="74" width="66" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="843.0" y="92.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">+1</text>
+<rect x="650" y="104" width="80" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="122.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1002</text>
+<rect x="810" y="104" width="66" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="843.0" y="122.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">+1</text>
+<rect x="650" y="134" width="80" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="152.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1003</text>
+<rect x="810" y="134" width="66" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="843.0" y="152.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">+1</text>
+<rect x="650" y="164" width="80" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="182.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1004</text>
+<rect x="810" y="164" width="66" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="843.0" y="182.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">+1</text>
+<line x1="736" y1="117" x2="804" y2="117" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="765" y="224" font-size="14" fill="#059669" text-anchor="middle" font-weight="600">small numbers need few bits</text>
+<text x="460" y="264" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">All three work only because similar values lie next to each other.</text>
+</svg>

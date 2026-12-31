@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Lineage map" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<line x1="150.0" y1="62.0" x2="192.0" y2="62.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="150.0" y1="172.0" x2="192.0" y2="172.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="340.0" y1="77.0" x2="396.0" y2="77.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="329.1" y1="146.0" x2="396.9" y2="118.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="524.0" y1="92.0" x2="586.0" y2="92.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="340.0" y1="187.3" x2="396.0" y2="198.8" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="524.0" y1="212.0" x2="586.0" y2="212.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="724.0" y1="212.0" x2="770.0" y2="212.0" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="16" y="40" width="130" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="81.0" y="67.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">raw orders</text>
+<rect x="16" y="150" width="130" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="81.0" y="177.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">raw customers</text>
+<rect x="196" y="40" width="140" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="266.0" y="67.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">clean orders</text>
+<rect x="196" y="150" width="140" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="266.0" y="177.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">clean customers</text>
+<rect x="400" y="70" width="120" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">revenue</text>
+<rect x="590" y="70" width="150" height="44" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="665.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">boss's dashboard</text>
+<rect x="400" y="190" width="120" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">features</text>
+<rect x="590" y="190" width="130" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="655.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">model</text>
+<rect x="774" y="190" width="130" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="839.0" y="217.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">letters</text>
+<text x="90" y="24" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="400">backwards: why?</text>
+<text x="830" y="24" font-size="13" fill="#d97706" text-anchor="middle" font-weight="400">forwards: who?</text>
+<text x="460.0" y="284" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Red: what is wrong. Go left to the cause. Change something on the left, and look right to see who is affected.</text>
+</svg>

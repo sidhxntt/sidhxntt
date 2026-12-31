@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Which pattern fits" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="330" rx="14" fill="#ffffff"/>
+<rect x="16" y="16" width="250" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="141.0" y="48.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Is a METHOD exchanged?</text>
+<line x1="270" y1="43" x2="306" y2="43" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="310" y="16" width="310" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="465.0" y="48.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Strategy (chosen from outside)</text>
+<rect x="640" y="16" width="264" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="772.0" y="48.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">State (changes by itself)</text>
+<rect x="16" y="86" width="250" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="141.0" y="118.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Is something CREATED?</text>
+<line x1="270" y1="113" x2="306" y2="113" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="310" y="86" width="310" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="465.0" y="118.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Factory (which kind?)</text>
+<rect x="640" y="86" width="264" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="772.0" y="118.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Builder (many settings)</text>
+<rect x="16" y="156" width="250" height="54" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="141.0" y="188.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Is something ADDED?</text>
+<line x1="270" y1="183" x2="306" y2="183" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<rect x="310" y="156" width="310" height="54" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="465.0" y="188.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Decorator (wrap around)</text>
+<rect x="640" y="156" width="264" height="54" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="772.0" y="188.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Adapter (make it fit)</text>
+<rect x="16" y="226" width="250" height="54" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="141.0" y="258.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Is something PASSED ON?</text>
+<line x1="270" y1="253" x2="306" y2="253" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<rect x="310" y="226" width="310" height="54" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="465.0" y="258.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Observer (to all), Chain (one by one)</text>
+<rect x="640" y="226" width="264" height="54" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="772.0" y="258.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Command (later, or undo)</text>
+<text x="460" y="314" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">If you answer "no" four times, you probably do not need a pattern.</text>
+</svg>

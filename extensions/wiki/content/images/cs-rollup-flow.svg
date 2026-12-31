@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Rollup: transactions are bundled on layer 2 and settled on layer 1" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="30" y="30" width="120" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="49.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">transaction 1</text>
+<line x1="152" y1="44" x2="228" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="64" width="120" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="83.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">transaction 2</text>
+<line x1="152" y1="78" x2="228" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="98" width="120" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="117.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">transaction 3</text>
+<line x1="152" y1="112" x2="228" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="132" width="120" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="151.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">transaction 4</text>
+<line x1="152" y1="146" x2="228" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="166" width="120" height="28" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="185.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">transaction 5</text>
+<line x1="152" y1="180" x2="228" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="232" y="76" width="170" height="72" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="317.0" y="109.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Sequencer</text>
+<text x="317.0" y="129.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">orders and calculates</text>
+<line x1="404" y1="112" x2="458" y2="112" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="462" y="76" width="190" height="72" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="557.0" y="109.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">One batch</text>
+<text x="557.0" y="129.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">packed data + new state</text>
+<line x1="557" y1="150" x2="557" y2="216" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="230" y="220" width="660" height="60" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="560" y="246" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="700">Layer 1: Ethereum</text>
+<text x="560" y="266" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">keeps the data, watches the deposit, decides disputes</text>
+<rect x="700" y="70" width="190" height="38" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="795.0" y="94.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">optimistic: 7 days to object</text>
+<rect x="700" y="116" width="190" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="795.0" y="140.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">ZK: proof attached</text>
+<line x1="796" y1="156" x2="796" y2="216" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a6b7280)"/>
+<text x="100" y="232" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">thousands of these</text>
+<text x="460" y="306" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">All share the cost of one entry.</text>
+</svg>

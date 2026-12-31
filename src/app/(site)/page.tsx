@@ -27,17 +27,20 @@ const RESUME = { label: "Resume", href: profile.resumeUrl };
 
 // The newsletter (extensions/newsletter), served by this site at /newsletter.
 const NEWSLETTER = { label: "Newsletter", href: "/newsletter" };
+// The wiki (extensions/wiki), served by this site at /wiki.
+const WIKI = { label: "Wiki", href: "/wiki" };
 
 // Where I write things down. URLs come from linkApps in @/data/portfolio;
 // the words here are landing-only.
 const WRITING = [
   {
-    id: "notion",
-    name: "System Design Wiki",
+    id: "wiki",
+    name: "Wiki",
     summary:
-      "My notes on designing real systems, kept as a wiki: the fundamentals first, then domain knowledge and real use cases.",
-    topics: ["APIs", "Microservice communication", "Scaling", "Caching", "Storage", "Big data"],
-    cta: "Read the wiki on Notion",
+      "Two books in plain words: computer science fundamentals first, then system design, up to real use cases.",
+    topics: ["Networks", "Databases", "Scaling", "Caching", "Big data", "AI", "Web3"],
+    cta: "Read the wiki",
+    url: WIKI.href,
   },
   {
     id: "medium",
@@ -47,8 +50,8 @@ const WRITING = [
     cta: "Read my articles on Medium",
   },
 ].flatMap((w) => {
-  const app = linkApps.find((l) => l.id === w.id);
-  return app ? [{ ...w, url: app.url }] : [];
+  const url = w.url ?? linkApps.find((l) => l.id === w.id)?.url;
+  return url ? [{ ...w, url }] : [];
 });
 
 // After the Banner Health case study: one featured project with a large
@@ -69,7 +72,8 @@ const GITHUB = profile.socials.find((s) => s.label === "GitHub");
 const PRIMARY_LINKS = profile.socials.filter((s) => s.label === "GitHub" || s.label === "LinkedIn");
 const FOOTER_LINKS = [
   ...profile.socials.filter((s) => s !== CALL && !PRIMARY_LINKS.includes(s)),
-  ...linkApps.map((l) => ({ label: l.name, url: l.url })),
+  // the Notion copy of the wiki is no longer where to read it
+  ...linkApps.filter((l) => l.id !== "notion").map((l) => ({ label: l.name, url: l.url })),
 ];
 
 export default function LandingPage() {
@@ -198,7 +202,7 @@ export default function LandingPage() {
                     ))}
                   </ul>
                   <p>
-                    <a className="nb-link" href={w.url} target="_blank" rel="noopener">
+                    <a className="nb-link" href={w.url} {...(w.url.startsWith("/") ? {} : { target: "_blank", rel: "noopener" })}>
                       {w.cta}
                     </a>
                   </p>

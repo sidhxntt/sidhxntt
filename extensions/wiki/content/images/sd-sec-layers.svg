@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="Layers of defence" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="260" rx="14" fill="#ffffff"/>
+<rect x="20" y="60" width="158" height="76" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="99.0" y="95.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Entrance</text>
+<text x="99.0" y="115.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">too many? strange?</text>
+<line x1="181" y1="98" x2="197" y2="98" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="200" y="60" width="158" height="76" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="279.0" y="95.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Identity</text>
+<text x="279.0" y="115.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">who are you?</text>
+<line x1="361" y1="98" x2="377" y2="98" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="380" y="60" width="158" height="76" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="459.0" y="95.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Permission</text>
+<text x="459.0" y="115.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">is it yours?</text>
+<line x1="541" y1="98" x2="557" y2="98" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="560" y="60" width="158" height="76" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="639.0" y="95.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Encryption</text>
+<text x="639.0" y="115.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">useless without key</text>
+<line x1="721" y1="98" x2="737" y2="98" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="740" y="60" width="158" height="76" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="819.0" y="95.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Log</text>
+<text x="819.0" y="115.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">who was there?</text>
+<text x="188" y="166" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="400">fails: forged sender</text>
+<text x="368" y="188" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="400">fails: stolen password</text>
+<text x="548" y="166" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="400">fails: card opens all rooms</text>
+<text x="728" y="188" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="400">fails: stolen disk</text>
+<text x="460" y="232" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Ask at each layer: and if this one fails, what then?</text>
+</svg>

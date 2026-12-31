@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Three watchers agree that the primary is gone and promote the replica" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<rect x="16" y="14" width="286" height="230" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="159" y="42" font-size="15.5" fill="#6b7280" text-anchor="middle" font-weight="700">1. Normal</text>
+<rect x="36" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="73.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 1</text>
+<rect x="122" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="159.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 2</text>
+<rect x="208" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="245.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 3</text>
+<rect x="38" y="150" width="108" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="92.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary</text>
+<rect x="172" y="150" width="108" height="52" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="226.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Copy</text>
+<line x1="149" y1="176" x2="169" y2="176" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="73" y1="98" x2="92" y2="146" stroke="#6b7280" stroke-width="1.2" marker-end="url(#a6b7280)"/>
+<line x1="159" y1="98" x2="92" y2="146" stroke="#6b7280" stroke-width="1.2" marker-end="url(#a6b7280)"/>
+<line x1="245" y1="98" x2="92" y2="146" stroke="#6b7280" stroke-width="1.2" marker-end="url(#a6b7280)"/>
+<text x="159" y="230" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">watchers ask every second</text>
+<rect x="317" y="14" width="286" height="230" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="460" y="42" font-size="15.5" fill="#d97706" text-anchor="middle" font-weight="700">2. Majority: it is gone</text>
+<rect x="337" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="374.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 1</text>
+<rect x="423" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 2</text>
+<rect x="509" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="546.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 3</text>
+<rect x="339" y="150" width="108" height="52" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="393.0" y="173.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary</text>
+<text x="393.0" y="193.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">silent</text>
+<rect x="473" y="150" width="108" height="52" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="527.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Copy</text>
+<line x1="374" y1="98" x2="393" y2="146" stroke="#d97706" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ad97706)"/>
+<line x1="460" y1="98" x2="393" y2="146" stroke="#d97706" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ad97706)"/>
+<line x1="546" y1="98" x2="393" y2="146" stroke="#d97706" stroke-width="1.2" stroke-dasharray="6 5" marker-end="url(#ad97706)"/>
+<text x="460" y="230" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">2 of 3 are enough</text>
+<rect x="618" y="14" width="286" height="230" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="761" y="42" font-size="15.5" fill="#059669" text-anchor="middle" font-weight="700">3. The copy leads</text>
+<rect x="638" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="675.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 1</text>
+<rect x="724" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="761.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 2</text>
+<rect x="810" y="58" width="74" height="36" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="847.0" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">Watch 3</text>
+<rect x="640" y="150" width="108" height="52" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="694.0" y="173.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary</text>
+<text x="694.0" y="193.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">silent</text>
+<rect x="774" y="150" width="108" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="828.0" y="173.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary</text>
+<text x="828.0" y="193.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">was the copy</text>
+<line x1="675" y1="98" x2="828" y2="146" stroke="#059669" stroke-width="1.2" marker-end="url(#a059669)"/>
+<line x1="761" y1="98" x2="828" y2="146" stroke="#059669" stroke-width="1.2" marker-end="url(#a059669)"/>
+<line x1="847" y1="98" x2="828" y2="146" stroke="#059669" stroke-width="1.2" marker-end="url(#a059669)"/>
+<text x="761" y="230" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">programs are told the new address</text>
+<text x="460" y="278" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">One watcher alone could be the one with the broken network cable.</text>
+</svg>
