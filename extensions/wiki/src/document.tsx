@@ -91,5 +91,11 @@ export function Document({ title, description = DESCRIPTION, path, image = IMAGE
 export async function html(page: ReactElement): Promise<Response> {
   // Next allows this import in a route handler only when it's a dynamic one
   const { renderToStaticMarkup } = await import("react-dom/server");
-  return new Response(`<!DOCTYPE html>${renderToStaticMarkup(page)}`, { headers: { "Content-Type": "text/html; charset=utf-8" } });
+  return new Response(`<!DOCTYPE html>${renderToStaticMarkup(page)}`, {
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      // Netlify keeps the page until the next deploy; browsers ask whether it changed
+      "Cache-Control": "public, max-age=0, must-revalidate",
+    },
+  });
 }
