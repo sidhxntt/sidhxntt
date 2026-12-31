@@ -268,8 +268,26 @@ body.nl > main {
   align-items: center;
   gap: 0.6rem;
 }
-@media (max-width: 880px) {
-  .nl-nav {
+@media (max-width: 1080px) {
+  .nl-nav,
+  .nl-header .places {
+    display: none;
+  }
+  .nl-header .wrap.nl-header__inner {
+    padding-right: 0;
+  }
+}
+.nl-header .nl-header__inner {
+  gap: 0;
+}
+.nl-header .nl-header__end {
+  gap: 0.6rem;
+  margin-left: auto;
+  padding-left: 14px;
+}
+/* on a phone they're in the menu */
+@media (max-width: 560px) {
+  .nl-header .nl-header__end {
     display: none;
   }
 }
@@ -1512,11 +1530,6 @@ body.nl > main {
 /* featured card: the cover's stand-in title would repeat the real one */
 .featured .cover--blank > span {
   display: none;
-}
-@media (max-width: 600px) {
-  .nl-header__end > .btn--solid {
-    display: none;
-  }
 }
 
 .read-end {
@@ -2844,7 +2857,8 @@ body.nl {
   padding-inline: 0 8px;
 }
 .nl-header__inner {
-  min-height: 3.1rem;
+  /* 3.1rem with the border, like the other bars */
+  min-height: calc(3.1rem - 2px);
   align-items: stretch;
 }
 .nl-brand {
@@ -2876,7 +2890,6 @@ body.nl {
   flex-wrap: nowrap;
   align-items: stretch;
   gap: 0;
-  margin-right: auto;
   font-family: var(--pixel);
   font-size: 0.7rem;
   font-weight: 400;

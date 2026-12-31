@@ -1,13 +1,14 @@
 import { toHtml } from "hast-util-to-html";
 import { common, createLowlight } from "lowlight";
 import { Marked } from "marked";
+import { slug } from "./client/engine";
 
 // Turns a page of extensions/wiki/content into what the site shows. The files
 // are Markdown plus a few tags kept from Notion: <callout>, <toggle>,
 // <columns>/<column>, and <b> <i> <code> <sub> <sup> inside a line.
 
 export type Toc = { id: string; text: string }[];
-export type Picture = { width: number; height: number };
+export type Picture = { src: string; width: number; height: number };
 type Options = { picture: (name: string) => Picture };
 
 const lowlight = createLowlight(common);
@@ -15,7 +16,6 @@ const LANGUAGE: Record<string, string> = { py: "python", js: "javascript", jsx: 
 const PLAIN = new Set(["", "text", "txt"]);
 
 const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const slug = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "") || "part";
 
 export const plain = (html: string) =>
   html
@@ -70,8 +70,8 @@ export function convert(source: string, options: Options): { html: string; toc: 
       },
       image({ href, text }) {
         const name = href.replace(/^diagram:/, "").replace(/\.svg$/, "");
-        const { width, height } = options.picture(name);
-        const img = `<img src="/wiki/pictures/${name}" width="${width}" height="${height}" alt="${escape(text)}" loading="lazy" decoding="async">`;
+        const { src, width, height } = options.picture(name);
+        const img = `<img src="${src}" width="${width}" height="${height}" alt="${escape(text)}" loading="lazy" decoding="async">`;
         return href.startsWith("diagram:")
           ? `<figure class="diagram" tabindex="0">${img}</figure>`
           : `<figure><div class="drawing" tabindex="0">${img}</div>${text ? `<figcaption aria-hidden="true">${escape(text)}</figcaption>` : ""}</figure>`;

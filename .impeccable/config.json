@@ -8,6 +8,12 @@
         "value": "instrument serif",
         "createdAt": "2026-11-21T15:20:58.151Z",
         "reason": "user confirmed keeping Instrument Serif + Geist pair during landing audit (2026-11-21)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-31T19:34:03.679Z",
+        "reason": "Existing site typeface: src/styles/notebook.css on main documents Inter Tight as the reading face for the site and newsletter; the wiki reuses it"
       }
     ]
   }

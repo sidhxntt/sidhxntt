@@ -1,32 +1,53 @@
 # Wiki
 
 Two books at `sidhxntt.dev/wiki`: Computer Science Fundamentals (198 pages)
-and System Design (163 pages). Read-only: there is no admin, editor or
-sign-in, and no function on Convex that changes it. The newsletter's admin has
-nothing to do with it.
+and System Design (163 pages). Read-only: no admin, no editor and no
+database. Everything a reader gets is a finished file, made when the site is
+built, so there is nothing to look up while they read.
 
 ```
 extensions/wiki
-├── content/     the pages as Markdown, and their drawings as SVG
+├── content/     the pages as Markdown, their drawings (images/) and covers
 ├── convert.ts   Markdown → the HTML readers get
-├── load.ts      puts everything into Convex
+├── build.ts     content/ → generated/ and public/wiki (npm run wiki:build)
+├── check.ts     runs after `next build`: every page is there, whole and small
+├── client/      the browser's part: the search box, and the account menu
 └── src/         the pages (imported as @wiki/*), mounted by src/app/(wiki)
 ```
 
-The tables (`wikiPages`, `wikiBodies`, `wikiPictures`) and the queries
-(`wiki.ts`) sit with the newsletter's in `extensions/newsletter/convex`, since
-both use one deployment.
+`generated/` and `public/wiki/` are made by the build and not in git.
 
-## Loading
+## Changing something
+
+Edit the Markdown in `content/` and deploy. While `npm run dev` is open, run
+`npm run wiki:build` after a change to `content/`, `client/` or a `.css` file;
+changes to `src/*.tsx` show on refresh.
 
 ```sh
-npm run wiki:load -- --check   # convert and check links, change nothing
-npm run wiki:load              # dev deployment
-npm run wiki:load -- --prod    # production
+npm run wiki:build -- --check   # only convert and check links, write nothing
 ```
 
-It replaces the three wiki tables and touches nothing else. The deployment
-needs the tables first: `npx convex dev` or `npx convex deploy`.
+A broken link, a missing picture or a page without a summary stops the build.
+So does a page that has grown past the limits at the top of `check.ts`.
+
+## How it stays quick
+
+- **Pages** are route handlers that return plain HTML, not `page.tsx` files.
+  React writes them during the build and isn't sent to the browser. `next build`
+  makes all of them; any other address is a 404.
+- **Files** in `public/wiki` have a hash of their content in their name, and are
+  served to be kept for a year (`next.config.ts`, and `netlify.toml` because
+  Netlify serves `public/` without Next).
+- **Search** runs in the browser. The titles, headings and summaries are fetched
+  when a reader first goes to the box, and the words of the full text only when
+  those don't answer the search, or on `/wiki/search`.
+- **Links** are made ready while a pointer rests on them (speculation rules, in
+  Chromium browsers).
+
+- **Sign in** is a plain button. The newsletter's account menu (React and
+  Convex, `client/account.tsx`) is fetched only for a reader who is signed in or
+  presses it, so other visitors never reach Convex from here.
 
 Covers come from Unsplash's own addresses. The public-domain ones that Notion
-offers (NASA, museum and USDA pictures) are copied to `public/wiki/covers`.
+offers (NASA, museum and USDA pictures) are in `content/covers`; the build makes
+the sizes. A page names one as `/wiki/covers/<file>`.

@@ -1,8 +1,9 @@
+// @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { convert } from "./convert";
-import { buildWiki } from "./load";
+import { buildWiki } from "./build";
 
-const page = (source: string) => convert(source, { picture: () => ({ width: 10, height: 5 }) });
+const page = (source: string) => convert(source, { picture: () => ({ src: "/x.svg", width: 10, height: 5 }) });
 
 describe("convert", () => {
   it("leaves code exactly as written", () => {

@@ -1,42 +1,28 @@
-import type { Metadata } from "next";
-import { api } from "@nl-convex/_generated/api";
-import { load } from "@nl/lib/server";
-import { Card, Footer, Header, SearchForm, Unavailable } from "./parts";
+import { BASE } from "./books";
+import { Document } from "./document";
+import { Footer, Header, SearchForm } from "./parts";
 
-export const metadata: Metadata = { title: "Search", robots: { index: false } };
-
-type Props = { searchParams: Promise<{ q?: string | string[] }> };
-
-// /wiki/search?q=…
-export default async function WikiSearch({ searchParams }: Props) {
-  const { q } = await searchParams;
-  const text = (Array.isArray(q) ? q[0] : (q ?? "")).trim().slice(0, 100);
-  const res = text ? await load(api.wiki.search, { text }) : null;
-  const hits = res?.ok ? res.data : [];
+// /wiki/search?q=…: one page for every search. The browser reads the words from
+// the address and fills in the results: ../client/search.ts
+export function WikiSearch() {
   return (
-    <>
+    <Document title="Search" path={`${BASE}/search`} index={false} photos>
       <Header search={false} />
       <main id="main" className="wrap">
         <section className="hero hero--search">
-          <h1>{text ? `Pages about “${text}”` : "Search the wiki"}</h1>
-          <SearchForm big value={text} />
+          <h1 id="search-title">Search the wiki</h1>
+          <SearchForm big />
+          <p id="search-status" role="status" />
+          <noscript>
+            <p>
+              Search needs JavaScript. Both books list all their pages: <a href={`${BASE}/computer-science`}>Computer science</a> and{" "}
+              <a href={`${BASE}/system-design`}>System design</a>.
+            </p>
+          </noscript>
         </section>
-        {res && !res.ok && <Unavailable />}
-        {res?.ok && hits.length === 0 && (
-          <div className="notice">
-            <h2>Nothing found</h2>
-            <p>Try one word, or a more general one.</p>
-          </div>
-        )}
-        <ul className="cards">
-          {hits.map((p) => (
-            <li key={`${p.book}/${p.slug}`}>
-              <Card page={p} showBook />
-            </li>
-          ))}
-        </ul>
+        <ul className="cards" id="search-results" />
       </main>
       <Footer />
-    </>
+    </Document>
   );
 }

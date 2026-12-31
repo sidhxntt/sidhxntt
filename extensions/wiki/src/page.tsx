@@ -1,60 +1,28 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import { api } from "@nl-convex/_generated/api";
-import { load } from "@nl/lib/server";
-import { socialCards } from "@/lib/site-metadata";
 import { anchor, BASE, bookBySlug, IMAGE, pageHref } from "./books";
-import { Cover, Footer, Header, Unavailable } from "./parts";
-
-type Props = { params: Promise<{ book: string; slug: string }> };
-
-const get = async (params: Props["params"]) => {
-  const { book, slug } = await params;
-  return load(api.wiki.page, { book, slug });
-};
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const res = await get(params);
-  if (!res.ok || !res.data) return { title: "Not found" };
-  const p = res.data;
-  const url = pageHref(p);
-  const image = p.cover.startsWith("https://") ? { url: `${p.cover}?auto=format&fit=crop&q=75&w=1200&h=630`, alt: "" } : IMAGE;
-  return { title: p.title, description: p.summary, alternates: { canonical: url }, ...socialCards(p.title, p.summary, url, image) };
-}
+import { pagesOf, textOf, type WikiPage as Page } from "./data";
+import { Document } from "./document";
+import { Cover, Footer, Header } from "./parts";
 
 // /wiki/<book>/<page>: one page, with its chapter on the left and its contents
 // on the right. The text is made by our own converter (../convert.ts) from the
 // files in ../content, never from a visitor.
-export default async function WikiPage({ params }: Props) {
-  const res = await get(params);
-  if (res.ok && !res.data) notFound();
-  const { book: bookSlug } = await params;
-  const book = bookBySlug(bookSlug);
-  if (!book) notFound();
-  if (!res.ok || !res.data) {
-    return (
-      <>
-        <Header current={book.slug} />
-        <main id="main" className="wrap">
-          <Unavailable />
-        </main>
-        <Footer />
-      </>
-    );
-  }
-  const p = res.data;
-  const all = await load(api.wiki.book, { book: book.slug });
-  const chapter = (all.ok ? all.data : []).filter((x) => x.section === p.section && x.group === p.group);
+export function WikiPage({ page: p }: { page: Page }) {
+  const book = bookBySlug(p.book)!;
+  const pages = pagesOf(p.book);
+  const at = pages.findIndex((x) => x.slug === p.slug);
+  const [prev, next] = [pages[at - 1], pages[at + 1]];
+  const chapter = pages.filter((x) => x.section === p.section && x.group === p.group);
   const sectionHref = `${BASE}/${book.slug}#${anchor(p.section)}`;
+  const photo = p.cover.startsWith("https://");
+  const image = photo ? { url: `${p.cover}?auto=format&fit=crop&q=75&w=1200&h=630`, alt: "" } : IMAGE;
 
   const chapterList = (
     <ol>
       {chapter.map((c) => (
         <li key={c.slug}>
-          <Link href={pageHref(c)} prefetch={false} aria-current={c.slug === p.slug ? "page" : undefined}>
+          <a href={pageHref(c)} aria-current={c.slug === p.slug ? "page" : undefined}>
             {c.title}
-          </Link>
+          </a>
         </li>
       ))}
     </ol>
@@ -70,7 +38,7 @@ export default async function WikiPage({ params }: Props) {
   );
 
   return (
-    <>
+    <Document title={p.title} description={p.summary} path={pageHref(p)} image={image} photos={photo}>
       <Header current={book.slug} />
       <main id="main" className="reader">
         <nav className="side" aria-label={`Pages in ${p.group || p.section}`}>
@@ -83,13 +51,13 @@ export default async function WikiPage({ params }: Props) {
             <nav aria-label="Breadcrumb">
               <ol className="crumbs">
                 <li>
-                  <Link href={BASE}>Wiki</Link>
+                  <a href={BASE}>Wiki</a>
                 </li>
                 <li>
-                  <Link href={`${BASE}/${book.slug}`}>{book.title}</Link>
+                  <a href={`${BASE}/${book.slug}`}>{book.title}</a>
                 </li>
                 <li>
-                  <Link href={sectionHref}>{p.section}</Link>
+                  <a href={sectionHref}>{p.section}</a>
                 </li>
               </ol>
             </nav>
@@ -104,21 +72,21 @@ export default async function WikiPage({ params }: Props) {
               <summary>On this page</summary>
               {contents}
             </details>
-            <div className="text" dangerouslySetInnerHTML={{ __html: p.html }} />
+            <div className="text" dangerouslySetInnerHTML={{ __html: textOf(p) }} />
             <nav className="turn" aria-label="Previous and next page">
-              {p.prev ? (
-                <Link href={pageHref({ book: book.slug, slug: p.prev.slug })}>
+              {prev ? (
+                <a href={pageHref(prev)}>
                   <small>Previous</small>
-                  {p.prev.title}
-                </Link>
+                  {prev.title}
+                </a>
               ) : (
                 <span />
               )}
-              {p.next && (
-                <Link className="turn__next" href={pageHref({ book: book.slug, slug: p.next.slug })}>
+              {next && (
+                <a className="turn__next" href={pageHref(next)}>
                   <small>Next</small>
-                  {p.next.title}
-                </Link>
+                  {next.title}
+                </a>
               )}
             </nav>
           </div>
@@ -129,6 +97,6 @@ export default async function WikiPage({ params }: Props) {
         </nav>
       </main>
       <Footer />
-    </>
+    </Document>
   );
 }

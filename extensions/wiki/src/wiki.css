@@ -98,22 +98,37 @@ html:has(> .wiki) {
 }
 .top__nav {
   display: flex;
-  margin-right: auto;
 }
 .top__nav a {
   padding: 0 0.95rem;
 }
-.top__nav a:hover,
+.top__nav a:hover {
+  background: rgba(23, 24, 26, 0.06);
+}
 .top__nav a[aria-current="page"] {
-  background: var(--nb-note-yellow);
+  background: var(--nb-yellow);
 }
 .search {
   display: flex;
   align-self: center;
-  margin: 0 8px;
+  position: relative;
+}
+.top > .search,
+.top > .search + .acct {
+  margin-left: 0;
+}
+.top > .search {
+  flex: 0 1 15rem;
+  min-width: 9rem;
+  margin-left: auto;
+}
+.top > .acct {
+  margin: 0 8px 0 auto;
+  padding-left: 14px;
 }
 .search input {
-  width: 13rem;
+  flex: 1;
+  width: 100%;
   min-width: 0;
   height: 2.1rem;
   padding: 0 0.7rem;
@@ -161,6 +176,58 @@ html:has(> .wiki) {
   font: 0.72rem/1 var(--nb-pixel);
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+/* results while typing */
+.found {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 25;
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: min(32rem, calc(100vh - 8rem));
+  max-height: min(32rem, calc(100dvh - 8rem));
+  overflow-y: auto;
+  border: 1px solid rgba(23, 24, 26, 0.55);
+  background: #fff;
+  box-shadow: 0 18px 34px -16px rgba(23, 24, 26, 0.45);
+  font: 1rem/1.35 var(--nb-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.found[hidden] {
+  display: none;
+}
+.found a {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid var(--nb-hair);
+  text-decoration: none;
+  white-space: normal;
+}
+.found a:is(:hover, [aria-selected="true"]) {
+  background: var(--nb-note-yellow);
+}
+.found__title {
+  font-weight: 600;
+}
+.found__where {
+  grid-column: 2;
+  color: var(--nb-ink-2);
+  font-size: 0.875rem;
+}
+.found .found__all {
+  display: block;
+  border-bottom: 0;
+  color: var(--nb-ink-2);
+  font-size: 0.9375rem;
+  overflow-wrap: anywhere;
+}
+.search--big .found {
+  right: auto;
+  left: 0;
+  width: 100%;
 }
 
 /* ── Home and book ───────────────────────────────────────────────────── */
@@ -283,6 +350,9 @@ html:has(> .wiki) {
   gap: 1.25rem;
 }
 .card {
+  /* cards that are off the screen aren't drawn until they're near it */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 17rem auto 20rem;
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -319,6 +389,11 @@ html:has(> .wiki) {
   color: var(--muted);
   font-size: 0.9375rem;
   line-height: 1.45;
+}
+.card__part {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.35;
 }
 .card__meta,
 .card__book {
@@ -729,47 +804,51 @@ html:has(> .wiki) {
   margin-left: 1rem;
 }
 
-@media (max-width: 1000px) {
-  .top__more {
-    display: none !important;
+/* the tabs and the search box are in the menu */
+@media (max-width: 1080px) {
+  .top .top__nav,
+  .top .places {
+    display: none;
   }
 }
 @media (max-width: 760px) {
-  .wiki {
-    --top: 8.5rem;
-  }
-  .top {
-    flex-wrap: wrap;
-  }
-  .top__brand {
-    min-height: 3rem;
-  }
-  .top__nav {
-    flex: 1;
-    margin: 0;
-  }
-  .top__nav a {
-    flex: 1;
-    justify-content: center;
-    padding: 0 0.4rem;
-    font-size: 0.62rem;
-    letter-spacing: 0;
-    white-space: normal;
-    text-align: center;
-  }
   .top .search {
-    flex: 1 0 100%;
-    margin: 0;
-    border-top: 1px solid rgba(23, 24, 26, 0.16);
+    display: none;
   }
-  .top .search input {
-    flex: 1;
-    height: 2.75rem;
-    border: 0;
+}
+@media (max-width: 560px) {
+  .top .acct {
+    display: none;
   }
-  .top .search button {
-    min-width: 2.75rem;
+  .top .burger {
+    margin-left: auto;
   }
+}
+.menu .top__brand {
+  display: inline-flex;
+  align-items: center;
+  font: 400 0.7rem/1 var(--nb-pixel);
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.menu .search {
+  flex-wrap: wrap;
+  align-self: auto;
+}
+.menu .search input {
+  height: 3.25rem;
+}
+.menu .search button {
+  min-width: 3.25rem;
+}
+.menu .found {
+  position: static;
+  flex: 1 0 100%;
+  width: 100%;
+  max-height: none;
+  border-top: 0;
+  box-shadow: none;
 }
 @media print {
   .top, .side, .contents, .turn, .foot { display: none; }

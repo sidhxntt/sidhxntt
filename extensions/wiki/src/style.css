@@ -1,0 +1,7 @@
+/* Everything the wiki is styled with, bundled into one file by ../build.ts. */
+@import "@fontsource/silkscreen/400.css";
+@import "@fontsource/reenie-beanie/400.css";
+@import "@fontsource-variable/inter-tight/wght.css";
+@import "../../../src/styles/notebook.css";
+@import "../../../src/styles/bar.css";
+@import "./wiki.css";

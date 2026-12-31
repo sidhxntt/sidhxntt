@@ -3,6 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { linkApps, profile, projects, type Project } from "@/data/portfolio";
 import { CaseStudy } from "@/components/landing/CaseStudy";
 import Juno, { PixelWord } from "@/components/landing/Juno";
+import { AccountLoader } from "@nl/components/AccountLoader";
 import { SiteNav } from "@/components/landing/SiteNav";
 import { SocialIcon } from "@/components/landing/SocialIcon";
 import { Timeline } from "@/components/landing/Timeline";
@@ -83,19 +84,13 @@ export default function LandingPage() {
         Skip to content
       </a>
 
-      <SiteNav links={[...SECTIONS, CONTACT]} newsletter={NEWSLETTER} resume={RESUME} />
+      <SiteNav links={[...SECTIONS, CONTACT]} resume={RESUME} />
+      <AccountLoader />
 
-      {/* The first screen: the desk. Its own pixel bar is the site's nav up here. */}
+      {/* The first screen: the desk. */}
       <section id="top" className="hero" aria-label="Intro">
         <Juno
           name="SID"
-          tabs={[
-            { label: "Home", href: "#top" },
-            { label: "Work", href: "#work", phone: false },
-            { label: NEWSLETTER.label, href: NEWSLETTER.href },
-            { label: "Writing", href: "#writing", phone: false },
-          ]}
-          contact={CONTACT}
           tags={["Builds backends", "Ships early", "Backend engineer", "Bengaluru, IN"]}
           status={profile.tagline}
           line={["I build data platforms and dev tools", "that are easy to trace."]}

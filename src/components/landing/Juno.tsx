@@ -4,7 +4,7 @@
  * JUNO · website hero
  *
  * The first screen of a product designer's portfolio, made as a page of her
- * notebook: pale lined paper, a tiny pixel nav, "my name is" in handwriting,
+ * notebook: pale lined paper, "my name is" in handwriting,
  * and the name set in a chunky pixel face inside a design tool's selection
  * frame with its eight handles. Washi-tape labels point at it with drawn
  * arrows, three taped polaroids sit at the edges, three torn notes carry her
@@ -40,10 +40,10 @@
  *   sound     tiny synthesized paper sounds               true
  *   onCta     called when the button is pressed
  *   ctaHref   or a link for the button to follow
- *   tags, notes, status, captions, tabs, contact   the words on the desk
+ *   tags, notes, status, captions   the words on the desk
  *
  * Fills its container's width; height is var(--design-h, 100svh), never under
- * 640px. Responsive by container query: on a phone the nav shortens, the
+ * 640px. Responsive by container query: on a phone the
  * statement breaks into three lines and two polaroids overlap at the bottom.
  * Everything pauses off screen and in a hidden tab.
  * Reduced motion: nothing plays by itself, a dropped thing goes home without
@@ -77,9 +77,6 @@ type Props = {
   status?: string;
   /** the polaroids' handwritten captions */
   captions?: [string, string, string];
-  /** the nav's tabs (the first is the current page); phone: false hides one on phones */
-  tabs?: { label: string; href: string; phone?: boolean }[];
-  contact?: { label: string; href: string };
 };
 
 /* ------------------------------------------------------------------ sound
@@ -243,13 +240,6 @@ const NOTES = [
   { k: "n2", big: "−41%", small: "taps to split a bill", by: "Tally", tone: "#f6e3a1" },
   { k: "n3", big: "11", small: "apps shipped since 2019", by: "and counting", tone: "#b5e6c9" },
 ];
-const TABS = [
-  { label: "Home", href: "#", phone: true },
-  { label: "About", href: "#", phone: false },
-  { label: "Work", href: "#", phone: true },
-  { label: "Playground", href: "#", phone: false },
-];
-
 /* What the unseen hand does, in seconds from the start of a 14 s loop.
    Distances are fractions of the page width. */
 type Step =
@@ -290,8 +280,6 @@ export default function Juno({
   notes: noteText,
   status = "Open to new work from January",
   captions = ["that's me", "Tramline, 2026", "desk, most days"],
-  tabs = TABS,
-  contact = { label: "Contact", href: "#" },
 }: Props) {
   const tags = TAGS.map((t, i) => ({ ...t, text: tagText?.[i] ?? t.text }));
   const notes = NOTES.map((n, i) => ({ ...n, ...noteText?.[i] }));
@@ -663,30 +651,6 @@ export default function Juno({
       <span className="jno-paper" aria-hidden />
       <span className="jno-margin" aria-hidden />
 
-      <nav className="jno-nav" aria-label={name}>
-        <span className="jno-dot" aria-hidden>
-          <i />
-        </span>
-        <ul className="jno-tabs">
-          {tabs.map((t, i) => (
-            <li key={t.label} data-on={i === 0} data-i={i % 4} data-phone={t.phone !== false}>
-              <a href={t.href} aria-current={i === 0 ? "page" : undefined}>
-                <span className="jno-ico" data-i={i % 4} aria-hidden />
-                {t.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-        <span className="jno-nav-r">
-          <i className="jno-round" data-c="y" aria-hidden />
-          <i className="jno-round" data-c="p" aria-hidden />
-          <i className="jno-round" data-c="g" aria-hidden />
-          <a className="jno-contact" href={contact.href}>
-            <i aria-hidden /> {contact.label}
-          </a>
-        </span>
-      </nav>
-
       <p className="jno-hello">
         my name is
         <svg viewBox="0 0 80 10" aria-hidden>
@@ -831,34 +795,6 @@ const css = `
 .jno-root *, .jno-root *::before, .jno-root *::after { box-sizing: border-box; }
 .jno-margin { position: absolute; left: 5.2cqi; top: 0; bottom: 0; width: 1px; background: rgba(240, 69, 46, .16); pointer-events: none; }
 
-/* ---------- nav */
-.jno-nav { position: absolute; z-index: 30; left: 2.2cqi; right: 2.2cqi; top: 1.5cqi; height: 2.7cqi; display: flex; align-items: stretch; background: #fff; border: 1px solid rgba(23, 24, 26, .16); font-family: var(--jno-pixel); font-size: .72cqi; letter-spacing: .04em; text-transform: uppercase; }
-.jno-dot { width: 2.7cqi; display: grid; place-items: center; border-right: 1px solid rgba(23, 24, 26, .1); }
-.jno-dot i { width: 1.15cqi; height: 1.15cqi; border-radius: 50%; background: #ff7eb0; box-shadow: inset 0 0 0 1px rgba(23, 24, 26, .55); }
-.jno-tabs { display: flex; margin: 0; padding: 0; list-style: none; }
-.jno-tabs li { display: flex; }
-.jno-tabs a { display: flex; align-items: center; gap: .55cqi; padding: 0 1.15cqi; color: inherit; text-decoration: none; transition: background .15s ease; }
-.jno-tabs li:not([data-on="true"]) a:hover { background: rgba(23, 24, 26, .06); }
-.jno-tabs a:focus-visible, .jno-contact:focus-visible { outline: .16cqi solid #2f6bff; outline-offset: -.16cqi; }
-.jno-tabs li[data-on="true"] { background: #f6d048; }
-.jno-ico { width: .62cqi; height: .62cqi; background: var(--jno-ink); }
-.jno-ico[data-i="0"] { clip-path: polygon(50% 0, 62% 38%, 100% 38%, 70% 62%, 82% 100%, 50% 76%, 18% 100%, 30% 62%, 0 38%, 38% 38%); }
-.jno-ico[data-i="1"] { border-radius: 50% 50% 0 0; }
-.jno-ico[data-i="2"] { background: none; box-shadow: inset 0 0 0 .14cqi var(--jno-ink); background-image: linear-gradient(var(--jno-ink), var(--jno-ink)); background-size: .14cqi 100%; background-repeat: no-repeat; background-position: center; }
-.jno-ico[data-i="3"] { transform: rotate(45deg) scale(.8); }
-.jno-nav-r { margin-left: auto; display: flex; align-items: center; gap: .5cqi; padding-right: .6cqi; }
-.jno-round { width: 1.25cqi; height: 1.25cqi; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(23, 24, 26, .6); position: relative; }
-.jno-round::after { content: ""; position: absolute; inset: 34%; background: var(--jno-ink); }
-.jno-round[data-c="y"] { background: #f6d048; }
-.jno-round[data-c="p"] { background: #ff7eb0; }
-.jno-round[data-c="p"]::after { border-radius: 50%; }
-.jno-round[data-c="g"] { background: #37c47c; }
-.jno-round[data-c="g"]::after { transform: rotate(45deg); }
-.jno-contact { color: inherit; text-decoration: none; transition: background .15s ease, color .15s ease; }
-.jno-contact:hover { background: var(--jno-ink); color: #fff; }
-.jno-contact:hover i { background: #fff; }
-.jno-contact { display: flex; align-items: center; gap: .5cqi; margin-left: .5cqi; height: 1.55cqi; padding: 0 .8cqi; border: 1px solid rgba(23, 24, 26, .7); }
-.jno-contact i { width: .5cqi; height: .5cqi; background: var(--jno-ink); border-radius: 50% 50% 50% 0; }
 
 /* ---------- the name */
 .jno-hello { position: absolute; left: 50%; top: 19.2%; margin: 0; translate: -50% 0; font-family: var(--jno-hand); font-size: 2.05cqi; line-height: 1; white-space: nowrap; }
@@ -990,17 +926,6 @@ a.jno-cta { text-decoration: none; }
   .jno-paper { background-size: 100% 6.4cqi; background-position: 0 1cqi; }
   .jno-root[data-paper="grid"] .jno-paper { background-size: 6.4cqi 6.4cqi; }
   .jno-margin { left: 5cqi; }
-  .jno-nav { left: 4cqi; right: 4cqi; top: 4cqi; height: 10cqi; font-size: 2.5cqi; }
-  .jno-dot { width: 10cqi; }
-  .jno-dot i { width: 4.2cqi; height: 4.2cqi; }
-  .jno-tabs a { gap: 1.6cqi; padding: 0 3.4cqi; }
-  .jno-tabs li[data-phone="false"] { display: none; }
-  .jno-ico { width: 2.2cqi; height: 2.2cqi; }
-  .jno-ico[data-i="2"] { box-shadow: inset 0 0 0 .5cqi var(--jno-ink); background-size: .5cqi 100%; }
-  .jno-round { display: none; }
-  .jno-nav-r { padding-right: 2cqi; }
-  .jno-contact { height: 6cqi; padding: 0 2.6cqi; gap: 1.6cqi; margin: 0; }
-  .jno-contact i { width: 1.8cqi; height: 1.8cqi; }
   .jno-hello { top: 15.2%; font-size: 7.4cqi; }
   .jno-hello svg { bottom: -1.8cqi; height: 2.4cqi; }
   .jno-frame { --fw: 62cqi; --fh: 24cqi; --ft: 20.6%; border-width: .42cqi; }

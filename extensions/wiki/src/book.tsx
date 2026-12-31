@@ -1,29 +1,13 @@
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { api } from "@nl-convex/_generated/api";
-import { load } from "@nl/lib/server";
-import { socialCards } from "@/lib/site-metadata";
-import { anchor, BASE, bookBySlug, IMAGE, outline } from "./books";
-import { Card, Footer, Header, Unavailable } from "./parts";
-
-type Props = { params: Promise<{ book: string }> };
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const book = bookBySlug((await params).book);
-  if (!book) return { title: "Not found" };
-  const url = `${BASE}/${book.slug}`;
-  return { title: book.title, description: book.about, alternates: { canonical: url }, ...socialCards(book.title, book.about, url, IMAGE) };
-}
+import { anchor, BASE, outline, type Book } from "./books";
+import { pagesOf } from "./data";
+import { Document } from "./document";
+import { Card, Footer, Header } from "./parts";
 
 // /wiki/<book>: every page of a book, by section.
-export default async function BookPage({ params }: Props) {
-  const book = bookBySlug((await params).book);
-  if (!book) notFound();
-  const res = await load(api.wiki.book, { book: book.slug });
-  const pages = res.ok ? res.data : [];
-  const sections = outline(pages);
+export function WikiBook({ book }: { book: Book }) {
+  const sections = outline(pagesOf(book.slug));
   return (
-    <>
+    <Document title={book.title} description={book.about} path={`${BASE}/${book.slug}`} photos>
       <Header current={book.slug} />
       <main id="main" className="wrap">
         <section className="hero hero--book">
@@ -44,7 +28,6 @@ export default async function BookPage({ params }: Props) {
             </ul>
           </nav>
         </section>
-        {pages.length === 0 && <Unavailable />}
         {sections.map((s) => (
           <section key={s.name} className="section" aria-labelledby={anchor(s.name)}>
             <h2 id={anchor(s.name)}>{s.name}</h2>
@@ -64,6 +47,6 @@ export default async function BookPage({ params }: Props) {
         ))}
       </main>
       <Footer />
-    </>
+    </Document>
   );
 }
