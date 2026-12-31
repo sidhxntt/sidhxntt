@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Producers put items in a queue with a limit, consumers take them" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<rect x="24" y="50" width="140" height="56" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="94.0" y="83.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Producer 1</text>
+<line x1="166" y1="78" x2="246" y2="112" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="24" y="140" width="140" height="56" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="94.0" y="173.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Producer 2</text>
+<line x1="166" y1="168" x2="246" y2="130" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<rect x="250" y="84" width="400" height="76" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="262" y="96" width="56" height="52" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="326" y="96" width="56" height="52" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="390" y="96" width="56" height="52" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="418.0" y="127.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">job</text>
+<rect x="454" y="96" width="56" height="52" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="482.0" y="127.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">job</text>
+<rect x="518" y="96" width="56" height="52" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="546.0" y="127.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">job</text>
+<rect x="582" y="96" width="56" height="52" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="610.0" y="127.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">job</text>
+<text x="450" y="72" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">queue, room for 6</text>
+<line x1="652" y1="112" x2="732" y2="78" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="736" y="50" width="150" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="811.0" y="83.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Consumer 1</text>
+<line x1="652" y1="130" x2="732" y2="168" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="736" y="140" width="150" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="811.0" y="173.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Consumer 2</text>
+<path d="M450 164 V214 H94 V200" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#adc2626)"/>
+<text x="272" y="234" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="600">back pressure: "full, please wait"</text>
+<text x="460" y="264" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">The limit turns a hidden overload into a visible signal.</text>
+</svg>

@@ -3,6 +3,8 @@ import "@fontsource/silkscreen/400.css";
 import "@fontsource/reenie-beanie/400.css";
 import "@fontsource-variable/inter-tight/wght.css";
 import "@/styles/notebook.css";
+import "@/styles/bar.css";
+import { MENU_SCRIPT } from "@/components/Menu";
 import { baseMetadata, socialCards } from "@/lib/site-metadata";
 import { Providers } from "../components/Providers";
 import { DESCRIPTION, IMAGE, TITLE } from "../lib/meta";
@@ -31,6 +33,7 @@ export default function NewsletterLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="en">
       <body className="nl nb-page">
+        <script dangerouslySetInnerHTML={{ __html: MENU_SCRIPT }} />
         <a className="skip-link" href="#main">
           Skip to content
         </a>

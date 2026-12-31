@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Dendrogram" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="340" rx="14" fill="#ffffff"/>
+<text x="110" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Asha 22</text>
+<text x="202" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Chen 23</text>
+<text x="294" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Ben 24</text>
+<text x="386" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Dev 41</text>
+<text x="478" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Eve 44</text>
+<text x="570" y="304" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Finn 70</text>
+<path d="M110 280 L110 269 L202 269 L202 280" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M156.0 269 L156.0 260 L294 260 L294 280" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M386 280 L386 252 L478 252 L478 280" fill="none" stroke="#d97706" stroke-width="3"/>
+<path d="M225.0 260 L225.0 162 L432.0 162 L432.0 252" fill="none" stroke="#6b7280" stroke-width="3"/>
+<path d="M328.5 162 L328.5 67 L570 67 L570 280" fill="none" stroke="#6b7280" stroke-width="3"/>
+<line x1="70" y1="213" x2="620" y2="213" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="640" y="217.8" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="700">cut here: 3 groups</text>
+<line x1="70" y1="118" x2="620" y2="118" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="640" y="122.60000000000002" font-size="14.5" fill="#7c3aed" text-anchor="start" font-weight="700">cut here: 2 groups</text>
+<text x="48" y="28" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">distance</text>
+<line x1="60" y1="280" x2="60" y2="40" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="First come first served versus round robin" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="250" rx="14" fill="#ffffff"/>
+<text x="20" y="65" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">First come</text>
+<rect x="230" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="248.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="272" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="290.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="314" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="332.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="356" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="374.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="398" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="416.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="440" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="458.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="482" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="500.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="524" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="542.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="566" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="584.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="608" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="626.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="650" y="40" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="668.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="692" y="40" width="36" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="710.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">B</text>
+<rect x="734" y="40" width="36" height="38" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="752.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">C</text>
+<rect x="776" y="40" width="36" height="38" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="794.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">C</text>
+<text x="20" y="155" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">In turn</text>
+<rect x="230" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="248.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="272" y="130" width="36" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="290.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">B</text>
+<rect x="314" y="130" width="36" height="38" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="332.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">C</text>
+<rect x="356" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="374.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="398" y="130" width="36" height="38" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="416.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">C</text>
+<rect x="440" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="458.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="482" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="500.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="524" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="542.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="566" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="584.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="608" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="626.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="650" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="668.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="692" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="710.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="734" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="752.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<rect x="776" y="130" width="36" height="38" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="794.0" y="154.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">A</text>
+<text x="710" y="100" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">B waits here</text>
+<text x="290" y="192" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">B is done</text>
+<text x="460" y="232" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">A hardly notices it. For B it is the difference between a second and an hour.</text>
+</svg>

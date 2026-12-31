@@ -1,0 +1,403 @@
+/* What every bar has, whether it's the site's, the newsletter's or the wiki's:
+   the coloured tabs to the other places, Sign in and Subscribe, and the menu
+   that holds all of it on a phone. Markup: components/Places.tsx and Menu.tsx,
+   and the newsletter's AccountSlot.tsx. */
+
+:root {
+  --place-newsletter: #ff9cc3;
+  --place-wiki: var(--nb-mint);
+  --place-website: var(--nb-note-blue);
+}
+
+/* index tabs: they hang out of the bar, and further when pointed at */
+.places {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 5px;
+  padding: 0 14px;
+}
+.places a {
+  display: flex;
+  align-items: center;
+  height: calc(100% + 9px);
+  padding: 0 0.95rem;
+  background: var(--c) linear-gradient(180deg, rgba(23, 24, 26, 0.1), rgba(23, 24, 26, 0) 9px);
+  box-shadow: 0 7px 9px -5px rgba(23, 24, 26, 0.38);
+  color: var(--nb-ink);
+  font: 400 0.7rem/1 var(--nb-pixel);
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: height 0.18s var(--nb-ease);
+}
+.places a:is(:hover, :focus-visible) {
+  height: calc(100% + 15px);
+}
+.places [data-place="newsletter"] { --c: var(--place-newsletter); }
+.places [data-place="wiki"] { --c: var(--place-wiki); }
+.places [data-place="website"] { --c: var(--place-website); }
+
+/* Sign in and Subscribe, as in the newsletter's bar */
+.acct,
+.acct__still,
+.acct__live {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.acct {
+  flex: none;
+}
+.acct__live:empty {
+  display: none;
+}
+/* data-acct on <html>: "in" while a signed-in reader's menu loads, "live" once
+   it's here. Without it, the buttons that came with the page are used. */
+html[data-acct] .acct__still {
+  display: none;
+}
+html[data-acct="in"] .acct__live:empty {
+  display: block;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: #e6e7e1;
+}
+.acct .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.1rem;
+  margin: 0;
+  padding: 0 0.8rem;
+  border: 1px solid var(--nb-hair-strong);
+  border-radius: 0;
+  background: var(--nb-sheet);
+  box-shadow: 3px 3px 0 rgba(23, 24, 26, 0.14);
+  color: var(--nb-ink);
+  font: 400 0.64rem/1.6 var(--nb-pixel);
+  letter-spacing: 0.07em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: translate 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+.acct .btn:hover:not(:disabled) {
+  translate: -1px -1px;
+  box-shadow: 4px 4px 0 rgba(23, 24, 26, 0.18);
+}
+.acct .btn:active:not(:disabled) {
+  translate: 2px 2px;
+  box-shadow: 1px 1px 0 rgba(23, 24, 26, 0.18);
+}
+.acct .btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.acct :is(.btn--solid, .btn--primary) {
+  border-color: var(--nb-ink);
+  background: var(--nb-ink);
+  color: #fff;
+}
+.acct .skel {
+  background: #e6e7e1;
+}
+.acct .avatar {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--nb-yellow);
+  color: var(--nb-ink);
+  font: 600 1rem/1 var(--nb-sans);
+  letter-spacing: 0;
+  object-fit: cover;
+}
+.acct .nl-user {
+  position: relative;
+}
+.acct .nl-user summary {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  overflow: hidden;
+  border: 1px solid rgba(23, 24, 26, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  list-style: none;
+}
+/* the picture comes sized for a larger circle */
+.acct .nl-user summary .avatar {
+  width: 100% !important;
+  height: 100% !important;
+}
+.acct .nl-user summary::-webkit-details-marker {
+  display: none;
+}
+.acct .nl-user__menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 30;
+  display: grid;
+  gap: 0.25rem;
+  min-width: 14rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.5rem;
+  border: 1px solid rgba(23, 24, 26, 0.16);
+  background: #fff;
+  box-shadow: 0 18px 40px -20px rgba(23, 24, 26, 0.5);
+  font: 400 0.9375rem/1.5 var(--nb-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.acct .nl-user__who {
+  margin-bottom: 0.25rem;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--nb-hair);
+  color: #595a58;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.acct .nl-user__menu :is(a, button) {
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0 0.6rem;
+  border: 0;
+  background: none;
+  color: var(--nb-ink);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.acct .nl-user__menu :is(a, button):hover {
+  background: var(--nb-yellow);
+}
+
+/* ── Phones: the button and the menu ─────────────────────────────────── */
+
+.burger {
+  display: none;
+  flex: none;
+  place-items: center;
+  align-self: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: 0 2px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--nb-ink);
+  cursor: pointer;
+}
+/* three lines that turn into a cross */
+.burger span,
+.burger span::before,
+.burger span::after {
+  display: block;
+  grid-area: 1 / 1;
+  width: 22px;
+  height: 2px;
+  background: currentColor;
+}
+.burger span {
+  display: grid;
+  transition: background-color 0.12s linear;
+}
+.burger span::before,
+.burger span::after {
+  content: "";
+  transition: transform var(--menu-time) var(--nb-ease);
+}
+.burger span::before {
+  transform: translateY(-7px);
+}
+.burger span::after {
+  transform: translateY(7px);
+}
+.burger--close {
+  display: grid;
+}
+
+/* The menu's bar lies exactly over the page's own, so opening and closing look
+   like one bar that stays put: its button turns into a cross while the paper
+   fades in under it and the links settle. Everything that moves is opacity or
+   transform. The closed menu is invisible rather than display: none (what a
+   popover has by default), because Safari can't fade one of those out. */
+.menu {
+  --menu-time: 0.24s;
+  box-sizing: border-box;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 12px max(12px, 2.2vw) 0;
+  border: 0;
+  overflow: hidden;
+  background: none;
+  color: var(--nb-ink);
+  visibility: hidden;
+  /* stays on screen until the parts below have finished leaving */
+  transition: visibility 0s var(--menu-time);
+}
+.menu:popover-open {
+  --menu-time: 0.38s;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.menu::backdrop {
+  display: none;
+}
+.menu *,
+.menu *::before,
+.menu *::after {
+  box-sizing: border-box;
+}
+.menu__paper {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  min-height: 0 !important;
+  opacity: 0;
+  transition: opacity var(--menu-time) ease;
+}
+.menu__in > * {
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity calc(var(--menu-time) * 0.6) ease, transform var(--menu-time) var(--nb-ease);
+}
+.menu:popover-open .menu__paper {
+  opacity: 1;
+  transition-duration: 0.24s;
+}
+.menu:popover-open .menu__in > * {
+  opacity: 1;
+  transform: none;
+  transition-duration: 0.3s, 0.42s;
+}
+.menu:popover-open .menu__in > :nth-child(1) { transition-delay: 0.05s; }
+.menu:popover-open .menu__in > :nth-child(2) { transition-delay: 0.09s; }
+.menu:popover-open .menu__in > :nth-child(3) { transition-delay: 0.13s; }
+.menu:popover-open .menu__in > :nth-child(n + 4) { transition-delay: 0.17s; }
+.menu:popover-open .burger span { background-color: transparent; }
+.menu:popover-open .burger span::before { transform: rotate(45deg); }
+.menu:popover-open .burger span::after { transform: rotate(-45deg); }
+/* the same box as the bar it covers */
+.menu__bar {
+  display: flex;
+  flex: none;
+  justify-content: space-between;
+  min-height: 3.1rem;
+  border: 1px solid rgba(23, 24, 26, 0.16);
+  background: #fff;
+  box-shadow: 0 12px 26px -18px rgba(23, 24, 26, 0.4);
+}
+.menu__in {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  gap: 1.5rem;
+  min-height: 0;
+  padding: 1.25rem 0.5rem 2rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.menu__links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu__links a {
+  display: flex;
+  align-items: center;
+  min-height: 3.5rem;
+  border-bottom: 1px solid var(--nb-hair-strong);
+  color: var(--nb-ink);
+  font: 600 1.625rem/1.15 var(--nb-sans);
+  letter-spacing: -0.03em;
+  text-decoration: none;
+}
+.menu__links a[aria-current="page"] {
+  padding-inline: 0.75rem;
+  background: var(--nb-yellow);
+}
+.menu .places {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0;
+}
+.menu .places a,
+.menu .places a:is(:hover, :focus-visible) {
+  height: 4rem;
+  background: var(--c);
+  font-size: 0.8rem;
+}
+.menu .acct {
+  display: block;
+}
+.menu :is(.acct__still, .acct__live) {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.menu .acct .btn {
+  flex: 1 1 8rem;
+  min-height: 3rem;
+  font-size: 0.75rem;
+}
+/* the signed-in reader's list is simply part of the menu */
+.menu .acct .nl-user {
+  flex: 1 0 100%;
+  order: 1;
+}
+.menu .acct .nl-user summary {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.menu .acct .nl-user__menu {
+  position: static;
+  max-width: none;
+  margin-top: 0.5rem;
+  box-shadow: none;
+}
+@media (max-width: 1080px) {
+  .burger {
+    display: grid;
+  }
+  html:has(.menu:popover-open) {
+    overflow: hidden;
+  }
+}
+@media print {
+  .menu {
+    display: none;
+  }
+}
+@media (min-width: 1080.02px) {
+  .menu {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .places a,
+  .acct .btn {
+    transition: none;
+  }
+  .menu,
+  .menu *,
+  .menu *::before,
+  .menu *::after {
+    transition: none !important;
+  }
+}

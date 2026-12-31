@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Study ladder: basics, core parts, common patterns, special topics" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="245.0" y="20" width="430" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="460.0" y="41.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Special topics</text>
+<text x="460.0" y="61.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">maps, shared documents, rough counting</text>
+<rect x="175.0" y="76" width="570" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="97.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Common patterns</text>
+<text x="460.0" y="117.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">exactly once, sagas, search, reports, AI</text>
+<rect x="105.0" y="132" width="710" height="48" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="460.0" y="153.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Core parts</text>
+<text x="460.0" y="173.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">balancer, cache, copies, shards, queues</text>
+<rect x="35.0" y="188" width="850" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="209.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Basics</text>
+<text x="460.0" y="229.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">networks, databases, operating systems</text>
+<text x="460" y="268" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Build from the bottom.</text>
+</svg>

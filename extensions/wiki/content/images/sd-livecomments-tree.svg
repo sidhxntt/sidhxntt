@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="A comment goes to the channel once, then to servers, then to viewers" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<rect x="24" y="170" width="130" height="52" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="89.0" y="201.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">New comment</text>
+<rect x="210" y="170" width="150" height="52" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="285.0" y="201.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Channel: video 77</text>
+<line x1="156" y1="196" x2="206" y2="196" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="450" y="40" width="150" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="525.0" y="65.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Server A</text>
+<text x="525.0" y="85.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">60,000 viewers</text>
+<line x1="362" y1="196" x2="446" y2="68" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<circle cx="700" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="722" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="744" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="766" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="788" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="810" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="832" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="854" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="876" cy="68" r="7" fill="#2563eb" opacity=".7"/>
+<line x1="602" y1="68" x2="684" y2="68" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="450" y="150" width="150" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="525.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Server B</text>
+<text x="525.0" y="195.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">85,000 viewers</text>
+<line x1="362" y1="196" x2="446" y2="178" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<circle cx="700" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="722" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="744" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="766" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="788" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="810" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="832" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="854" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="876" cy="178" r="7" fill="#2563eb" opacity=".7"/>
+<line x1="602" y1="178" x2="684" y2="178" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="450" y="260" width="150" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="525.0" y="285.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Server C</text>
+<text x="525.0" y="305.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">40,000 viewers</text>
+<line x1="362" y1="196" x2="446" y2="288" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<circle cx="700" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="722" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="744" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="766" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="788" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="810" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="832" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="854" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<circle cx="876" cy="288" r="7" fill="#2563eb" opacity=".7"/>
+<line x1="602" y1="288" x2="684" y2="288" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="450" y="340" width="150" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="525.0" y="363.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Server D</text>
+<text x="616" y="363" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">no viewers of video 77, so it gets nothing</text>
+<text x="265" y="250" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="600">3 messages</text>
+<text x="642" y="30" font-size="13" fill="#059669" text-anchor="middle" font-weight="600">bundles</text>
+</svg>

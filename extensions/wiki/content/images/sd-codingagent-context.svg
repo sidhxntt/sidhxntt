@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="What fills the context window at round 5, round 40 and after compaction" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="360" rx="14" fill="#ffffff"/>
+<text x="24" y="81" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">Round 5</text>
+<rect x="150" y="52" width="744" height="48" rx="8" fill="#fff" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+<rect x="150" y="52" width="56.5" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="178.25" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">rules</text>
+<rect x="209.5" y="52" width="41.6" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="230.3" y="81.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">task</text>
+<rect x="254.2" y="52" width="175.6" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="342.0" y="81.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">files and output</text>
+<text x="24" y="165" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">Round 40</text>
+<rect x="150" y="136" width="744" height="48" rx="8" fill="#fff" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+<rect x="150" y="136" width="56.5" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="178.25" y="165.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">rules</text>
+<rect x="209.5" y="136" width="41.6" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="230.3" y="165.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">task</text>
+<rect x="254.2" y="136" width="607.1" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="557.75" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">files and output from 40 rounds</text>
+<text x="24" y="249" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="600">After cleaning</text>
+<rect x="150" y="220" width="744" height="48" rx="8" fill="#fff" stroke="#cbd5e1" stroke-dasharray="5 4"/>
+<rect x="150" y="220" width="56.5" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="178.25" y="249.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">rules</text>
+<rect x="209.5" y="220" width="41.6" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="230.3" y="249.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">task</text>
+<rect x="254.2" y="220" width="71.4" height="48" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="289.9" y="249.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">short note</text>
+<rect x="328.6" y="220" width="160.7" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="408.95000000000005" y="249.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">last rounds</text>
+<text x="894" y="40" font-size="12.5" fill="#dc2626" text-anchor="end" font-weight="400">window is full here</text>
+<text x="460" y="306" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The note holds: goal, decisions, changed files, what is left to do.</text>
+<text x="460" y="332" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Rules and task are never shortened.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="Timeline of opening a page: DNS, TCP, TLS, request, download, drawing" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="360" rx="14" fill="#ffffff"/>
+<text x="196" y="64" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">DNS</text>
+<rect x="210" y="44" width="46.0" height="28" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="233.0" y="63.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">40 ms</text>
+<text x="266.0" y="63" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">find the address</text>
+<text x="196" y="102" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">TCP</text>
+<rect x="256.0" y="82" width="92.0" height="28" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="302.0" y="101.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">80 ms</text>
+<text x="358.0" y="101" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">one round trip</text>
+<text x="196" y="140" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">TLS</text>
+<rect x="348.0" y="120" width="92.0" height="28" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="394.0" y="139.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">80 ms</text>
+<text x="450.0" y="139" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">one round trip</text>
+<text x="196" y="178" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">Request</text>
+<rect x="440.0" y="158" width="92.0" height="28" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="486.0" y="177.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">80 ms</text>
+<text x="542.0" y="177" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">one round trip</text>
+<text x="196" y="216" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">Server works</text>
+<rect x="532.0" y="196" width="57.49999999999999" height="28" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="560.75" y="215.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">50 ms</text>
+<text x="599.5" y="215" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">cache, database</text>
+<text x="196" y="254" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">Styles, scripts</text>
+<rect x="589.5" y="234" width="114.99999999999999" height="28" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="647.0" y="253.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">100 ms</text>
+<text x="714.5" y="253" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">more requests</text>
+<text x="196" y="292" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="600">Layout, paint</text>
+<rect x="704.5" y="272" width="69.0" height="28" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="739.0" y="291.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">60 ms</text>
+<text x="783.5" y="291" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">in the browser</text>
+<line x1="210" y1="320" x2="850" y2="320" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="210.0" y1="314" x2="210.0" y2="326" stroke="#6b7280" stroke-width="1.8"/>
+<text x="210.0" y="344" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">0 ms</text>
+<line x1="325.0" y1="314" x2="325.0" y2="326" stroke="#6b7280" stroke-width="1.8"/>
+<text x="325.0" y="344" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">100 ms</text>
+<line x1="440.0" y1="314" x2="440.0" y2="326" stroke="#6b7280" stroke-width="1.8"/>
+<text x="440.0" y="344" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">200 ms</text>
+<line x1="555.0" y1="314" x2="555.0" y2="326" stroke="#6b7280" stroke-width="1.8"/>
+<text x="555.0" y="344" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">300 ms</text>
+<line x1="670.0" y1="314" x2="670.0" y2="326" stroke="#6b7280" stroke-width="1.8"/>
+<text x="670.0" y="344" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">400 ms</text>
+</svg>

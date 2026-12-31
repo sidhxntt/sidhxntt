@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Adaptive streaming choosing a version per piece as bandwidth changes" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<rect x="116" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="145" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="116" y="222" width="59" height="24" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="145.5" y="239.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">360p</text>
+<rect x="181" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="210" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="181" y="198" width="59" height="24" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="210.5" y="215.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">480p</text>
+<rect x="246" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="275" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="246" y="174" width="59" height="24" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="275.5" y="191.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">720p</text>
+<rect x="311" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="340" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="311" y="174" width="59" height="24" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="340.5" y="191.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">720p</text>
+<rect x="376" y="101.5" width="59" height="16.5" rx="4" fill="#e5e7eb"/>
+<text x="405" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">1.5</text>
+<rect x="376" y="150" width="59" height="24" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="405.5" y="167.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1080p</text>
+<rect x="441" y="104.8" width="59" height="13.2" rx="4" fill="#e5e7eb"/>
+<text x="470" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">1.2</text>
+<rect x="441" y="198" width="59" height="24" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="470.5" y="215.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">480p</text>
+<rect x="506" y="108.1" width="59" height="9.9" rx="4" fill="#e5e7eb"/>
+<text x="535" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">0.9</text>
+<rect x="506" y="222" width="59" height="24" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="535.5" y="239.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">360p</text>
+<rect x="571" y="101.5" width="59" height="16.5" rx="4" fill="#e5e7eb"/>
+<text x="600" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">1.5</text>
+<rect x="571" y="222" width="59" height="24" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="600.5" y="239.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">360p</text>
+<rect x="636" y="52" width="59" height="66" rx="4" fill="#e5e7eb"/>
+<text x="665" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">6</text>
+<rect x="636" y="222" width="59" height="24" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="665.5" y="239.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">360p</text>
+<rect x="701" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="730" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="701" y="174" width="59" height="24" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="730.5" y="191.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">720p</text>
+<rect x="766" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="795" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="766" y="150" width="59" height="24" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="795.5" y="167.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1080p</text>
+<rect x="831" y="30" width="59" height="88" rx="4" fill="#e5e7eb"/>
+<text x="860" y="132" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="400">8</text>
+<rect x="831" y="150" width="59" height="24" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="860.5" y="167.0" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600">1080p</text>
+<text x="20" y="76" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">line</text>
+<text x="20" y="94" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">(Mbit/s)</text>
+<text x="20" y="190" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">chosen</text>
+<text x="20" y="208" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">version</text>
+<text x="460" y="284" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The tunnel in the middle: worse picture, but it keeps running.</text>
+</svg>

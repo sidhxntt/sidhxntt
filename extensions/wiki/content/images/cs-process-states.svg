@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Process states and transitions" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="24" y="60" width="120" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="84.0" y="93.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">New</text>
+<rect x="240" y="60" width="140" height="56" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="310.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Ready</text>
+<text x="310.0" y="105.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">wants the CPU</text>
+<rect x="520" y="60" width="140" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="590.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Running</text>
+<text x="590.0" y="105.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">on the CPU</text>
+<rect x="780" y="60" width="120" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="840.0" y="93.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Finished</text>
+<rect x="380" y="210" width="160" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="235.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Waiting</text>
+<text x="460.0" y="255.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">for disk, network...</text>
+<line x1="146" y1="88" x2="236" y2="88" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="190" y="78" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">loaded</text>
+<line x1="382" y1="78" x2="516" y2="78" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="449" y="68" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">chosen</text>
+<line x1="516" y1="102" x2="382" y2="102" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="449" y="122" font-size="13" fill="#d97706" text-anchor="middle" font-weight="400">time is up</text>
+<line x1="662" y1="88" x2="776" y2="88" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="718" y="78" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">exits</text>
+<line x1="590" y1="118" x2="520" y2="206" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="566" y="172" font-size="13" fill="#d97706" text-anchor="start" font-weight="400">must wait</text>
+<line x1="400" y1="206" x2="320" y2="118" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="346" y="172" font-size="13" fill="#2563eb" text-anchor="end" font-weight="400">it arrived</text>
+<text x="460" y="300" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Waiting never leads straight to running. A process always queues for the CPU again.</text>
+</svg>

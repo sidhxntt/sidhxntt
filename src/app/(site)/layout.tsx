@@ -4,7 +4,10 @@ import "@fontsource/reenie-beanie/400.css";
 import "@fontsource-variable/inter-tight/wght.css";
 import { profile } from "@/data/portfolio";
 import { JSON_LD, SITE_DESCRIPTION, baseMetadata, socialCards } from "@/lib/site-metadata";
+import { MENU_SCRIPT } from "@/components/Menu";
+import { MARK_SIGNED_IN } from "@nl/lib/account";
 import "@/styles/notebook.css";
+import "@/styles/bar.css";
 import "./landing.css";
 
 // Root layout for the site at /: the notebook (src/styles/notebook.css),
@@ -29,8 +32,10 @@ export const metadata: Metadata = {
 
 export default function SiteLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    // the first script may add data-acct before React starts
+    <html lang="en" suppressHydrationWarning>
       <body className="site nb-page">
+        <script dangerouslySetInnerHTML={{ __html: MARK_SIGNED_IN + ";" + MENU_SCRIPT }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
         {children}
       </body>

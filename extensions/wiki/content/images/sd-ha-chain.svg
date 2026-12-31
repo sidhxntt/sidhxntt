@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Five parts in a line and the same five parts doubled" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="130" y="34" width="126" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="193.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">DNS</text>
+<text x="193.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">99.9%</text>
+<line x1="259" y1="57" x2="282" y2="57" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="130" y="140" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="193.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">DNS</text>
+<rect x="130" y="190" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="193.0" y="216.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">DNS</text>
+<line x1="259" y1="161" x2="282" y2="161" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="259" y1="211" x2="282" y2="211" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="259" y1="166" x2="282" y2="205" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<line x1="259" y1="206" x2="282" y2="167" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<rect x="286" y="34" width="126" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="349.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Balancer</text>
+<text x="349.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">99.9%</text>
+<line x1="415" y1="57" x2="438" y2="57" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="286" y="140" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="349.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Balancer</text>
+<rect x="286" y="190" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="349.0" y="216.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Balancer</text>
+<line x1="415" y1="161" x2="438" y2="161" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="415" y1="211" x2="438" y2="211" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="415" y1="166" x2="438" y2="205" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<line x1="415" y1="206" x2="438" y2="167" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<rect x="442" y="34" width="126" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="505.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">App</text>
+<text x="505.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">99.9%</text>
+<line x1="571" y1="57" x2="594" y2="57" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="442" y="140" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="505.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">App</text>
+<rect x="442" y="190" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="505.0" y="216.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">App</text>
+<line x1="571" y1="161" x2="594" y2="161" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="571" y1="211" x2="594" y2="211" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="571" y1="166" x2="594" y2="205" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<line x1="571" y1="206" x2="594" y2="167" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<rect x="598" y="34" width="126" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="661.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Cache</text>
+<text x="661.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">99.9%</text>
+<line x1="727" y1="57" x2="750" y2="57" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="598" y="140" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="661.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Cache</text>
+<rect x="598" y="190" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="661.0" y="216.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Cache</text>
+<line x1="727" y1="161" x2="750" y2="161" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="727" y1="211" x2="750" y2="211" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="727" y1="166" x2="750" y2="205" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<line x1="727" y1="206" x2="750" y2="167" stroke="#cbd5e1" stroke-width="1.2" marker-end="url(#acbd5e1)"/>
+<rect x="754" y="34" width="126" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="817.0" y="54.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Database</text>
+<text x="817.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">99.9%</text>
+<rect x="754" y="140" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="817.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Database</text>
+<rect x="754" y="190" width="126" height="42" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="817.0" y="216.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Database</text>
+<text x="24" y="62" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700">Once</text>
+<text x="24" y="190" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700">Twice</text>
+<text x="520" y="106" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="600">99.5%: about 44 hours down a year</text>
+<text x="520" y="258" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="600">99.9995%: about 3 minutes a year, if they fail separately</text>
+<text x="460" y="300" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Two parts that share one building, one bug or one update do not fail separately.</text>
+</svg>

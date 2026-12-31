@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="S2: sphere, cube, quartering, curve, number" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<circle cx="100" cy="130" r="58" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><ellipse cx="100" cy="130" rx="24" ry="58" fill="none" stroke="#2563eb"/><path d="M42 130H158M52 98H148M52 162H148" stroke="#2563eb" fill="none"/>
+<text x="100" y="222" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">1. The earth</text>
+<line x1="172" y1="130" x2="204" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<path d="M224 104h84v84h-84zM224 104l28-28h84l-28 28M308 188l28-28v-84" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="280" y="222" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">2. On a cube</text>
+<line x1="350" y1="130" x2="382" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="396" y="70" width="120" height="120" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/><path d="M456 70V190M396 130H516M486 70V130M456 100H516M471 100V130M456 115H486" stroke="#7c3aed" fill="none"/>
+<text x="456" y="222" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">3. Into four, again</text>
+<line x1="530" y1="130" x2="562" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="576" y="70" width="120" height="120" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M606.0 70V190M576 100.0H696" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M636.0 70V190M576 130.0H696" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M666.0 70V190M576 160.0H696" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" points="591.0,175.0 621.0,175.0 621.0,145.0 591.0,145.0 591.0,115.0 591.0,85.0 621.0,85.0 621.0,115.0 651.0,115.0 651.0,85.0 681.0,85.0 681.0,115.0 681.0,145.0 651.0,145.0 651.0,175.0 681.0,175.0"/>
+<circle cx="591.0" cy="175.0" r="4.5" fill="#1f2937"/>
+<text x="636" y="222" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">4. One thread</text>
+<line x1="710" y1="130" x2="742" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="750" y="104" width="154" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="827.0" y="128.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">390ce2dc</text>
+<text x="827.0" y="148.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one number</text>
+<text x="827" y="222" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">5. A number</text>
+<text x="460" y="264" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">From now on, a map question is a question about numbers from ... to ...</text>
+</svg>

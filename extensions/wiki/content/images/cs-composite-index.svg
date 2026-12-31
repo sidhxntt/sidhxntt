@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Composite index sorted by status then day" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="330" rx="14" fill="#ffffff"/>
+<text x="200" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Index on (status, day)</text>
+<rect x="80" y="46" width="110" height="32" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="135.0" y="67.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">done</text>
+<rect x="196" y="46" width="120" height="32" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="256.0" y="67.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">01 Mar</text>
+<rect x="80" y="84" width="110" height="32" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="135.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">done</text>
+<rect x="196" y="84" width="120" height="32" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="256.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">02 Mar</text>
+<rect x="80" y="122" width="110" height="32" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="135.0" y="143.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">done</text>
+<rect x="196" y="122" width="120" height="32" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="256.0" y="143.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">03 Mar</text>
+<rect x="80" y="160" width="110" height="32" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="135.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">open</text>
+<rect x="196" y="160" width="120" height="32" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="256.0" y="181.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">01 Mar</text>
+<rect x="80" y="198" width="110" height="32" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="135.0" y="219.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">open</text>
+<rect x="196" y="198" width="120" height="32" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="256.0" y="219.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">02 Mar</text>
+<rect x="80" y="236" width="110" height="32" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="135.0" y="257.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">open</text>
+<rect x="196" y="236" width="120" height="32" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="256.0" y="257.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">03 Mar</text>
+<rect x="520" y="56" width="330" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="685.0" y="81.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">status = open</text>
+<text x="685.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one block, go straight there</text>
+<rect x="520" y="134" width="330" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="685.0" y="159.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">status = open and day > 01 Mar</text>
+<text x="685.0" y="179.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the end of that block</text>
+<rect x="520" y="212" width="330" height="56" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="685.0" y="237.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">day = 02 Mar</text>
+<text x="685.0" y="257.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">scattered: here and there</text>
+<line x1="516" y1="84" x2="322" y2="212" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="516" y1="162" x2="322" y2="234" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="516" y1="240" x2="322" y2="100" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#adc2626)"/>
+<line x1="516" y1="246" x2="322" y2="214" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#adc2626)"/>
+<text x="460" y="308" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Sorted by the first column. Inside each status, sorted by day.</text>
+</svg>

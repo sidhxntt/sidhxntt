@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" width="920" height="200" role="img" aria-label="Which one" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="200" rx="14" fill="#ffffff"/>
+<rect x="30" y="60" width="210" height="70" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="135.0" y="100.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">How much data?</text>
+<line x1="242" y1="95" x2="417" y2="44" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="610" y="20" width="270" height="48" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="745.0" y="41.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Apriori</text>
+<text x="745.0" y="61.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">easy to follow</text>
+<text x="425" y="48" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">small, or to learn</text>
+<line x1="242" y1="95" x2="417" y2="100" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="610" y="76" width="270" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="745.0" y="97.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">FP-Growth</text>
+<text x="745.0" y="117.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">two passes</text>
+<text x="425" y="104" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">large, low threshold</text>
+<line x1="242" y1="95" x2="417" y2="156" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="610" y="132" width="270" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="745.0" y="153.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Spark: FPGrowth</text>
+<text x="745.0" y="173.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the same, spread out</text>
+<text x="425" y="160" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">too large for one computer</text>
+</svg>

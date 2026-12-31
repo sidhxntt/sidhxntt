@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Services, data flow and storage with examples" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<rect x="24" y="16" width="264" height="214" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="156" y="46" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="700">Services</text>
+<text x="156" y="66" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">do the work</text>
+<rect x="48" y="82" width="216" height="38" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="156.0" y="106.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">API for the app</text>
+<rect x="48" y="130" width="216" height="38" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="156.0" y="154.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">picture resizer</text>
+<rect x="48" y="178" width="216" height="38" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="156.0" y="202.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">payment handler</text>
+<line x1="292" y1="123" x2="324" y2="123" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="324" y1="143" x2="292" y2="143" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="328" y="16" width="264" height="214" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="460" y="46" font-size="17" fill="#d97706" text-anchor="middle" font-weight="700">Data flow</text>
+<text x="460" y="66" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">moves information</text>
+<rect x="352" y="82" width="216" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="106.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">direct request</text>
+<rect x="352" y="130" width="216" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="154.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">queue for later</text>
+<rect x="352" y="178" width="216" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="202.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">stream of events</text>
+<line x1="596" y1="123" x2="628" y2="123" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="628" y1="143" x2="596" y2="143" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="632" y="16" width="264" height="214" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="764" y="46" font-size="17" fill="#059669" text-anchor="middle" font-weight="700">Storage</text>
+<text x="764" y="66" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">keeps things</text>
+<rect x="656" y="82" width="216" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="764.0" y="106.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">database: the truth</text>
+<rect x="656" y="130" width="216" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="764.0" y="154.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">cache: quick copies</text>
+<rect x="656" y="178" width="216" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="764.0" y="202.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">file store: pictures</text>
+<text x="460" y="262" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The user sees none of it, only the API in front.</text>
+</svg>

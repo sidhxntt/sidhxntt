@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Three ways for two services to share data" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<rect x="16" y="14" width="286" height="228" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="159" y="42" font-size="15.5" fill="#059669" text-anchor="middle" font-weight="700">Shared notebook</text>
+<text x="159" y="231" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">both know the table</text>
+<rect x="30" y="64" width="92" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="76.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Users</text>
+<rect x="196" y="64" width="92" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="242.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Orders</text>
+<rect x="109" y="150" width="100" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="159.0" y="178.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Database</text>
+<line x1="82" y1="112" x2="128" y2="146" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="190" y1="146" x2="236" y2="112" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<rect x="317" y="14" width="286" height="228" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="460" y="42" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="700">Phone call</text>
+<text x="460" y="231" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">both must be there</text>
+<rect x="331" y="64" width="92" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="377.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Users</text>
+<rect x="497" y="64" width="92" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="543.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Orders</text>
+<line x1="493" y1="78" x2="427" y2="78" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<line x1="427" y1="94" x2="493" y2="94" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="460" y="140" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">"address of 7?"</text>
+<text x="460" y="162" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">"Main Street 5"</text>
+<rect x="618" y="14" width="286" height="228" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="761" y="42" font-size="15.5" fill="#d97706" text-anchor="middle" font-weight="700">Letter</text>
+<text x="761" y="231" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">the receiver may be away</text>
+<rect x="632" y="64" width="92" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="678.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Users</text>
+<rect x="798" y="64" width="92" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="844.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Orders</text>
+<rect x="711" y="150" width="100" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="761.0" y="178.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">Queue</text>
+<line x1="684" y1="112" x2="730" y2="146" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<line x1="792" y1="146" x2="838" y2="112" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="761" y="210" font-size="12.5" fill="#d97706" text-anchor="middle" font-weight="400">"address changed"</text>
+<text x="460" y="278" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Most systems use all three, each where it fits.</text>
+</svg>

@@ -21,7 +21,8 @@
     "paths": {
       "@/*": ["./src/*"],
       "@nl/*": ["./extensions/newsletter/src/*"],
-      "@nl-convex/*": ["./extensions/newsletter/convex/*"]
+      "@nl-convex/*": ["./extensions/newsletter/convex/*"],
+      "@wiki/*": ["./extensions/wiki/src/*"]
     }
   },
   "include": [

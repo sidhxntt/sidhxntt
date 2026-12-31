@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="Attention: the query of the word it is compared with the keys of all words" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="360" rx="14" fill="#ffffff"/>
+<rect x="30" y="140" width="140" height="64" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="100.0" y="169.0" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="600">it</text>
+<text x="100.0" y="189.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">query: what fits me?</text>
+<rect x="330" y="30" width="110" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="385.0" y="51.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">cup</text>
+<text x="385.0" y="71.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">key</text>
+<line x1="172" y1="172" x2="328" y2="54" stroke="#2563eb" stroke-width="6.53" marker-end="url(#a2563eb)"/>
+<rect x="480" y="30" width="110" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="535.0" y="51.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">79%</text>
+<text x="535.0" y="71.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">share</text>
+<line x1="442" y1="54" x2="478" y2="54" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="630" y="30" width="110" height="48" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="685.0" y="59.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">value</text>
+<line x1="592" y1="54" x2="628" y2="54" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="742" y1="54" x2="786" y2="172" stroke="#2563eb" stroke-width="6.53" marker-end="url(#a2563eb)"/>
+<rect x="330" y="104" width="110" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="385.0" y="125.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">box</text>
+<text x="385.0" y="145.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">key</text>
+<line x1="172" y1="172" x2="328" y2="128" stroke="#d97706" stroke-width="1.8399999999999999" marker-end="url(#ad97706)"/>
+<rect x="480" y="104" width="110" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="535.0" y="125.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">12%</text>
+<text x="535.0" y="145.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">share</text>
+<line x1="442" y1="128" x2="478" y2="128" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="630" y="104" width="110" height="48" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="685.0" y="133.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">value</text>
+<line x1="592" y1="128" x2="628" y2="128" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="742" y1="128" x2="786" y2="172" stroke="#d97706" stroke-width="1.8399999999999999" marker-end="url(#ad97706)"/>
+<rect x="330" y="178" width="110" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="385.0" y="199.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">it</text>
+<text x="385.0" y="219.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">key</text>
+<line x1="172" y1="172" x2="328" y2="202" stroke="#7c3aed" stroke-width="1.1400000000000001" marker-end="url(#a7c3aed)"/>
+<rect x="480" y="178" width="110" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="535.0" y="199.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">2%</text>
+<text x="535.0" y="219.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">share</text>
+<line x1="442" y1="202" x2="478" y2="202" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="630" y="178" width="110" height="48" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="685.0" y="207.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">value</text>
+<line x1="592" y1="202" x2="628" y2="202" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="742" y1="202" x2="786" y2="172" stroke="#7c3aed" stroke-width="1.1400000000000001" marker-end="url(#a7c3aed)"/>
+<rect x="330" y="252" width="110" height="48" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="385.0" y="273.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">big</text>
+<text x="385.0" y="293.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">key</text>
+<line x1="172" y1="172" x2="328" y2="276" stroke="#059669" stroke-width="1.49" marker-end="url(#a059669)"/>
+<rect x="480" y="252" width="110" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="535.0" y="273.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">7%</text>
+<text x="535.0" y="293.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">share</text>
+<line x1="442" y1="276" x2="478" y2="276" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="630" y="252" width="110" height="48" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="685.0" y="281.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">value</text>
+<line x1="592" y1="276" x2="628" y2="276" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="742" y1="276" x2="786" y2="172" stroke="#059669" stroke-width="1.49" marker-end="url(#a059669)"/>
+<rect x="790" y="140" width="112" height="64" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="846.0" y="169.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">new it</text>
+<text x="846.0" y="189.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">mostly cup</text>
+<text x="460" y="346" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The shares add up to 100%. The thicker the line, the more is taken from that word.</text>
+</svg>

@@ -31,7 +31,7 @@
       "tagline": "Develop your SaaS in days not months",
       "description": "Praxis CLI is a scaffolding tool that speeds up project setup with pre-configured, best-practice templates and automated workflows. It supports flexible frontend choices and a fully independent, production-ready backend with built-in features like authentication, caching, and monitoring. Designed for scalability and modularity, it enables efficient full-stack development without tight coupling between frontend and backend to elevate developer's experience and productivity.",
       "tech": ["Node.js", "Next.js", "Vite.js", "MongoDB", "PostgreSQL", "Prisma", "Redis", "BullMQ", "JWT", "LemonSqueezy", "Prometheus", "Grafana", "Docker"],
-      "link": "https://praxis-alpha.vercel.app/",
+      "link": "https://praxissflow.netlify.app/",
       "repo": "https://github.com/sidhxntt/Praxis",
       "images": ["/projects/hots/praxis/01.png"]
     },
@@ -41,8 +41,8 @@
       "tagline": "Elevate your SaaS backend with Django",
       "description": "Praxis Pro is an advanced backend-focused evolution of PRAXIS, built on Django to provide a production-grade foundation with powerful built-in features like ORM, authentication, and admin tools. It automates setup, integrates modern tooling (ELK, Kubernetes, Sentry), and delivers a scalable, best-practice backend architecture. Designed as a workflow accelerator, it helps developers build complex backend systems more efficiently.",
       "tech": ["Python", "Django", "Django REST Framework", "PostgreSQL", "Supabase", "JWT", "Celery", "Redis", "Elasticsearch", "ELK Stack", "Prometheus", "Grafana", "Sentry", "AWS S3", "Nginx", "Gunicorn", "Docker", "Kubernetes"],
-      "link": "https://praxis-alpha.vercel.app/pro",
-      "repo": "https://github.com/sidhxntt/Praxis/tree/pro",
+      "link": "https://praxissflow.netlify.app/",
+      "repo": "https://github.com/sidhxntt/Praxis",
       "images": ["/projects/praxis-pro/01.png"]
     },
     {
@@ -71,7 +71,7 @@
       "tagline": "A technical blog to level up your developer experience",
       "description": "DevXp is a technical blog platform focused on improving developer experience through in-depth articles and practical guides. Built with a modern TypeScript stack, it delivers fast page loads, clean typography, and a distraction-free reading experience.",
       "tech": ["Vite.js", "React.js", "TypeScript", "TailwindCSS", "Contentful CMS", "Three.js", "Framer Motion", "Recoil", "Material UI"],
-      "link": "https://devxp.in",
+      "link": "https://devxpp.netlify.app",
       "repo": "https://github.com/sidhxntt/DevXp",
       "images": ["/projects/devxp/01.png"]
     },

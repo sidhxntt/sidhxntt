@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="Keys map to 16384 hash slots, and slots are shared between primaries" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="380" rx="14" fill="#ffffff"/>
+<rect x="24" y="30" width="160" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="104.0" y="53.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">cart:101</text>
+<line x1="186" y1="48" x2="262" y2="48" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="430" y="53" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">slot 474</text>
+<rect x="24" y="76" width="160" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="104.0" y="99.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">cart:{101}</text>
+<line x1="186" y1="94" x2="262" y2="94" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="430" y="99" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">slot 4466</text>
+<rect x="24" y="122" width="160" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="104.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">profile:{101}</text>
+<line x1="186" y1="140" x2="262" y2="140" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="430" y="145" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">slot 4466</text>
+<rect x="24" y="168" width="160" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="104.0" y="191.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">profile:101</text>
+<line x1="186" y1="186" x2="262" y2="186" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="430" y="191" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">slot 13325</text>
+<rect x="266" y="30" width="110" height="174" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="321.0" y="114.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">CRC16</text>
+<text x="321.0" y="134.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">mod 16384</text>
+<text x="500" y="122" font-size="44" fill="#6b7280" text-anchor="middle" font-weight="300">}</text>
+<text x="520" y="106" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">the part in { } decides,</text>
+<text x="520" y="124" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">so these two stay together</text>
+<rect x="24.0" y="240" width="282.6666666666667" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="165.33333333333334" y="262.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">slots 0 to 5460</text>
+<rect x="44.0" y="296" width="118" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="103.0" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary 1</text>
+<rect x="182.0" y="296" width="112" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="238.0" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Replica</text>
+<line x1="163.0" y1="318" x2="180.0" y2="318" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="314.6666666666667" y="240" width="282.6666666666667" height="34" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="456.0" y="262.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">slots 5461 to 10922</text>
+<rect x="334.6666666666667" y="296" width="118" height="44" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="393.6666666666667" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary 2</text>
+<rect x="472.6666666666667" y="296" width="112" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="528.6666666666667" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Replica</text>
+<line x1="453.6666666666667" y1="318" x2="470.6666666666667" y2="318" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="605.3333333333334" y="240" width="282.6666666666667" height="34" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="746.6666666666667" y="262.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">slots 10923 to 16383</text>
+<rect x="625.3333333333334" y="296" width="118" height="44" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="684.3333333333334" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Primary 3</text>
+<rect x="763.3333333333334" y="296" width="112" height="44" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="819.3333333333334" y="323.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Replica</text>
+<line x1="744.3333333333334" y1="318" x2="761.3333333333334" y2="318" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="366" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Adding a server moves some slots to it. Keys are never rehashed.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Tangent line at a point of a curve" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<line x1="70" y1="280" x2="560" y2="280" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="90" y1="296" x2="90" y2="24" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<polyline points="90,280 95,280 100,280 104,280 109,280 114,279 118,279 123,279 128,278 133,278 138,277 142,277 147,276 152,275 156,275 161,274 166,273 171,272 176,271 180,270 185,269 190,268 194,267 199,265 204,264 209,263 214,261 218,260 223,258 228,257 232,255 237,254 242,252 247,250 252,248 256,246 261,244 266,242 270,240 275,238 280,236 285,234 290,231 294,229 299,227 304,224 308,222 313,219 318,217 323,214 328,211 332,208 337,206 342,203 346,200 351,197 356,194 361,191 366,187 370,184 375,181 380,178 384,174 389,171 394,167 399,164 404,160 408,157 413,153 418,149 422,145 427,141 432,137 437,133 442,129 446,125 451,121 456,117 460,113 465,108 470,104 475,100 479,95 484,91 489,86 494,81 498,77 503,72 508,67 513,62 518,57 522,52 527,47" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="242.0" y1="273.4" x2="489.0" y2="101.79999999999995" stroke="#d97706" stroke-width="2.5"/>
+<circle cx="375" cy="181.0" r="7" fill="#d97706"/>
+<circle cx="90" cy="280" r="7" fill="#059669"/>
+<text x="359" y="167.0" font-size="14" fill="#d97706" text-anchor="end" font-weight="700">here: steep</text>
+<text x="106" y="234" font-size="14" fill="#059669" text-anchor="start" font-weight="700">here: flat, slope 0</text>
+<rect x="610" y="60" width="270" height="60" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="745.0" y="87.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">positive slope</text>
+<text x="745.0" y="107.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">go left to get down</text>
+<rect x="610" y="140" width="270" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="745.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">negative slope</text>
+<text x="745.0" y="187.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">go right to get down</text>
+<rect x="610" y="220" width="270" height="60" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="745.0" y="247.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">slope zero</text>
+<text x="745.0" y="267.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">arrived, or on a summit</text>
+</svg>

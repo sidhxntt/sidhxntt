@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Browser rendering steps" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="250" rx="14" fill="#ffffff"/>
+<rect x="20" y="40" width="120" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="80.0" y="70.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">HTML</text>
+<rect x="20" y="150" width="120" height="50" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="80.0" y="180.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">CSS</text>
+<rect x="200" y="40" width="120" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="260.0" y="62.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">DOM</text>
+<text x="260.0" y="82.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">tree of elements</text>
+<rect x="200" y="150" width="120" height="50" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="260.0" y="172.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Rules</text>
+<text x="260.0" y="192.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">who looks how</text>
+<rect x="390" y="92" width="130" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="455.0" y="117.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Render tree</text>
+<text x="455.0" y="137.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">what is visible</text>
+<rect x="580" y="92" width="120" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="640.0" y="117.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Layout</text>
+<text x="640.0" y="137.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">where, how big</text>
+<rect x="760" y="92" width="130" height="56" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="825.0" y="117.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Paint</text>
+<text x="825.0" y="137.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">colour the pixels</text>
+<line x1="142" y1="65" x2="198" y2="65" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="142" y1="175" x2="198" y2="175" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="322" y1="68" x2="388" y2="108" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="322" y1="172" x2="388" y2="134" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="522" y1="120" x2="578" y2="120" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="702" y1="120" x2="758" y2="120" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="234" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Moving things later means layout and paint again. Changing only a colour means paint again.</text>
+</svg>

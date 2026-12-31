@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Four distributions" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="250" rx="14" fill="#ffffff"/>
+<line x1="24" y1="190" x2="214" y2="190" stroke="#6b7280" stroke-width="1.8"/>
+<rect x="24" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="40" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="56" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="72" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="88" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="104" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="120" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="136" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="152" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="168" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="184" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="200" y="118" width="13" height="72" fill="#eff6ff" stroke="#2563eb"/>
+<text x="119" y="36" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Uniform</text>
+<text x="119" y="214" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">a die</text>
+<line x1="250" y1="190" x2="440" y2="190" stroke="#6b7280" stroke-width="1.8"/>
+<polygon points="250,190 250,189 252,189 254,189 256,188 258,188 260,187 262,187 264,186 266,186 268,185 270,184 272,183 274,181 276,180 278,179 280,177 282,175 284,173 286,170 288,168 290,165 292,162 294,158 296,155 298,151 300,147 302,142 304,138 306,133 308,128 310,123 312,118 314,113 316,108 318,102 320,97 322,92 324,88 326,83 328,79 330,75 332,71 334,68 336,66 338,63 340,62 342,61 344,60 346,60 348,61 350,62 352,63 354,66 356,68 358,71 360,75 362,79 364,83 366,88 368,92 370,97 372,102 374,108 376,113 378,118 380,123 382,128 384,133 386,138 388,142 390,147 392,151 394,155 396,158 398,162 400,165 402,168 404,170 406,173 408,175 410,177 412,179 414,180 416,181 418,183 420,184 422,185 424,186 426,186 428,187 430,187 432,188 434,188 436,189 438,189 440,189 440,190" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+<text x="345" y="36" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">Normal</text>
+<text x="345" y="214" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">heights</text>
+<line x1="476" y1="190" x2="666" y2="190" stroke="#6b7280" stroke-width="1.8"/>
+<polygon points="476,190 476,60 478,66 480,72 482,77 484,82 486,87 488,92 490,97 492,101 494,105 496,109 498,113 500,116 502,120 504,123 506,126 508,129 510,132 512,135 514,137 516,140 518,142 520,144 522,146 524,148 526,150 528,152 530,154 532,155 534,157 536,159 538,160 540,161 542,163 544,164 546,165 548,166 550,167 552,169 554,170 556,170 558,171 560,172 562,173 564,174 566,175 568,175 570,176 572,177 574,177 576,178 578,178 580,179 582,179 584,180 586,180 588,181 590,181 592,182 594,182 596,182 598,183 600,183 602,183 604,184 606,184 608,184 610,185 612,185 614,185 616,185 618,185 620,186 622,186 624,186 626,186 628,186 630,187 632,187 634,187 636,187 638,187 640,187 642,187 644,188 646,188 648,188 650,188 652,188 654,188 656,188 658,188 660,188 662,188 664,188 666,189 666,190" fill="#fffbeb" stroke="#d97706" stroke-width="2.4"/>
+<text x="571" y="36" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">Exponential</text>
+<text x="571" y="214" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">waiting times</text>
+<line x1="702" y1="190" x2="892" y2="190" stroke="#6b7280" stroke-width="1.8"/>
+<rect x="702" y="60" width="13" height="130" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="718" y="127" width="13" height="63" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="734" y="149" width="13" height="41" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="750" y="159" width="13" height="31" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="766" y="165" width="13" height="25" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="782" y="170" width="13" height="20" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="798" y="172" width="13" height="18" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="814" y="175" width="13" height="15" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="830" y="176" width="13" height="14" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="846" y="178" width="13" height="12" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="862" y="179" width="13" height="11" fill="#fef2f2" stroke="#dc2626"/>
+<rect x="878" y="180" width="13" height="10" fill="#fef2f2" stroke="#dc2626"/>
+<text x="797" y="36" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="700">Power law</text>
+<text x="797" y="214" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">followers, words</text>
+<text x="460" y="240" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Look at the shape before you choose a formula.</text>
+</svg>

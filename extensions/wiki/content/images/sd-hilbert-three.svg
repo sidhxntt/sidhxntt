@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Row by row, Z-order and Hilbert numbering" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<text x="150" y="28" font-size="15.5" fill="#d97706" text-anchor="middle" font-weight="700">Row by row</text>
+<rect x="40" y="42" width="220" height="220" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M67.5 42V262M40 69.5H260" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M95.0 42V262M40 97.0H260" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M122.5 42V262M40 124.5H260" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M150.0 42V262M40 152.0H260" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M177.5 42V262M40 179.5H260" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M205.0 42V262M40 207.0H260" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M232.5 42V262M40 234.5H260" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.4" stroke-linejoin="round" points="53.8,248.2 81.2,248.2 108.8,248.2 136.2,248.2 163.8,248.2 191.2,248.2 218.8,248.2 246.2,248.2 53.8,220.8 81.2,220.8 108.8,220.8 136.2,220.8 163.8,220.8 191.2,220.8 218.8,220.8 246.2,220.8 53.8,193.2 81.2,193.2 108.8,193.2 136.2,193.2 163.8,193.2 191.2,193.2 218.8,193.2 246.2,193.2 53.8,165.8 81.2,165.8 108.8,165.8 136.2,165.8 163.8,165.8 191.2,165.8 218.8,165.8 246.2,165.8 53.8,138.2 81.2,138.2 108.8,138.2 136.2,138.2 163.8,138.2 191.2,138.2 218.8,138.2 246.2,138.2 53.8,110.8 81.2,110.8 108.8,110.8 136.2,110.8 163.8,110.8 191.2,110.8 218.8,110.8 246.2,110.8 53.8,83.2 81.2,83.2 108.8,83.2 136.2,83.2 163.8,83.2 191.2,83.2 218.8,83.2 246.2,83.2 53.8,55.8 81.2,55.8 108.8,55.8 136.2,55.8 163.8,55.8 191.2,55.8 218.8,55.8 246.2,55.8"/>
+<circle cx="53.75" cy="248.25" r="4.5" fill="#1f2937"/>
+<text x="460" y="28" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="700">Z-order</text>
+<rect x="350" y="42" width="220" height="220" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M377.5 42V262M350 69.5H570" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M405.0 42V262M350 97.0H570" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M432.5 42V262M350 124.5H570" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M460.0 42V262M350 152.0H570" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M487.5 42V262M350 179.5H570" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M515.0 42V262M350 207.0H570" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M542.5 42V262M350 234.5H570" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" points="363.8,248.2 391.2,248.2 363.8,220.8 391.2,220.8 418.8,248.2 446.2,248.2 418.8,220.8 446.2,220.8 363.8,193.2 391.2,193.2 363.8,165.8 391.2,165.8 418.8,193.2 446.2,193.2 418.8,165.8 446.2,165.8 473.8,248.2 501.2,248.2 473.8,220.8 501.2,220.8 528.8,248.2 556.2,248.2 528.8,220.8 556.2,220.8 473.8,193.2 501.2,193.2 473.8,165.8 501.2,165.8 528.8,193.2 556.2,193.2 528.8,165.8 556.2,165.8 363.8,138.2 391.2,138.2 363.8,110.8 391.2,110.8 418.8,138.2 446.2,138.2 418.8,110.8 446.2,110.8 363.8,83.2 391.2,83.2 363.8,55.8 391.2,55.8 418.8,83.2 446.2,83.2 418.8,55.8 446.2,55.8 473.8,138.2 501.2,138.2 473.8,110.8 501.2,110.8 528.8,138.2 556.2,138.2 528.8,110.8 556.2,110.8 473.8,83.2 501.2,83.2 473.8,55.8 501.2,55.8 528.8,83.2 556.2,83.2 528.8,55.8 556.2,55.8"/>
+<circle cx="363.75" cy="248.25" r="4.5" fill="#1f2937"/>
+<text x="770" y="28" font-size="15.5" fill="#059669" text-anchor="middle" font-weight="700">Hilbert</text>
+<rect x="660" y="42" width="220" height="220" fill="#f8fafc" stroke="#cbd5e1"/>
+<path d="M687.5 42V262M660 69.5H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M715.0 42V262M660 97.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M742.5 42V262M660 124.5H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M770.0 42V262M660 152.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M797.5 42V262M660 179.5H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M825.0 42V262M660 207.0H880" stroke="#e5e7eb" stroke-width="1"/>
+<path d="M852.5 42V262M660 234.5H880" stroke="#e5e7eb" stroke-width="1"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" points="673.8,248.2 673.8,220.8 701.2,220.8 701.2,248.2 728.8,248.2 756.2,248.2 756.2,220.8 728.8,220.8 728.8,193.2 756.2,193.2 756.2,165.8 728.8,165.8 701.2,165.8 701.2,193.2 673.8,193.2 673.8,165.8 673.8,138.2 701.2,138.2 701.2,110.8 673.8,110.8 673.8,83.2 673.8,55.8 701.2,55.8 701.2,83.2 728.8,83.2 728.8,55.8 756.2,55.8 756.2,83.2 756.2,110.8 728.8,110.8 728.8,138.2 756.2,138.2 783.8,138.2 811.2,138.2 811.2,110.8 783.8,110.8 783.8,83.2 783.8,55.8 811.2,55.8 811.2,83.2 838.8,83.2 838.8,55.8 866.2,55.8 866.2,83.2 866.2,110.8 838.8,110.8 838.8,138.2 866.2,138.2 866.2,165.8 866.2,193.2 838.8,193.2 838.8,165.8 811.2,165.8 783.8,165.8 783.8,193.2 811.2,193.2 811.2,220.8 783.8,220.8 783.8,248.2 811.2,248.2 838.8,248.2 838.8,220.8 866.2,220.8 866.2,248.2"/>
+<circle cx="673.75" cy="248.25" r="4.5" fill="#1f2937"/>
+<text x="460" y="292" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The black dot is the beginning. Only the green thread never jumps.</text>
+</svg>

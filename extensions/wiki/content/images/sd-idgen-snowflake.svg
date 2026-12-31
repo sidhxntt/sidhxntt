@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220" role="img" aria-label="Snowflake id layout with 41 time bits, 10 machine bits and 12 counter bits" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="220" rx="14" fill="#ffffff"/>
+<rect x="16" y="60" width="30" height="64" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="31.0" y="97.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="50" y="60" width="520" height="64" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="310.0" y="89.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Time in milliseconds</text>
+<text x="310.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">41 bits: 69 years</text>
+<rect x="574" y="60" width="150" height="64" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="649.0" y="89.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Machine</text>
+<text x="649.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">10 bits: 1,024</text>
+<rect x="728" y="60" width="176" height="64" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="816.0" y="89.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Counter</text>
+<text x="816.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">12 bits: 4,096</text>
+<text x="31" y="46" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">sign</text>
+<text x="310" y="46" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">in front, so newer is larger</text>
+<text x="649" y="46" font-size="13" fill="#d97706" text-anchor="middle" font-weight="400">who made it</text>
+<text x="816" y="46" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">which one this ms</text>
+<text x="460" y="166" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Together 64 bits: a normal large number that fits into every database.</text>
+<text x="460" y="192" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">Nobody has to be asked, because time, machine and counter together never repeat.</text>
+</svg>

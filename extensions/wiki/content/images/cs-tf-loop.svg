@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Terraform" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="30" y="30" width="200" height="66" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="130.0" y="60.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">Files (.tf)</text>
+<text x="130.0" y="80.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">what you want</text>
+<rect x="30" y="126" width="200" height="66" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="130.0" y="156.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">State</text>
+<text x="130.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the notebook</text>
+<rect x="30" y="222" width="200" height="66" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="130.0" y="252.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">Cloud</text>
+<text x="130.0" y="272.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">what is really there</text>
+<rect x="340" y="120" width="160" height="78" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="420.0" y="156.0" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="600">plan</text>
+<text x="420.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">compare all three</text>
+<line x1="232" y1="63" x2="337" y2="135" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="232" y1="159" x2="337" y2="159" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="232" y1="255" x2="337" y2="183" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="580" y="126" width="120" height="66" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="640.0" y="156.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="600">You</text>
+<text x="640.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">read it!</text>
+<rect x="780" y="120" width="120" height="78" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="840.0" y="156.0" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="600">apply</text>
+<text x="840.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">do it</text>
+<line x1="502" y1="159" x2="577" y2="159" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="702" y1="159" x2="777" y2="159" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<path d="M840 201 C 840 300, 420 312, 233 262" fill="none" stroke="#059669" stroke-width="2.2" marker-end="url(#a059669)"/>
+<path d="M800 201 C 760 262, 400 262, 232 178" fill="none" stroke="#059669" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#a059669)"/>
+<text x="640" y="264" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">and write it down</text>
+<text x="640" y="306" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">build</text>
+</svg>

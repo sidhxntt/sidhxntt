@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="One, two and three tier architecture" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<text x="150" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">One tier</text>
+<rect x="40" y="130" width="220" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="150.0" y="154.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">user, program, data</text>
+<text x="150.0" y="174.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one machine</text>
+<text x="450" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Two tiers</text>
+<rect x="340" y="90" width="220" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="450.0" y="114.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">client program</text>
+<text x="450.0" y="134.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">on each desk</text>
+<rect x="340" y="172" width="220" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="450.0" y="196.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">database</text>
+<text x="450.0" y="216.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">one server</text>
+<line x1="450" y1="145" x2="450" y2="170" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="750" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="700">Three tiers</text>
+<rect x="640" y="50" width="220" height="54" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="750.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">browser or app</text>
+<text x="750.0" y="94.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">any number</text>
+<rect x="640" y="132" width="220" height="54" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="750.0" y="156.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">application server</text>
+<text x="750.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">rules, checks</text>
+<line x1="750" y1="105" x2="750" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="640" y="214" width="220" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="238.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">database</text>
+<text x="750.0" y="258.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">hidden from users</text>
+<line x1="750" y1="187" x2="750" y2="212" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="The fetch, decode, execute cycle" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="250" rx="14" fill="#ffffff"/>
+<rect x="30" y="60" width="184" height="74" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="122.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">1. Fetch</text>
+<text x="122.0" y="114.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">read the instruction</text>
+<line x1="216" y1="97" x2="248" y2="97" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a1f2937)"/>
+<rect x="252" y="60" width="184" height="74" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="344.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">2. Decode</text>
+<text x="344.0" y="114.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">what does it mean?</text>
+<line x1="438" y1="97" x2="470" y2="97" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a1f2937)"/>
+<rect x="474" y="60" width="184" height="74" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="566.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">3. Execute</text>
+<text x="566.0" y="114.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">do it</text>
+<line x1="660" y1="97" x2="692" y2="97" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a1f2937)"/>
+<rect x="696" y="60" width="184" height="74" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="788.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">4. Move on</text>
+<text x="788.0" y="114.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">next address</text>
+<path d="M788 136 V196 H122 V140" fill="none" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="186" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">again, billions of times a second</text>
+<text x="460" y="230" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">A jump instruction changes step 4: go somewhere else instead of the next line.</text>
+</svg>

@@ -3,8 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "npm run wiki:build",
     "dev": "next dev",
+    "prebuild": "npm run wiki:build",
     "build": "next build",
+    "postbuild": "tsx extensions/wiki/check.ts",
     "start": "next start",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -13,7 +16,8 @@
     "newsletter:keys": "node scripts/newsletter-auth-keys.mjs",
     "newsletter:agent-key": "node scripts/newsletter-agent-key.mjs",
     "newsletter": "tsx extensions/newsletter/agent/cli.ts",
-    "newsletter:mcp": "tsx extensions/newsletter/agent/mcp.ts"
+    "newsletter:mcp": "tsx extensions/newsletter/agent/mcp.ts",
+    "wiki:build": "tsx extensions/wiki/build.ts"
   },
   "dependencies": {
     "@auth/core": "^0.41.3",
@@ -49,9 +53,11 @@
     "@types/turndown": "^5.0.6",
     "@vitest/coverage-v8": "^4.1.10",
     "convex-test": "^0.0.73",
+    "esbuild": "0.27.0",
     "jose": "^5.10.0",
     "jsdom": "^29.1.1",
     "marked": "^18.2.1",
+    "sharp": "^0.34.5",
     "tsx": "^4.23.15",
     "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2",

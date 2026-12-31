@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="Normalisation steps from one table to four" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="360" rx="14" fill="#ffffff"/>
+<rect x="20" y="24" width="880" height="46" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="460.0" y="52.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">order | customer | city | pin | item | price | qty</text>
+<text x="40" y="96" font-size="14" fill="#6b7280" text-anchor="start" font-weight="600">2NF: item alone gives the price, order alone gives the customer</text>
+<line x1="180" y1="104" x2="180" y2="132" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="460" y1="104" x2="460" y2="132" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="760" y1="104" x2="760" y2="132" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="20" y="136" width="330" height="46" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="185.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">order | customer | city | pin</text>
+<rect x="370" y="136" width="240" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="490.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">order | item | qty</text>
+<rect x="630" y="136" width="270" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="765.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">item | price</text>
+<text x="40" y="208" font-size="14" fill="#6b7280" text-anchor="start" font-weight="600">3NF: the city belongs to the customer, not to the order</text>
+<line x1="110" y1="216" x2="110" y2="244" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="270" y1="216" x2="270" y2="244" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="20" y="248" width="170" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="105.0" y="276.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">order | customer</text>
+<rect x="210" y="248" width="210" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="315.0" y="276.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">customer | city | pin</text>
+<rect x="450" y="248" width="170" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="535.0" y="276.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">order | item | qty</text>
+<rect x="640" y="248" width="170" height="46" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="725.0" y="276.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">item | price</text>
+<text x="460" y="336" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Red: everything repeated. Green: each fact in one place.</text>
+</svg>

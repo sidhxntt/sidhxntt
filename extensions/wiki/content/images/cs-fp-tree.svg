@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="FP tree" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<rect x="20" y="40" width="110" height="46" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="75.0" y="68.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">A B D</text>
+<line x1="132" y1="63" x2="177" y2="63" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="180" y="40" width="120" height="46" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="240.0" y="68.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">B A</text>
+<rect x="20" y="106" width="110" height="46" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="75.0" y="134.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">B C E</text>
+<line x1="132" y1="129" x2="177" y2="129" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="180" y="106" width="120" height="46" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="240.0" y="134.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">B C E</text>
+<rect x="20" y="172" width="110" height="46" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="75.0" y="200.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">A B C E</text>
+<line x1="132" y1="195" x2="177" y2="195" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="180" y="172" width="120" height="46" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="240.0" y="200.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">B A C E</text>
+<rect x="20" y="238" width="110" height="46" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="75.0" y="266.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">A B C</text>
+<line x1="132" y1="261" x2="177" y2="261" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="180" y="238" width="120" height="46" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="240.0" y="266.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">B A C</text>
+<text x="75" y="28" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">basket</text>
+<text x="240" y="28" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="400">sorted, without D</text>
+<line x1="640" y1="62" x2="640" y2="90" stroke="#6b7280" stroke-width="2"/>
+<line x1="640" y1="128" x2="540" y2="156" stroke="#6b7280" stroke-width="2"/>
+<line x1="540" y1="194" x2="540" y2="222" stroke="#6b7280" stroke-width="2"/>
+<line x1="540" y1="260" x2="540" y2="288" stroke="#6b7280" stroke-width="2"/>
+<line x1="640" y1="128" x2="750" y2="156" stroke="#6b7280" stroke-width="2"/>
+<line x1="750" y1="194" x2="750" y2="222" stroke="#6b7280" stroke-width="2"/>
+<rect x="600" y="24" width="80" height="38" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="640.0" y="48.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">start</text>
+<rect x="600" y="90" width="80" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="640.0" y="114.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">B : 4</text>
+<rect x="500" y="156" width="80" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="540.0" y="180.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">A : 3</text>
+<rect x="500" y="222" width="80" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="540.0" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">C : 2</text>
+<rect x="500" y="288" width="80" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="540.0" y="312.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">E : 1</text>
+<rect x="710" y="156" width="80" height="38" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="750.0" y="180.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">C : 1</text>
+<rect x="710" y="222" width="80" height="38" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="750.0" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">E : 1</text>
+<path d="M583 306 C 660 330, 750 300, 750 263" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="700" y="340" font-size="13" fill="#d97706" text-anchor="middle" font-weight="400">the same product, twice</text>
+<text x="820" y="60" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">number = how many</text>
+<text x="820" y="78" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">baskets came by here</text>
+</svg>

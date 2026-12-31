@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="A topic with three partitions read by two consumer groups" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="360" rx="14" fill="#ffffff"/>
+<rect x="250" y="20" width="330" height="236" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="268" y="44" font-size="14" fill="#6b7280" text-anchor="start" font-weight="600">topic: orders</text>
+<text x="268" y="88" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700">P0</text>
+<rect x="300" y="60" width="44" height="44" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="322.0" y="87.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="350" y="60" width="44" height="44" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="372.0" y="87.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="400" y="60" width="44" height="44" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="422.0" y="87.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="450" y="60" width="44" height="44" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="472.0" y="87.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="500" y="60" width="44" height="44" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="522.0" y="87.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">4</text>
+<text x="268" y="152" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700">P1</text>
+<rect x="300" y="124" width="44" height="44" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="322.0" y="151.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="350" y="124" width="44" height="44" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="372.0" y="151.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="400" y="124" width="44" height="44" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="422.0" y="151.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="450" y="124" width="44" height="44" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="472.0" y="151.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">3</text>
+<text x="268" y="216" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700">P2</text>
+<rect x="300" y="188" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="322.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">0</text>
+<rect x="350" y="188" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="372.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="400" y="188" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="422.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="450" y="188" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="472.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="500" y="188" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="522.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="24" y="116" width="120" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="84.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Producer</text>
+<line x1="148" y1="140" x2="262" y2="82" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="148" y1="140" x2="262" y2="146" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="148" y1="140" x2="262" y2="210" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="100" y="196" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the key chooses</text>
+<text x="100" y="213" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the partition</text>
+<rect x="680" y="20" width="222" height="124" rx="12" fill="#ecfdf5" stroke="#059669"/>
+<text x="696" y="44" font-size="14" fill="#059669" text-anchor="start" font-weight="700">group "billing"</text>
+<rect x="696" y="56" width="92" height="72" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="742.0" y="89.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Member 1</text>
+<text x="742.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">P0, P1</text>
+<rect x="796" y="56" width="92" height="72" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="842.0" y="89.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Member 2</text>
+<text x="842.0" y="109.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">P2</text>
+<rect x="680" y="160" width="222" height="96" rx="12" fill="#fef2f2" stroke="#dc2626"/>
+<text x="696" y="184" font-size="14" fill="#dc2626" text-anchor="start" font-weight="700">group "search"</text>
+<rect x="696" y="194" width="192" height="50" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="792.0" y="216.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Member 1</text>
+<text x="792.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">P0, P1, P2</text>
+<line x1="584" y1="110" x2="676" y2="86" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="584" y1="170" x2="676" y2="206" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<text x="460" y="296" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Inside a group the partitions are shared. Every group gets everything.</text>
+<text x="460" y="324" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">A fourth member in "billing" would have nothing to do.</text>
+</svg>

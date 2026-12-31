@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" width="920" height="240" role="img" aria-label="Decorator wrapping" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="240" rx="14" fill="#ffffff"/>
+<rect x="230" y="16" width="460" height="168" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="460" y="34" font-size="14.5" fill="#7c3aed" text-anchor="middle" font-weight="700">Counting</text>
+<rect x="300" y="40" width="320" height="120" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+<text x="460" y="58" font-size="14.5" fill="#d97706" text-anchor="middle" font-weight="700">Remembering</text>
+<rect x="370" y="64" width="180" height="72" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="460" y="102" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="700">The slow thing</text>
+<line x1="100" y1="100" x2="226" y2="100" stroke="#1f2937" stroke-width="1.8" marker-end="url(#a1f2937)"/>
+<text x="90" y="92" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">get("a")</text>
+<text x="800" y="92" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">from outside always the</text>
+<text x="800" y="112" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="400">same: get(key)</text>
+<text x="460" y="218" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Any layer can be left out, or put on in a different order.</text>
+</svg>

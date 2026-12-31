@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Array item address equals start plus index times size" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="250" rx="14" fill="#ffffff"/>
+<rect x="60" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="108.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">12</text>
+<text x="108" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[0]</text>
+<text x="108" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1000</text>
+<rect x="160" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="208.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">7</text>
+<text x="208" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[1]</text>
+<text x="208" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1008</text>
+<rect x="260" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="308.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">30</text>
+<text x="308" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[2]</text>
+<text x="308" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1016</text>
+<rect x="360" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="408.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">9</text>
+<text x="408" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[3]</text>
+<text x="408" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1024</text>
+<rect x="460" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="508.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">41</text>
+<text x="508" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[4]</text>
+<text x="508" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1032</text>
+<rect x="560" y="70" width="96" height="56" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="608.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">5</text>
+<text x="608" y="60" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">[5]</text>
+<text x="608" y="146" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">1040</text>
+<rect x="660" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="708.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">18</text>
+<text x="708" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[6]</text>
+<text x="708" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1048</text>
+<rect x="760" y="70" width="96" height="56" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="808.0" y="103.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">26</text>
+<text x="808" y="60" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">[7]</text>
+<text x="808" y="146" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">1056</text>
+<text x="36" y="146" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="400"></text>
+<text x="460" y="176" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">memory address</text>
+<text x="460" y="214" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">item 5 is at 1000 + 5 × 8 = 1040. One sum, no searching.</text>
+</svg>

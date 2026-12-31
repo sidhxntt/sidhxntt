@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 170" width="920" height="170" role="img" aria-label="Order of triggers" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="170" rx="14" fill="#ffffff"/>
+<rect x="14" y="55" width="160" height="56" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="94.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">BEFORE statement</text>
+<text x="94.0" y="100.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">once</text>
+<line x1="176" y1="83" x2="194" y2="83" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="196" y="55" width="160" height="56" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="276.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">BEFORE row</text>
+<text x="276.0" y="100.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">check, correct</text>
+<line x1="358" y1="83" x2="376" y2="83" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="378" y="55" width="160" height="56" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="458.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">write the row</text>
+<text x="458.0" y="100.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">CHECK, keys</text>
+<line x1="540" y1="83" x2="558" y2="83" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="560" y="55" width="160" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="640.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">AFTER row</text>
+<text x="640.0" y="100.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">note it down</text>
+<line x1="722" y1="83" x2="740" y2="83" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="742" y="55" width="160" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="822.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">AFTER statement</text>
+<text x="822.0" y="100.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">once</text>
+<path d="M560 55 C560 20 276 20 276 50" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="418" y="22" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">for each row</text>
+<text x="460" y="150" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">one transaction: everything or nothing</text>
+</svg>

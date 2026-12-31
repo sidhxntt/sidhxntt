@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="A cart stored as current state and as a list of events" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="330" rx="14" fill="#ffffff"/>
+<rect x="20" y="14" width="330" height="270" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="38" y="42" font-size="15.5" fill="#2563eb" text-anchor="start" font-weight="700">CRUD: how it looks now</text>
+<rect x="52" y="70" width="266" height="40" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="185.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">cart 42</text>
+<rect x="52" y="122" width="160" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="132.0" y="145.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">book</text>
+<rect x="218" y="122" width="100" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="268.0" y="145.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="52" y="166" width="160" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="132.0" y="189.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">pen</text>
+<rect x="218" y="166" width="100" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="268.0" y="189.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="52" y="210" width="160" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="132.0" y="233.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">status</text>
+<rect x="218" y="210" width="100" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="268.0" y="233.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">paid</text>
+<text x="185" y="272" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">the old values are gone</text>
+<rect x="370" y="14" width="530" height="270" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="388" y="42" font-size="15.5" fill="#059669" text-anchor="start" font-weight="700">Event sourcing: what happened</text>
+<rect x="390" y="62" width="34" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="407.0" y="85.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1</text>
+<rect x="432" y="62" width="230" height="36" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="547.0" y="85.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">BookAdded, quantity 2</text>
+<line x1="664" y1="80" x2="700" y2="80" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="704" y="62" width="176" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="792.0" y="85.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">book 2</text>
+<rect x="390" y="112" width="34" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="407.0" y="135.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">2</text>
+<rect x="432" y="112" width="230" height="36" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="547.0" y="135.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">PenAdded, quantity 1</text>
+<line x1="664" y1="130" x2="700" y2="130" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="704" y="112" width="176" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="792.0" y="135.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">book 2, pen 1</text>
+<rect x="390" y="162" width="34" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="407.0" y="185.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">3</text>
+<rect x="432" y="162" width="230" height="36" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="547.0" y="185.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">BookRemoved, quantity 1</text>
+<line x1="664" y1="180" x2="700" y2="180" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="704" y="162" width="176" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="792.0" y="185.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">book 1, pen 1</text>
+<rect x="390" y="212" width="34" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="407.0" y="235.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">4</text>
+<rect x="432" y="212" width="230" height="36" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="547.0" y="235.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">CartPaid</text>
+<line x1="664" y1="230" x2="700" y2="230" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="704" y="212" width="176" height="36" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="792.0" y="235.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">paid</text>
+<text x="792" y="276" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">worked out by replaying</text>
+<text x="547" y="276" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">only ever added to</text>
+<text x="460" y="312" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Same final cart. Only the right side knows that a book was put back.</text>
+</svg>

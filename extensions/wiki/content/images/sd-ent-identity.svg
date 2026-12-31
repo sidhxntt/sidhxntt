@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Master key versus borrowed key" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="20" y="40" font-size="15" fill="#dc2626" text-anchor="start" font-weight="700">With a master key</text>
+<rect x="20" y="54" width="120" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="80.0" y="81.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Intern</text>
+<text x="80.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">boss's salary?</text>
+<rect x="270" y="54" width="130" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="335.0" y="89.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Agent</text>
+<rect x="530" y="54" width="150" height="60" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="605.0" y="81.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">HR system</text>
+<text x="605.0" y="101.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">sees "agent"</text>
+<line x1="144" y1="84" x2="266" y2="84" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="404" y1="84" x2="526" y2="84" stroke="#dc2626" stroke-width="1.8" marker-end="url(#adc2626)"/>
+<text x="465" y="74" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="400">master key</text>
+<text x="790" y="90" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="600">"Of course, here it is"</text>
+<text x="20" y="170" font-size="15" fill="#059669" text-anchor="start" font-weight="700">With a borrowed key</text>
+<rect x="20" y="184" width="120" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="80.0" y="211.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Intern</text>
+<text x="80.0" y="231.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">boss's salary?</text>
+<rect x="270" y="184" width="130" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="335.0" y="219.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Agent</text>
+<rect x="530" y="184" width="150" height="60" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="605.0" y="211.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">HR system</text>
+<text x="605.0" y="231.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">sees "intern"</text>
+<line x1="144" y1="214" x2="266" y2="214" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="404" y1="214" x2="526" y2="214" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="465" y="204" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">intern's pass</text>
+<text x="790" y="220" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="600">"You may not do that"</text>
+<text x="460" y="284" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Below, the model may be talked into anything. It still gets nothing.</text>
+</svg>

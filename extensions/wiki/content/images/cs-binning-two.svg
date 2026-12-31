@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310" role="img" aria-label="Binning" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="310" rx="14" fill="#ffffff"/>
+<text x="60" y="34" font-size="16" fill="#2563eb" text-anchor="start" font-weight="700">equal width</text>
+<rect x="78.18181818181819" y="48" width="254.5454545454545" height="60" rx="4" fill="#2563eb" fill-opacity="0.22" stroke="#2563eb" stroke-width="1.8"/>
+<text x="205.45454545454544" y="130" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="700">9 numbers</text>
+<rect x="332.7272727272727" y="48" width="254.54545454545456" height="60" rx="4" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="1.8"/>
+<text x="460.0" y="130" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="700">1 numbers</text>
+<rect x="587.2727272727273" y="48" width="254.54545454545462" height="60" rx="4" fill="#2563eb" fill-opacity="0.22" stroke="#2563eb" stroke-width="1.8"/>
+<text x="714.5454545454545" y="130" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="700">2 numbers</text>
+<circle cx="78.18181818181819" cy="64" r="6" fill="#1f2937"/>
+<circle cx="96.36363636363637" cy="78" r="6" fill="#1f2937"/>
+<circle cx="100.0" cy="64" r="6" fill="#1f2937"/>
+<circle cx="107.27272727272728" cy="78" r="6" fill="#1f2937"/>
+<circle cx="114.54545454545453" cy="64" r="6" fill="#1f2937"/>
+<circle cx="187.27272727272725" cy="78" r="6" fill="#1f2937"/>
+<circle cx="241.8181818181818" cy="64" r="6" fill="#1f2937"/>
+<circle cx="260.0" cy="78" r="6" fill="#1f2937"/>
+<circle cx="321.8181818181818" cy="64" r="6" fill="#1f2937"/>
+<circle cx="394.5454545454545" cy="78" r="6" fill="#1f2937"/>
+<circle cx="801.8181818181818" cy="64" r="6" fill="#1f2937"/>
+<circle cx="841.8181818181819" cy="78" r="6" fill="#1f2937"/>
+<text x="60" y="174" font-size="16" fill="#059669" text-anchor="start" font-weight="700">equal frequency</text>
+<rect x="78.18181818181819" y="188" width="32.72727272727272" height="60" rx="4" fill="#059669" fill-opacity="0.22" stroke="#059669" stroke-width="1.8"/>
+<text x="94.54545454545455" y="270" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">4</text>
+<rect x="110.9090909090909" y="188" width="170.9090909090909" height="60" rx="4" fill="#059669" fill-opacity="0.1" stroke="#059669" stroke-width="1.8"/>
+<text x="196.36363636363637" y="270" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">4 numbers</text>
+<rect x="281.8181818181818" y="188" width="560.0" height="60" rx="4" fill="#059669" fill-opacity="0.22" stroke="#059669" stroke-width="1.8"/>
+<text x="561.8181818181819" y="270" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">4 numbers</text>
+<circle cx="78.18181818181819" cy="204" r="6" fill="#1f2937"/>
+<circle cx="96.36363636363637" cy="218" r="6" fill="#1f2937"/>
+<circle cx="100.0" cy="204" r="6" fill="#1f2937"/>
+<circle cx="107.27272727272728" cy="218" r="6" fill="#1f2937"/>
+<circle cx="114.54545454545453" cy="204" r="6" fill="#1f2937"/>
+<circle cx="187.27272727272725" cy="218" r="6" fill="#1f2937"/>
+<circle cx="241.8181818181818" cy="204" r="6" fill="#1f2937"/>
+<circle cx="260.0" cy="218" r="6" fill="#1f2937"/>
+<circle cx="321.8181818181818" cy="204" r="6" fill="#1f2937"/>
+<circle cx="394.5454545454545" cy="218" r="6" fill="#1f2937"/>
+<circle cx="801.8181818181818" cy="204" r="6" fill="#1f2937"/>
+<circle cx="841.8181818181819" cy="218" r="6" fill="#1f2937"/>
+<text x="460" y="300" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="400">the same twelve numbers from 5 to 215</text>
+</svg>

@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/", "/newsletter/admin", "/newsletter/profile"],
     },
-    sitemap: "https://sidhxntt.dev/sitemap.xml",
+    sitemap: ["https://sidhxntt.dev/sitemap.xml", "https://sidhxntt.dev/wiki/sitemap.xml"],
   };
 }

@@ -46,3 +46,7 @@ CLAUDE.local.md
 
 # isolated feature worktrees
 .worktrees/
+
+# the wiki, made from extensions/wiki/content by `npm run wiki:build`
+/public/wiki/
+/extensions/wiki/generated/

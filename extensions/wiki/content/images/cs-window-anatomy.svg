@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Anatomy of a window function" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="170" y="50" width="330" height="32" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="190" y="71" font-size="14" fill="#2563eb" text-anchor="start" font-weight="700">A</text>
+<text x="250" y="71" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">Asha</text>
+<text x="480" y="71" font-size="14" fill="#1f2937" text-anchor="end" font-weight="400">48</text>
+<rect x="170" y="88" width="330" height="32" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="190" y="109" font-size="14" fill="#2563eb" text-anchor="start" font-weight="700">A</text>
+<text x="250" y="109" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">Ben</text>
+<text x="480" y="109" font-size="14" fill="#1f2937" text-anchor="end" font-weight="400">52</text>
+<rect x="170" y="126" width="330" height="32" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="3"/>
+<text x="190" y="147" font-size="14" fill="#2563eb" text-anchor="start" font-weight="700">A</text>
+<text x="250" y="147" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">Chen</text>
+<text x="480" y="147" font-size="14" fill="#1f2937" text-anchor="end" font-weight="400">52</text>
+<rect x="170" y="164" width="330" height="32" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="190" y="185" font-size="14" fill="#2563eb" text-anchor="start" font-weight="700">A</text>
+<text x="250" y="185" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">Dev</text>
+<text x="480" y="185" font-size="14" fill="#1f2937" text-anchor="end" font-weight="400">60</text>
+<rect x="170" y="214" width="330" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="190" y="235" font-size="14" fill="#059669" text-anchor="start" font-weight="700">B</text>
+<text x="250" y="235" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">Eva</text>
+<text x="480" y="235" font-size="14" fill="#1f2937" text-anchor="end" font-weight="400">45</text>
+<rect x="170" y="252" width="330" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="190" y="273" font-size="14" fill="#059669" text-anchor="start" font-weight="700">B</text>
+<text x="250" y="273" font-size="14" fill="#1f2937" text-anchor="start" font-weight="400">Finn</text>
+<text x="480" y="273" font-size="14" fill="#1f2937" text-anchor="end" font-weight="400">55</text>
+<rect x="162" y="42" width="346" height="118" rx="10" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="7 5"/>
+<text x="150" y="125" font-size="14" fill="#2563eb" text-anchor="end" font-weight="700">partition A</text>
+<text x="150" y="262" font-size="14" fill="#059669" text-anchor="end" font-weight="700">partition B</text>
+<text x="530" y="147" font-size="15" fill="#d97706" text-anchor="start" font-weight="700">current row</text>
+<text x="530" y="80" font-size="15" fill="#dc2626" text-anchor="start" font-weight="700">frame: from the beginning up to here</text>
+<line x1="560" y1="200" x2="560" y2="250" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="578" y="232" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">ORDER BY minutes</text>
+</svg>

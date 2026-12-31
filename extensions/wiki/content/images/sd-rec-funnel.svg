@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="Recommendation funnel" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<rect x="20" y="14" width="880" height="50" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="460.0" y="36.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">100 million things</text>
+<text x="460.0" y="56.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">everything there is</text>
+<rect x="130" y="74" width="660" height="50" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="96.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">1,000 candidates</text>
+<text x="460.0" y="116.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">cheap and rough: near my taste, popular, followed</text>
+<text x="860" y="104" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="600">30 ms</text>
+<rect x="220" y="134" width="480" height="50" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="460.0" y="156.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">700</text>
+<text x="460.0" y="176.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">sort out what is seen or blocked</text>
+<text x="860" y="164" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="600">10 ms</text>
+<rect x="295" y="194" width="330" height="50" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="216.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">100</text>
+<text x="460.0" y="236.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">judged precisely by the model</text>
+<text x="860" y="224" font-size="13.5" fill="#d97706" text-anchor="middle" font-weight="600">100 ms</text>
+<rect x="360" y="254" width="200" height="50" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="460.0" y="276.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">20</text>
+<text x="460.0" y="296.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">put together</text>
+<text x="860" y="284" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="600">10 ms</text>
+<text x="460" y="334" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The expensive judge only ever sees a hundred thousandth of everything.</text>
+</svg>

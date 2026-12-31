@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310" role="img" aria-label="Client-server has a centre, peer to peer has none" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="310" rx="14" fill="#ffffff"/>
+<text x="230" y="32" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="700">Client and server</text>
+<rect x="170" y="126" width="120" height="56" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="230.0" y="159.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Server</text>
+<rect x="30" y="56" width="100" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="80.0" y="83.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<line x1="132" y1="88" x2="168" y2="146" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="330" y="56" width="100" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="380.0" y="83.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<line x1="328" y1="88" x2="292" y2="146" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="206" width="100" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="80.0" y="233.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<line x1="132" y1="218" x2="168" y2="164" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="330" y="206" width="100" height="44" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="380.0" y="233.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Client</text>
+<line x1="328" y1="218" x2="292" y2="164" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="690" y="32" font-size="16" fill="#059669" text-anchor="middle" font-weight="700">Peer to peer</text>
+<line x1="813.6373471183699" y1="134.09830056250527" x2="690.0" y2="65.0" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="766.4120827980215" y1="245.90169943749476" x2="690.0" y2="65.0" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="766.4120827980215" y1="245.90169943749476" x2="813.6373471183699" y2="134.09830056250527" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="613.5879172019785" y1="245.90169943749476" x2="690.0" y2="65.0" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="613.5879172019785" y1="245.90169943749476" x2="813.6373471183699" y2="134.09830056250527" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="613.5879172019785" y1="245.90169943749476" x2="766.4120827980215" y2="245.90169943749476" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="566.3626528816301" y1="134.09830056250527" x2="690.0" y2="65.0" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="566.3626528816301" y1="134.09830056250527" x2="813.6373471183699" y2="134.09830056250527" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="566.3626528816301" y1="134.09830056250527" x2="766.4120827980215" y2="245.90169943749476" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="566.3626528816301" y1="134.09830056250527" x2="613.5879172019785" y2="245.90169943749476" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="648.0" y="45.0" width="84" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="70.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Peer</text>
+<rect x="771.6373471183699" y="114.09830056250527" width="84" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="813.6373471183699" y="139.09830056250527" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Peer</text>
+<rect x="724.4120827980215" y="225.90169943749476" width="84" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="766.4120827980215" y="250.90169943749476" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Peer</text>
+<rect x="571.5879172019785" y="225.90169943749476" width="84" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="613.5879172019785" y="250.90169943749476" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Peer</text>
+<rect x="524.3626528816301" y="114.09830056250527" width="84" height="40" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="566.3626528816301" y="139.09830056250527" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Peer</text>
+<text x="230" y="284" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">easy to control, one place to break</text>
+<text x="690" y="296" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">no centre, hard to control</text>
+</svg>

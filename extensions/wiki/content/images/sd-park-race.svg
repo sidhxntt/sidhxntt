@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Race for a space" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<text x="230" y="28" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="700">With a gap</text>
+<text x="690" y="28" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">In one step</text>
+<text x="90" y="58" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">Car A</text>
+<text x="330" y="58" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="600">Car B</text>
+<text x="550" y="58" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">Car A</text>
+<text x="790" y="58" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="600">Car B</text>
+<rect x="20" y="72" width="140" height="28" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="91.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">free? yes</text>
+<rect x="260" y="104" width="140" height="28" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="330.0" y="123.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">free? yes</text>
+<rect x="20" y="136" width="140" height="28" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="90.0" y="155.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">mine!</text>
+<rect x="260" y="168" width="140" height="28" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="330.0" y="187.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">mine!</text>
+<text x="230" y="226" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="600">Two tickets, one space</text>
+<rect x="480" y="72" width="140" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="550.0" y="99.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">look + take</text>
+<text x="550.0" y="119.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">has the lock</text>
+<rect x="720" y="72" width="140" height="60" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="790.0" y="107.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">waits</text>
+<rect x="720" y="140" width="140" height="56" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="790.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">look: taken</text>
+<text x="790.0" y="185.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">try the next one</text>
+<text x="690" y="226" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="600">One each</text>
+<line x1="460" y1="40" x2="460" y2="230" stroke="#cbd5e1" stroke-width="1.8"/>
+<text x="460" y="262" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The lock does not make it faster. It closes the gap between looking and taking.</text>
+</svg>

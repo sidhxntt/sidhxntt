@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="What triggers Lambda" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="290" rx="14" fill="#ffffff"/>
+<rect x="30" y="14" width="190" height="52" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125.0" y="37.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">API Gateway</text>
+<text x="125.0" y="57.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">a request</text>
+<line x1="222" y1="40" x2="357" y2="120" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="80" width="190" height="52" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125.0" y="103.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">S3</text>
+<text x="125.0" y="123.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">a new file</text>
+<line x1="222" y1="106" x2="357" y2="134" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="146" width="190" height="52" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125.0" y="169.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">SQS</text>
+<text x="125.0" y="189.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">a message</text>
+<line x1="222" y1="172" x2="357" y2="148" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="30" y="212" width="190" height="52" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="125.0" y="235.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">EventBridge</text>
+<text x="125.0" y="255.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">a time of day</text>
+<line x1="222" y1="238" x2="357" y2="162" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="360" y="95" width="200" height="90" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="137.0" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="600">Lambda</text>
+<text x="460.0" y="157.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">your function</text>
+<text x="460" y="212" font-size="14" fill="#d97706" text-anchor="middle" font-weight="700">0, 1 or 1,000 at a time</text>
+<rect x="700" y="14" width="190" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="795.0" y="45.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">DynamoDB</text>
+<line x1="562" y1="120" x2="697" y2="40" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="700" y="80" width="190" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="795.0" y="111.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">S3, another bucket</text>
+<line x1="562" y1="134" x2="697" y2="106" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="700" y="146" width="190" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="795.0" y="177.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Send a mail</text>
+<line x1="562" y1="148" x2="697" y2="172" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="700" y="212" width="190" height="52" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="795.0" y="243.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="600">Call a model</text>
+<line x1="562" y1="162" x2="697" y2="238" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+</svg>

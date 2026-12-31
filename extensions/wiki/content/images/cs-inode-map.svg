@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="A directory maps names to inodes, inodes list blocks, blocks hold bytes" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="350" rx="14" fill="#ffffff"/>
+<rect x="24" y="50" width="220" height="190" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="134" y="38" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Folder /home/asha</text>
+<rect x="40" y="68" width="188" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="54" y="94" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">notes.txt</text>
+<text x="214" y="94" font-size="14" fill="#d97706" text-anchor="end" font-weight="700">812</text>
+<rect x="40" y="124" width="188" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="54" y="150" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">photo.jpg</text>
+<text x="214" y="150" font-size="14" fill="#d97706" text-anchor="end" font-weight="700">977</text>
+<rect x="40" y="180" width="188" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="54" y="206" font-size="14" fill="#1f2937" text-anchor="start" font-weight="600">todo.txt</text>
+<text x="214" y="206" font-size="14" fill="#d97706" text-anchor="end" font-weight="700">812</text>
+<rect x="330" y="50" width="240" height="190" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="450" y="38" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">Inode 812</text>
+<text x="348" y="80" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">owner</text>
+<text x="552" y="80" font-size="14" fill="#1f2937" text-anchor="end" font-weight="600">asha</text>
+<text x="348" y="114" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">permissions</text>
+<text x="552" y="114" font-size="14" fill="#1f2937" text-anchor="end" font-weight="600">rw-r-----</text>
+<text x="348" y="148" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">size</text>
+<text x="552" y="148" font-size="14" fill="#1f2937" text-anchor="end" font-weight="600">10,300 bytes</text>
+<text x="348" y="182" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">names</text>
+<text x="552" y="182" font-size="14" fill="#1f2937" text-anchor="end" font-weight="600">2</text>
+<text x="348" y="216" font-size="14" fill="#6b7280" text-anchor="start" font-weight="400">blocks</text>
+<text x="552" y="216" font-size="14" fill="#1f2937" text-anchor="end" font-weight="600">71, 72, 9040</text>
+<line x1="230" y1="89" x2="326" y2="110" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<line x1="230" y1="201" x2="326" y2="140" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="780" y="38" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">Disk blocks (4 KB each)</text>
+<rect x="700" y="50" width="170" height="28" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="785.0" y="69.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">block 70</text>
+<rect x="700" y="82" width="170" height="28" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="785.0" y="101.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">block 71</text>
+<rect x="700" y="114" width="170" height="28" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="785.0" y="133.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">block 72</text>
+<rect x="700" y="146" width="170" height="28" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="785.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">block 73</text>
+<rect x="700" y="178" width="170" height="28" rx="5" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="785.0" y="197.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">block 9039</text>
+<rect x="700" y="210" width="170" height="28" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="785.0" y="229.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">block 9040</text>
+<line x1="572" y1="214" x2="696" y2="96" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="572" y1="214" x2="696" y2="128" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<line x1="572" y1="214" x2="696" y2="224" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="134" y="270" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="600">the name</text>
+<text x="450" y="270" font-size="14" fill="#d97706" text-anchor="middle" font-weight="600">everything about it</text>
+<text x="780" y="270" font-size="14" fill="#059669" text-anchor="middle" font-weight="600">the bytes</text>
+<text x="460" y="318" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">notes.txt and todo.txt are two names for one file. Deleting one leaves the other.</text>
+</svg>

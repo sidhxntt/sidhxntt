@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Hash ring with four machines and keys" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="400" rx="14" fill="#ffffff"/>
+<circle cx="230" cy="196" r="122" fill="none" stroke="#cbd5e1" stroke-width="10"/>
+<text x="230" y="28" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="700">Four machines</text>
+<path d="M151.6 102.5 A122 122 0 0 1 316.3 109.7" fill="none" stroke="#2563eb" stroke-width="10" opacity=".55"/>
+<path d="M316.3 109.7 A122 122 0 0 1 308.4 289.5" fill="none" stroke="#059669" stroke-width="10" opacity=".55"/>
+<path d="M308.4 289.5 A122 122 0 0 1 130.1 266.0" fill="none" stroke="#d97706" stroke-width="10" opacity=".55"/>
+<path d="M130.1 266.0 A122 122 0 0 1 151.6 102.5" fill="none" stroke="#7c3aed" stroke-width="10" opacity=".55"/>
+<circle cx="316.3" cy="109.7" r="19" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="316" y="116" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<circle cx="308.4" cy="289.5" r="19" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+<text x="308" y="295" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">B</text>
+<circle cx="130.1" cy="266.0" r="19" fill="#fffbeb" stroke="#d97706" stroke-width="2.4"/>
+<text x="130" y="272" font-size="15" fill="#d97706" text-anchor="middle" font-weight="700">C</text>
+<circle cx="151.6" cy="102.5" r="19" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.4"/>
+<text x="152" y="109" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="700">D</text>
+<circle cx="262.8" cy="105.8" r="6" fill="#2563eb"/>
+<circle cx="322.7" cy="171.2" r="6" fill="#059669"/>
+<circle cx="313.1" cy="244.0" r="6" fill="#059669"/>
+<circle cx="262.8" cy="286.2" r="6" fill="#d97706"/>
+<circle cx="174.9" cy="274.6" r="6" fill="#d97706"/>
+<circle cx="135.5" cy="212.7" r="6" fill="#7c3aed"/>
+<circle cx="146.9" cy="148.0" r="6" fill="#7c3aed"/>
+<circle cx="197.2" cy="105.8" r="6" fill="#2563eb"/>
+<text x="230" y="197" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">clockwise</text>
+<text x="230" y="214" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">to the next one</text>
+<circle cx="690" cy="196" r="122" fill="none" stroke="#cbd5e1" stroke-width="10"/>
+<text x="690" y="28" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="700">C has failed</text>
+<path d="M611.6 102.5 A122 122 0 0 1 776.3 109.7" fill="none" stroke="#2563eb" stroke-width="10" opacity=".55"/>
+<path d="M776.3 109.7 A122 122 0 0 1 768.4 289.5" fill="none" stroke="#059669" stroke-width="10" opacity=".55"/>
+<path d="M768.4 289.5 A122 122 0 0 1 611.6 102.5" fill="none" stroke="#7c3aed" stroke-width="10" opacity=".55"/>
+<circle cx="776.3" cy="109.7" r="19" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4"/>
+<text x="776" y="116" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">A</text>
+<circle cx="768.4" cy="289.5" r="19" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+<text x="768" y="295" font-size="15" fill="#059669" text-anchor="middle" font-weight="700">B</text>
+<circle cx="611.6" cy="102.5" r="19" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.4"/>
+<text x="612" y="109" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="700">D</text>
+<circle cx="722.8" cy="105.8" r="6" fill="#2563eb"/>
+<circle cx="782.7" cy="171.2" r="6" fill="#059669"/>
+<circle cx="773.1" cy="244.0" r="6" fill="#059669"/>
+<circle cx="722.8" cy="286.2" r="6" fill="#7c3aed"/>
+<circle cx="634.9" cy="274.6" r="6" fill="#7c3aed"/>
+<circle cx="595.5" cy="212.7" r="6" fill="#7c3aed"/>
+<circle cx="606.9" cy="148.0" r="6" fill="#7c3aed"/>
+<circle cx="657.2" cy="105.8" r="6" fill="#2563eb"/>
+<text x="690" y="197" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">clockwise</text>
+<text x="690" y="214" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">to the next one</text>
+<text x="460" y="362" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Small dots are keys, coloured by their machine. Only the keys of C change (to D).</text>
+<text x="460" y="384" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">All other dots keep their colour.</text>
+</svg>

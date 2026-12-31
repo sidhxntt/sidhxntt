@@ -81,8 +81,8 @@ So, don't wait up—because I'm on my way.
 
 | Project | What it does | |
 |---|---|---|
-| **[Praxis](https://praxis-alpha.vercel.app/)** | Develop your SaaS in days, not months | `SaaS starter` |
-| **[Praxis Pro](https://praxis-alpha.vercel.app/pro)** | Elevate your SaaS backend with Django | `SaaS starter` |
+| **[Praxis](https://praxissflow.netlify.app/)** | Develop your SaaS in days, not months | `SaaS starter` |
+| **[Praxis Pro](https://praxissflow.netlify.app/)** | Elevate your SaaS backend with Django | `SaaS starter` |
 | **[Rudder](https://github.com/sidhxntt/rudder)** | Self-hosted deploy control plane — Railway-style canvas, CLI, GitHub App, Terraform + GKE runtime | `infra` |
 | **[Mock-Me](https://sidhxntt.github.io/mock-me/)** | No-code instant FastAPI mock servers | `dev tool` |
 | **[GitBundle](https://sidhxntt.github.io/Git-Bundle/)** | Three independent tools to enhance your GitHub workflow | `dev tool` |
@@ -90,7 +90,7 @@ So, don't wait up—because I'm on my way.
 | **[Vibe Coding Bundle](https://sidhxntt.github.io/Vibe-Coding-Bundle/)** | Prompt-engineering tools for better LLM results | `AI` |
 | **[OptiMac](https://sidhxntt.github.io/OptiMac/)** | Your Mac maintenance tool | `utility` |
 | **[media automations](https://sidhxntt.github.io/media_automations/)** | A macOS CLI for oversized, wrong-format files | `utility` |
-| **[DevXp](https://devxp.in)** | A technical blog to level up your developer experience | `writing` |
+| **[DevXp](https://devxpp.netlify.app)** | A technical blog to level up your developer experience | `writing` |
 
 ## ⚡ Live from the workshop
 

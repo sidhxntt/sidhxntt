@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-label="Capacity follows demand with a delay, which leaves a gap during a sudden spike" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="370" rx="14" fill="#ffffff"/>
+<line x1="70" y1="300" x2="896" y2="300" stroke="#6b7280" stroke-width="1.8"/>
+<line x1="70" y1="300" x2="70" y2="40" stroke="#6b7280" stroke-width="1.8"/>
+<text x="896" y="322" font-size="13" fill="#6b7280" text-anchor="end" font-weight="400">time</text>
+<text x="62" y="44" font-size="13" fill="#6b7280" text-anchor="end" font-weight="400">load</text>
+<polygon points="332,205 360,130 400,100 540,103 540,150 470,150 470,205" fill="#dc2626" opacity="0.16"/>
+<polyline points="70,205 470,205 470,150 540,150 540,65 790,65 790,135 860,135 860,190 896,190" fill="none" stroke="#059669" stroke-width="3"/>
+<polyline points="70,240 250,236 320,225 360,130 400,100 590,104 670,180 750,222 896,230" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<text x="436" y="140" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="700">not enough</text>
+<text x="90" y="196" font-size="14" fill="#059669" text-anchor="start" font-weight="700">capacity</text>
+<text x="90" y="256" font-size="14" fill="#2563eb" text-anchor="start" font-weight="700">demand</text>
+<text x="666" y="56" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">extra kept for a while, on purpose</text>
+<text x="332" y="322" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="400">spike</text>
+<text x="540" y="322" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">new servers ready</text>
+<text x="460" y="352" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">Noticing, starting and warming up take minutes. Spare room or a schedule has to cover the red area.</text>
+</svg>

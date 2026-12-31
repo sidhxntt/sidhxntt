@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="Metrics, traces and logs" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="260" rx="14" fill="#ffffff"/>
+<rect x="16" y="20" width="280" height="170" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="156" y="46" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="700">Metrics: THAT</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="36,160 70,156 104,160 138,154 172,158 196,150 210,80 226,70 250,76 276,72"/>
+<text x="120" y="120" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">errors rise at 14:02</text>
+<rect x="320" y="20" width="280" height="170" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460" y="46" font-size="15.5" fill="#d97706" text-anchor="middle" font-weight="700">Traces: WHERE</text>
+<rect x="336" y="62" width="248" height="22" rx="4" fill="#f3f4f6" stroke="#6b7280"/>
+<text x="460.0" y="78" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="600">checkout</text>
+<rect x="346" y="92" width="30" height="22" rx="4" fill="#f3f4f6" stroke="#6b7280"/>
+<rect x="380" y="92" width="196" height="22" rx="4" fill="#fffbeb" stroke="#d97706"/>
+<text x="478.0" y="108" font-size="12.5" fill="#d97706" text-anchor="middle" font-weight="600">prices</text>
+<rect x="392" y="122" width="180" height="22" rx="4" fill="#fef2f2" stroke="#dc2626"/>
+<text x="482.0" y="138" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="600">database</text>
+<rect x="578" y="152" width="8" height="22" rx="4" fill="#f3f4f6" stroke="#6b7280"/>
+<rect x="624" y="20" width="280" height="170" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="764" y="46" font-size="15.5" fill="#059669" text-anchor="middle" font-weight="700">Logs: WHY</text>
+<text x="640" y="82" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">14:02:11</text>
+<text x="704" y="82" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">query took 5,210 ms</text>
+<text x="640" y="114" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">14:02:11</text>
+<text x="704" y="114" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">40 queries, 1 order</text>
+<text x="640" y="146" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">14:02:16</text>
+<text x="704" y="146" font-size="13" fill="#1f2937" text-anchor="start" font-weight="400">time limit exceeded</text>
+<line x1="300" y1="105" x2="316" y2="105" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="604" y1="105" x2="620" y2="105" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="460" y="234" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The number 9f2c81 leads from the peak to the slow request, and from there to its lines.</text>
+</svg>

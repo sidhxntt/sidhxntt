@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Throughput and waiting time as load rises" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="330" rx="14" fill="#ffffff"/>
+<line x1="90" y1="270" x2="860" y2="270" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="90" y1="270" x2="90" y2="30" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="850" y="296" font-size="13" fill="#6b7280" text-anchor="end" font-weight="400">more load</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="90,270 120,261 149,252 179,244 208,235 238,226 268,217 297,208 327,200 356,191 386,182 416,173 445,164 475,156 504,147 534,138 564,129 593,120 623,112 652,103 682,94 712,85 741,76 771,69 800,68 830,68"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="3.5" points="90,252 112,252 134,251 157,251 179,250 201,249 223,249 245,248 268,247 290,246 312,245 334,244 356,242 379,241 401,240 423,238 445,236 467,234 490,232 512,229 534,226 556,222 578,218 601,213 623,207 645,200 667,190 689,177 712,160 734,135 756,94 778,19"/>
+<rect x="90" y="32" width="503" height="238" fill="#059669" opacity=".07"/>
+<text x="341.6" y="54" font-size="14" fill="#059669" text-anchor="middle" font-weight="700">run here</text>
+<text x="667.2" y="54" font-size="14" fill="#d97706" text-anchor="middle" font-weight="700">the knee</text>
+<line x1="682.0" y1="62" x2="711.6" y2="120" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="386.0" y="150" font-size="14" fill="#2563eb" text-anchor="end" font-weight="600">work done</text>
+<text x="474.8" y="262" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="600">waiting time</text>
+<text x="460" y="318" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Beyond the knee people only wait longer.</text>
+</svg>

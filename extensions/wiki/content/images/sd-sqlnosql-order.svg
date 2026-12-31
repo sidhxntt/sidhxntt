@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310" role="img" aria-label="An order in three SQL tables and as one document" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="310" rx="14" fill="#ffffff"/>
+<rect x="16" y="14" width="470" height="240" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="34" y="42" font-size="15.5" fill="#2563eb" text-anchor="start" font-weight="700">SQL: each fact once</text>
+<text x="34" y="68" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">customers</text>
+<rect x="34" y="74" width="44" height="24" fill="#2563eb" opacity=".85"/>
+<text x="56.0" y="91" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">id</text>
+<rect x="78" y="74" width="90" height="24" fill="#2563eb" opacity=".85"/>
+<text x="123.0" y="91" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">name</text>
+<rect x="34" y="98" width="44" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="56.0" y="115" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">2</text>
+<rect x="78" y="98" width="90" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="123.0" y="115" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">Ravi</text>
+<text x="220" y="68" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">orders</text>
+<rect x="220" y="74" width="50" height="24" fill="#2563eb" opacity=".85"/>
+<text x="245.0" y="91" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">id</text>
+<rect x="270" y="74" width="80" height="24" fill="#2563eb" opacity=".85"/>
+<text x="310.0" y="91" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">customer</text>
+<rect x="350" y="74" width="90" height="24" fill="#2563eb" opacity=".85"/>
+<text x="395.0" y="91" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">date</text>
+<rect x="220" y="98" width="50" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="245.0" y="115" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">102</text>
+<rect x="270" y="98" width="80" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="310.0" y="115" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">2</text>
+<rect x="350" y="98" width="90" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="395.0" y="115" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">31 Dec</text>
+<text x="34" y="150" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="400">items</text>
+<rect x="34" y="156" width="70" height="24" fill="#2563eb" opacity=".85"/>
+<text x="69.0" y="173" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">order</text>
+<rect x="104" y="156" width="110" height="24" fill="#2563eb" opacity=".85"/>
+<text x="159.0" y="173" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">product</text>
+<rect x="214" y="156" width="90" height="24" fill="#2563eb" opacity=".85"/>
+<text x="259.0" y="173" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">quantity</text>
+<rect x="304" y="156" width="80" height="24" fill="#2563eb" opacity=".85"/>
+<text x="344.0" y="173" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">price</text>
+<rect x="34" y="180" width="70" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="69.0" y="197" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">102</text>
+<rect x="104" y="180" width="110" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="159.0" y="197" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">mug</text>
+<rect x="214" y="180" width="90" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="259.0" y="197" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">2</text>
+<rect x="304" y="180" width="80" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="344.0" y="197" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">280</text>
+<rect x="34" y="204" width="70" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="69.0" y="221" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">102</text>
+<rect x="104" y="204" width="110" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="159.0" y="221" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">lamp</text>
+<rect x="214" y="204" width="90" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="259.0" y="221" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">1</text>
+<rect x="304" y="204" width="80" height="24" fill="#fff" stroke="#cbd5e1"/>
+<text x="344.0" y="221" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="400">900</text>
+<rect x="504" y="14" width="400" height="240" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="522" y="42" font-size="15.5" fill="#059669" text-anchor="start" font-weight="700">Document: all in one place</text>
+<rect x="522" y="56" width="364" height="184" rx="8" fill="#ecfdf5" stroke="#059669"/>
+<text x="538" y="82" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="400">order: 102</text>
+<text x="538" y="109" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="400">date: 31 Dec</text>
+<text x="538" y="136" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="400">customer: { id: 2, name: Ravi }</text>
+<text x="538" y="163" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="400">items: [</text>
+<text x="556" y="190" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="400">{ product: mug, quantity: 2, price: 280 },</text>
+<text x="556" y="217" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="400">{ product: lamp, quantity: 1, price: 900 } ]</text>
+<text x="460" y="286" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Left: change the name in one place. Right: read everything in one go.</text>
+</svg>

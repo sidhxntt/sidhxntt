@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Merkle proof: three hashes prove one of eight transactions" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="340" rx="14" fill="#ffffff"/>
+<line x1="82" y1="270" x2="136" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="190" y1="270" x2="136" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="298" y1="270" x2="352" y2="224" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="406" y1="270" x2="352" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="514" y1="270" x2="568" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="622" y1="270" x2="568" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="730" y1="270" x2="784" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="838" y1="270" x2="784" y2="224" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="136" y1="190" x2="244" y2="144" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="352" y1="190" x2="244" y2="144" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="568" y1="190" x2="676" y2="144" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="784" y1="190" x2="676" y2="144" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="244" y1="110" x2="460" y2="68" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="676" y1="110" x2="460" y2="68" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="46" y="270" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="82.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 1</text>
+<rect x="154" y="270" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="190.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 2</text>
+<rect x="262" y="270" width="72" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="298.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 3</text>
+<rect x="370" y="270" width="72" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="406.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 4</text>
+<rect x="478" y="270" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="514.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 5</text>
+<rect x="586" y="270" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="622.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 6</text>
+<rect x="694" y="270" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="730.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 7</text>
+<rect x="802" y="270" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="838.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">tx 8</text>
+<rect x="100" y="190" width="72" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="136.0" y="212.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">hash</text>
+<rect x="316" y="190" width="72" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="352.0" y="212.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">hash</text>
+<rect x="532" y="190" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="568.0" y="212.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">hash</text>
+<rect x="748" y="190" width="72" height="34" rx="6" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="784.0" y="212.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">hash</text>
+<rect x="208" y="110" width="72" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="244.0" y="132.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">hash</text>
+<rect x="640" y="110" width="72" height="34" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="676.0" y="132.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">hash</text>
+<rect x="424" y="34" width="72" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="460.0" y="56.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">root</text>
+<text x="460" y="330" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Blue: what you calculate yourself. Green: the three hashes you are given.</text>
+</svg>

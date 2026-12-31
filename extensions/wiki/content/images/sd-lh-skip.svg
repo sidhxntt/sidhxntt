@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Skipping sections by minimum and maximum" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<text x="20" y="74" font-size="15.5" fill="#1f2937" text-anchor="start" font-weight="700">Jumbled</text>
+<rect x="130" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="174.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">40-976</text>
+<rect x="227" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="271.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">23-993</text>
+<rect x="324" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="368.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">2-989</text>
+<rect x="421" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="465.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">16-963</text>
+<rect x="518" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="562.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">11-967</text>
+<rect x="615" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="659.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">24-990</text>
+<rect x="712" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="756.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">16-984</text>
+<rect x="809" y="44" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="853.0" y="77.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">35-966</text>
+<text x="20" y="190" font-size="15.5" fill="#1f2937" text-anchor="start" font-weight="700">Sorted</text>
+<rect x="130" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="174.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">1-125</text>
+<rect x="227" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="271.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">126-250</text>
+<rect x="324" y="160" width="88" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="368.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">251-375</text>
+<rect x="421" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="465.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">376-500</text>
+<rect x="518" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="562.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">501-625</text>
+<rect x="615" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="659.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">626-750</text>
+<rect x="712" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="756.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">751-875</text>
+<rect x="809" y="160" width="88" height="56" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="853.0" y="193.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">876-1000</text>
+<text x="520" y="130" font-size="14" fill="#d97706" text-anchor="middle" font-weight="400">Every section could contain number 300: open all 8</text>
+<text x="520" y="246" font-size="14" fill="#059669" text-anchor="middle" font-weight="400">Only one can contain it: open 1, skip 7</text>
+<text x="460" y="284" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">The smallest and largest value of each section stand at the end of the file.</text>
+</svg>

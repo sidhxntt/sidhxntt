@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="Elastic Beanstalk" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="280" rx="14" fill="#ffffff"/>
+<rect x="20" y="100" width="150" height="80" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="95.0" y="137.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Your folder</text>
+<text x="95.0" y="157.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">compose, Dockerfile</text>
+<line x1="172" y1="140" x2="257" y2="140" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="214" y="130" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">eb deploy</text>
+<rect x="260" y="20" width="640" height="240" rx="12" fill="#059669" fill-opacity="0.05" stroke="#059669" stroke-width="2"/>
+<text x="278" y="44" font-size="14.5" fill="#059669" text-anchor="start" font-weight="700">Environment "notes-prod", all created by Beanstalk</text>
+<rect x="285" y="104" width="150" height="72" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="360.0" y="137.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Load balancer</text>
+<text x="360.0" y="157.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">to port 80</text>
+<rect x="490" y="66" width="250" height="82" rx="8" fill="#d97706" fill-opacity="0.08" stroke="#d97706" stroke-width="1.6"/>
+<text x="505" y="84" font-size="12.5" fill="#d97706" text-anchor="start" font-weight="700">EC2 1</text>
+<rect x="502" y="94" width="72" height="42" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="538.0" y="112.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">proxy</text>
+<text x="538.0" y="132.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">:80</text>
+<rect x="580" y="94" width="72" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="616.0" y="120.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">front</text>
+<rect x="658" y="94" width="72" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="694.0" y="120.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">back</text>
+<line x1="437" y1="134" x2="487" y2="110" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="490" y="158" width="250" height="82" rx="8" fill="#d97706" fill-opacity="0.08" stroke="#d97706" stroke-width="1.6"/>
+<text x="505" y="176" font-size="12.5" fill="#d97706" text-anchor="start" font-weight="700">EC2 2</text>
+<rect x="502" y="186" width="72" height="42" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="538.0" y="204.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">proxy</text>
+<text x="538.0" y="224.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">:80</text>
+<rect x="580" y="186" width="72" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="616.0" y="212.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">front</text>
+<rect x="658" y="186" width="72" height="42" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="694.0" y="212.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">back</text>
+<line x1="437" y1="146" x2="487" y2="198" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="765" y="70" width="118" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="824.0" y="91.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Growth</text>
+<text x="824.0" y="111.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">2 to 6</text>
+<rect x="765" y="130" width="118" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="824.0" y="159.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Watching</text>
+<rect x="765" y="190" width="118" height="48" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="824.0" y="219.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Logs</text>
+</svg>

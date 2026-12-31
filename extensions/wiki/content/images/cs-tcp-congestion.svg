@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="TCP sending rate grows, drops on loss and climbs again" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="340" rx="14" fill="#ffffff"/>
+<line x1="70" y1="280" x2="890" y2="280" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="70" y1="280" x2="70" y2="34" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<text x="890" y="300" font-size="13" fill="#6b7280" text-anchor="end" font-weight="400">time (round trips)</text>
+<text x="78" y="34" font-size="13" fill="#6b7280" text-anchor="start" font-weight="400">data on the way</text>
+<polyline points="70,274 91,268 112,256 133,232 154,184 175,170 196,163 217,156 238,149 259,142 280,135 301,128 322,121 343,114 364,107 385,100 406,93 427,86 448,79 469,72 490,166 511,159 532,152 553,145 574,138 595,131 616,124 637,117 658,110 679,103 700,96 721,89 742,82 763,75 784,167 805,160 826,153 847,146 868,139" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<line x1="70" y1="80" x2="880" y2="80" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="876" y="72" font-size="13" fill="#dc2626" text-anchor="end" font-weight="400">more than the line can carry</text>
+<text x="178" y="262" font-size="13.5" fill="#059669" text-anchor="start" font-weight="600">slow start: double each time</text>
+<text x="300" y="222" font-size="13.5" fill="#d97706" text-anchor="start" font-weight="600">then add a little per round trip</text>
+<text x="560" y="240" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="600">loss: cut back, climb again</text>
+<text x="460" y="330" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="500">The saw-tooth is how TCP searches for the right speed and shares it with others.</text>
+</svg>

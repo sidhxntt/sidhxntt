@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Three stages of training a language model" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="300" rx="14" fill="#ffffff"/>
+<rect x="30" y="60" width="260" height="130" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="160.0" y="130.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="600">1. Pre-training</text>
+<text x="160" y="30" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="600">trillions of tokens</text>
+<text x="160" y="162" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">guess the next word</text>
+<text x="160" y="212" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">weeks to months, almost all the cost</text>
+<line x1="292" y1="125" x2="328" y2="125" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="330" y="60" width="260" height="130" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="130.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="600">2. Instruction tuning</text>
+<text x="460" y="30" font-size="14.5" fill="#d97706" text-anchor="middle" font-weight="600">thousands of examples</text>
+<text x="460" y="162" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">imitate good answers</text>
+<text x="460" y="212" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">hours to days</text>
+<line x1="592" y1="125" x2="628" y2="125" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="630" y="60" width="260" height="130" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="760.0" y="130.0" font-size="16.5" fill="#1f2937" text-anchor="middle" font-weight="600">3. Preferences</text>
+<text x="760" y="30" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="600">many comparisons</text>
+<text x="760" y="162" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="400">please, without cheating</text>
+<text x="760" y="212" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">days</text>
+<text x="160" y="250" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="700">base model: continues text</text>
+<text x="460" y="250" font-size="14.5" fill="#d97706" text-anchor="middle" font-weight="700">chat model: answers</text>
+<text x="760" y="250" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="700">finished model: answers well</text>
+<text x="460" y="284" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">After that the numbers are fixed. Chatting does not change them.</text>
+</svg>

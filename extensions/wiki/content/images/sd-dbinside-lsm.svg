@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="LSM tree: log and memory first, sorted files later, then merged" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="320" rx="14" fill="#ffffff"/>
+<rect x="16" y="120" width="96" height="50" rx="9" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.6"/>
+<text x="64.0" y="150.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Write</text>
+<rect x="166" y="40" width="170" height="54" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="251.0" y="64.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Log on disk</text>
+<text x="251.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">only appended</text>
+<rect x="166" y="186" width="170" height="60" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="251.0" y="213.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Sorted in memory</text>
+<text x="251.0" y="233.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">the newest entries</text>
+<line x1="116" y1="134" x2="162" y2="78" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<line x1="116" y1="156" x2="162" y2="206" stroke="#6b7280" stroke-width="1.8" marker-end="url(#a6b7280)"/>
+<rect x="420" y="186" width="120" height="60" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="480.0" y="213.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">File 3</text>
+<text x="480.0" y="233.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">sorted, fixed</text>
+<line x1="340" y1="216" x2="416" y2="216" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="378" y="204" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="400">when full</text>
+<rect x="420" y="30" width="120" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="480.0" y="62.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">File 1</text>
+<rect x="420" y="102" width="120" height="54" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="480.0" y="134.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="600">File 2</text>
+<rect x="700" y="72" width="196" height="110" rx="9" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="798.0" y="124.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="600">Large sorted file</text>
+<text x="798.0" y="144.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">newest versions only</text>
+<line x1="544" y1="57" x2="696" y2="104" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<line x1="544" y1="129" x2="696" y2="129" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#a7c3aed)"/>
+<text x="620" y="160" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="400">joined in the background</text>
+<text x="251" y="268" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="400">here "saved" is already true</text>
+<text x="460" y="304" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">Reading looks in memory first, then in the newest file, then in the older ones.</text>
+</svg>

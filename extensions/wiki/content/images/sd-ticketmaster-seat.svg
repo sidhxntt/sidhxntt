@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" width="920" height="210" role="img" aria-label="States of a seat" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="a1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1f2937"/></marker><marker id="a6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6b7280"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#059669"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d97706"/></marker><marker id="adc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#dc2626"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker></defs>
+<rect width="920" height="210" rx="14" fill="#ffffff"/>
+<rect x="60" y="60" width="160" height="56" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="140.0" y="93.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Free</text>
+<rect x="380" y="60" width="160" height="56" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<text x="460.0" y="85.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="600">Held</text>
+<text x="460.0" y="105.0" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="400">by Asha until 10:14</text>
+<rect x="700" y="60" width="160" height="56" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="780.0" y="93.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="600">Sold</text>
+<line x1="224" y1="78" x2="376" y2="78" stroke="#d97706" stroke-width="1.8" marker-end="url(#ad97706)"/>
+<text x="300" y="68" font-size="13" fill="#d97706" text-anchor="middle" font-weight="400">only if free</text>
+<line x1="376" y1="102" x2="224" y2="102" stroke="#059669" stroke-width="1.8" marker-end="url(#a059669)"/>
+<text x="300" y="124" font-size="13" fill="#059669" text-anchor="middle" font-weight="400">time is over</text>
+<line x1="544" y1="88" x2="696" y2="88" stroke="#2563eb" stroke-width="1.8" marker-end="url(#a2563eb)"/>
+<text x="620" y="74" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">paid in time</text>
+<text x="620" y="112" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="400">and still hers</text>
+<text x="460" y="186" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="500">There is no arrow from "sold" to "held", and none from "free" to "sold".</text>
+</svg>
