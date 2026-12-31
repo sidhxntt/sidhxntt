@@ -4,3 +4,10 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Tracked links in posts: sidhxntt.dev/go/<code> is answered by the distribution pipeline's app.
+[[redirects]]
+  from = "/go/*"
+  to = "https://distribution-pipeline.sid-receptionist.workers.dev/go/:splat"
+  status = 200
+  force = true
