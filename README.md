@@ -103,11 +103,11 @@ So, don't wait up—because I'm on my way.
 ### 📡 Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#186](https://github.com/sidhxntt/Praxis/pull/186) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-2. 🎉 Merged PR [#17](https://github.com/sidhxntt/NotchFlow/pull/17) in [sidhxntt/NotchFlow](https://github.com/sidhxntt/NotchFlow)
-3. ❌ Closed PR [#183](https://github.com/sidhxntt/Praxis/pull/183) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-4. 🗣 Commented on [#183](https://github.com/sidhxntt/Praxis/pull/183#issuecomment-8227891551) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
-5. 🎉 Merged PR [#173](https://github.com/sidhxntt/Praxis/pull/173) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
+1. 🎉 Merged PR [#18](https://github.com/sidhxntt/sidhxntt/pull/18) in [sidhxntt/sidhxntt](https://github.com/sidhxntt/sidhxntt)
+2. 💪 Opened PR [#18](https://github.com/sidhxntt/sidhxntt/pull/18) in [sidhxntt/sidhxntt](https://github.com/sidhxntt/sidhxntt)
+3. 🎉 Merged PR [#17](https://github.com/sidhxntt/sidhxntt/pull/17) in [sidhxntt/sidhxntt](https://github.com/sidhxntt/sidhxntt)
+4. 💪 Opened PR [#17](https://github.com/sidhxntt/sidhxntt/pull/17) in [sidhxntt/sidhxntt](https://github.com/sidhxntt/sidhxntt)
+5. 🎉 Merged PR [#189](https://github.com/sidhxntt/Praxis/pull/189) in [sidhxntt/Praxis](https://github.com/sidhxntt/Praxis)
 <!--END_SECTION:activity-->
 
 </td>
