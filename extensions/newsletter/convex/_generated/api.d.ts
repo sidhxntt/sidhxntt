@@ -23,6 +23,7 @@ import type * as media from "../media.js";
 import type * as posts from "../posts.js";
 import type * as subscribers from "../subscribers.js";
 import type * as users from "../users.js";
+import type * as wikiSaves from "../wikiSaves.js";
 
 import type {
   ApiFromModules,
@@ -46,6 +47,7 @@ declare const fullApi: ApiFromModules<{
   posts: typeof posts;
   subscribers: typeof subscribers;
   users: typeof users;
+  wikiSaves: typeof wikiSaves;
 }>;
 
 /**
