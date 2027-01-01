@@ -1,4 +1,5 @@
 import { watchAccount } from "../../newsletter/src/lib/account";
+import { rememberPressed } from "./pressed";
 import { Searcher, type FullIndex, type Hit, type LightIndex } from "./engine";
 
 // The wiki's only script: the search box, and getting the account menu when
@@ -222,6 +223,17 @@ function resultsPage(results: HTMLElement, form: HTMLFormElement, input: HTMLInp
 }
 
 /* ── Sign in ────────────────────────────────────────────────────────────── */
+
+// Save asks a visitor to sign in first (it's a data-acct-signin button until the
+// account code takes over), and the page is saved once they're back
+document.addEventListener(
+  "click",
+  (e) => {
+    const save = (e.target as Element).closest?.<HTMLElement>("[data-wiki-save][data-acct-signin]");
+    if (save) rememberPressed(save.dataset.wikiSave!);
+  },
+  true,
+);
 
 watchAccount(async (signIn) => {
   const { mount } = (await import(data.account!)) as typeof import("./account");

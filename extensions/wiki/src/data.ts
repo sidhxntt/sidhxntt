@@ -31,8 +31,13 @@ export type Assets = {
   full: string;
   /** the account menu, for readers who sign in */
   account: string;
+  /** what the profile shows of a saved page */
+  cards: string;
   covers: Record<string, { src: string; width: number }[]>;
 };
+
+/** A page on the profile, under "<book>/<page>". cover is a picture or #rrggbb. */
+export type SavedCard = { title: string; from: string; icon: string; minutes: number; cover: string };
 
 const read = (file: string) => readFileSync(join(/* turbopackIgnore: true */ process.cwd(), "extensions/wiki/generated", file), "utf8");
 

@@ -509,9 +509,57 @@ html:has(> .wiki) {
   font-size: 0.8em;
 }
 .paper__meta {
-  margin-top: 0.75rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-top: 0.75rem;
   color: var(--muted);
   font-size: 0.9375rem;
+}
+.save {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--nb-hair-strong);
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 3px 3px 0 rgba(23, 24, 26, 0.12);
+  color: var(--nb-ink);
+  font: 400 0.68rem/1 var(--nb-pixel);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: translate 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+.save:active {
+  translate: 2px 2px;
+  box-shadow: 1px 1px 0 rgba(23, 24, 26, 0.18);
+}
+.save:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.save svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+.save[aria-pressed="true"] {
+  background: var(--nb-yellow);
+}
+.save[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+.save__go {
+  display: none;
+}
+.save[aria-pressed="true"] + .save__go {
+  display: inline;
 }
 .contents {
   display: none;
@@ -851,6 +899,6 @@ html:has(> .wiki) {
   box-shadow: none;
 }
 @media print {
-  .top, .side, .contents, .turn, .foot { display: none; }
+  .top, .side, .contents, .turn, .foot, .save, .save__go { display: none !important; }
   .reader { display: block; }
 }

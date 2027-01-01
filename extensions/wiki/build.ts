@@ -8,7 +8,7 @@ import { parse } from "yaml";
 import { postings, slug, type Doc, type FullIndex, type LightIndex } from "./client/engine";
 import { convert } from "./convert";
 import { BOOKS, pageHref } from "./src/books";
-import type { Assets, WikiPage } from "./src/data";
+import type { Assets, SavedCard, WikiPage } from "./src/data";
 
 // npm run wiki:build             make everything the wiki is served from
 // npm run wiki:build -- --check  only convert and check, write nothing
@@ -198,6 +198,17 @@ async function main() {
     account: output(/account\.\w+\.js$/),
     font: output(/inter-tight-latin-wght-normal\.\w+\.woff2$/),
     light: asset("search.json", JSON.stringify(light)),
+    cards: asset(
+      "cards.json",
+      JSON.stringify(
+        Object.fromEntries(
+          pages.map((p): [string, SavedCard] => {
+            const cover = p.cover.startsWith("https:") ? `${p.cover}?auto=format&fit=crop&q=70&w=320` : (covers[p.cover]?.[0].src ?? p.cover);
+            return [`${p.book}/${p.slug}`, { title: p.title, from: `Wiki, ${BOOKS.find((b) => b.slug === p.book)!.label}`, icon: p.icon, minutes: p.minutes, cover }];
+          }),
+        ),
+      ),
+    ),
     full: asset("search-text.json", JSON.stringify(full)),
     // the site's own icon is 160 KB; a tab shows it at 32 pixels at most
     icon: asset("icon.png", await sharp(join(HERE, "../../src/app/icon.png")).resize(64).png({ palette: true }).toBuffer()),

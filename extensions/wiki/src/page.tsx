@@ -1,3 +1,4 @@
+import { convexConfigured } from "@nl/lib/config";
 import { anchor, BASE, bookBySlug, IMAGE, pageHref } from "./books";
 import { pagesOf, textOf, type WikiPage as Page } from "./data";
 import { Document } from "./document";
@@ -67,7 +68,22 @@ export function WikiPage({ page: p }: { page: Page }) {
               </span>
               {p.title}
             </h1>
-            <p className="paper__meta">{p.minutes} min read</p>
+            <div className="paper__meta">
+              <span>{p.minutes} min read</span>
+              {convexConfigured && (
+                <>
+                  <button type="button" className="save" aria-pressed="false" data-wiki-save={`${p.book}/${p.slug}`} data-acct-signin="">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2-6.5 4.2v-16a1 1 0 0 1 1-1Z" />
+                    </svg>
+                    <span>Save</span>
+                  </button>
+                  <a className="save__go" href="/newsletter/profile">
+                    See it in your profile
+                  </a>
+                </>
+              )}
+            </div>
             <details className="contents">
               <summary>On this page</summary>
               {contents}

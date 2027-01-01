@@ -2251,6 +2251,17 @@ body.nl > main {
 .profile-item {
   position: relative;
 }
+/* a wiki page without a photo */
+.row .cover--icon {
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+}
+.empty .empty__go {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
 .profile-item .row {
   padding-right: 6.5rem;
 }

@@ -77,6 +77,14 @@ export default defineSchema({
     .index("by_user_and_post", ["userId", "postId"])
     .index("by_post", ["postId"]),
 
+  // Wiki pages a reader saved: the page's address, like system-design/redis.
+  wikiSaves: defineTable({
+    userId: v.id("users"),
+    path: v.string(),
+  })
+    .index("by_user", ["userId"])
+    .index("by_user_and_path", ["userId", "path"]),
+
   // Email subscribers, with double opt-in.
   subscribers: defineTable({
     email: v.string(),

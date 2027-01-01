@@ -12,7 +12,7 @@ const ROOT = join(HERE, "../..");
 const BUILT = join(ROOT, ".next/server/app");
 const KB = 1024;
 // compressed, with some room above what they are today
-const LIMITS = { page: 16 * KB, book: 45 * KB, style: 9 * KB, script: 6 * KB, account: 120 * KB, light: 60 * KB, full: 190 * KB };
+const LIMITS = { page: 16 * KB, book: 45 * KB, style: 9 * KB, script: 6 * KB, account: 120 * KB, light: 60 * KB, full: 190 * KB, cards: 45 * KB };
 
 const pages = JSON.parse(readFileSync(join(HERE, "generated/pages.json"), "utf8")) as WikiPage[];
 const assets = JSON.parse(readFileSync(join(HERE, "generated/assets.json"), "utf8")) as Assets;
@@ -39,7 +39,7 @@ const sizes = pages.map((p) => check(`wiki/${p.book}/${p.slug}`, LIMITS.page, re
 for (const book of new Set(pages.map((p) => p.book))) check(`wiki/${book}`, LIMITS.book);
 check("wiki", LIMITS.page);
 check("wiki/search", LIMITS.page);
-for (const name of ["style", "script", "account", "light", "full"] as const) {
+for (const name of ["style", "script", "account", "light", "full", "cards"] as const) {
   const size = brotliCompressSync(readFileSync(join(ROOT, "public", assets[name]))).length;
   if (size > LIMITS[name]) problems.push(`${assets[name]} is ${(size / KB).toFixed(1)} KB, over its ${LIMITS[name] / KB} KB limit`);
 }

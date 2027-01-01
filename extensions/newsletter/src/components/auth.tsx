@@ -85,7 +85,7 @@ function Account() {
             Signed in as <strong>{me.name}</strong>
             {me.email && <div>{me.email}</div>}
           </div>
-          <Link href={`${BASE}/profile`}>Saved posts</Link>
+          <Link href={`${BASE}/profile`}>Your profile</Link>
           {me.isAdmin && <Link href={`${BASE}/admin`}>Write and manage</Link>}
           <button type="button" onClick={() => void signOut()}>
             Sign out

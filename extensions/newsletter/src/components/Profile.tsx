@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import type { FunctionReturnType } from "convex/server";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState } from "react";
 import { api } from "@nl-convex/_generated/api";
+import type { SavedCard } from "@wiki/data";
 import { BASE, convexConfigured, href } from "../lib/config";
 import { formatDate, timeAgo } from "../lib/format";
 import { SignInButton } from "./auth";
@@ -16,7 +17,8 @@ type Data = NonNullable<FunctionReturnType<typeof api.bookmarks.profile>>;
 type Card = Data["liked"][number];
 type Tab = "saved" | "liked" | "comments";
 
-export function Profile() {
+/** wikiCards: the address of the wiki's titles and covers. */
+export function Profile({ wikiCards }: { wikiCards: string }) {
   if (!convexConfigured) {
     return (
       <div className="notice">
@@ -25,13 +27,14 @@ export function Profile() {
       </div>
     );
   }
-  return <Signed />;
+  return <Signed wikiCards={wikiCards} />;
 }
 
-function Signed() {
+function Signed({ wikiCards }: { wikiCards: string }) {
   const { isLoading, isAuthenticated } = useConvexAuth();
   const data = useQuery(api.bookmarks.profile, isAuthenticated ? {} : "skip");
-  if (isLoading || (isAuthenticated && data === undefined)) {
+  const wiki = useWikiSaves(wikiCards, isAuthenticated);
+  if (isLoading || (isAuthenticated && (data === undefined || wiki === undefined))) {
     return (
       <div role="status" aria-label="Loading your profile">
         <div className="profile__head">
@@ -45,23 +48,46 @@ function Signed() {
       </div>
     );
   }
-  if (!isAuthenticated || !data) {
+  if (!isAuthenticated || !data || !wiki) {
     return (
       <div className="notice">
         <h1>Your profile</h1>
-        <p>Sign in with Google to see the posts you saved, the ones you liked and your comments.</p>
+        <p>Sign in with Google to see the posts and wiki pages you saved, what you liked and your comments.</p>
         <p>
           <SignInButton label="Sign in with Google" className="btn btn--primary" />
         </p>
       </div>
     );
   }
-  return <Page data={data} />;
+  return <Page data={data} wiki={wiki} />;
 }
 
-function Page({ data }: { data: Data }) {
+type WikiSaved = SavedCard & { path: string; savedAt: number };
+
+/** The reader's saved wiki pages; undefined while they load. Convex only knows
+ *  their addresses, so the rest comes from the wiki's own file. */
+function useWikiSaves(url: string, signedIn: boolean): WikiSaved[] | undefined {
+  const saves = useQuery(api.wikiSaves.list, signedIn ? {} : "skip");
+  const [cards, setCards] = useState<Record<string, SavedCard>>();
+  const needed = !!saves?.length;
+  useEffect(() => {
+    if (!needed) return;
+    let on = true;
+    fetch(url)
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
+      .catch(() => ({})) // the rest of the profile still works
+      .then((all) => on && setCards(all));
+    return () => {
+      on = false;
+    };
+  }, [url, needed]);
+  if (!saves || (needed && !cards)) return undefined;
+  return saves.flatMap((s) => (cards?.[s.path] ? [{ ...cards[s.path], ...s }] : []));
+}
+
+function Page({ data, wiki }: { data: Data; wiki: WikiSaved[] }) {
   const [tab, setTab] = useState<Tab>("saved");
-  const counts: Record<Tab, number> = { saved: data.saved.length, liked: data.liked.length, comments: data.comments.length };
+  const counts: Record<Tab, number> = { saved: data.saved.length + wiki.length, liked: data.liked.length, comments: data.comments.length };
   const label: Record<Tab, string> = { saved: "Saved", liked: "Liked", comments: "Comments" };
   return (
     <>
@@ -93,7 +119,7 @@ function Page({ data }: { data: Data }) {
       </div>
 
       <div id="profile-panel" role="tabpanel" aria-labelledby={`ptab-${tab}`}>
-        {tab === "saved" && <Saved cards={data.saved} />}
+        {tab === "saved" && <Saved posts={data.saved} wiki={wiki} />}
         {tab === "liked" &&
           (data.liked.length ? (
             <CardList cards={data.liked} />
@@ -106,15 +132,20 @@ function Page({ data }: { data: Data }) {
   );
 }
 
-function Empty({ title, text }: { title: string; text: string }) {
+function Empty({ title, text, wiki = false }: { title: string; text: string; wiki?: boolean }) {
   return (
     <div className="empty">
       <h2>{title}</h2>
       <p>{text}</p>
-      <p>
+      <p className="empty__go">
         <Link className="btn" href={BASE}>
           Browse the newsletter
         </Link>
+        {wiki && (
+          <a className="btn" href="/wiki">
+            Browse the wiki
+          </a>
+        )}
       </p>
     </div>
   );
@@ -126,50 +157,80 @@ function meta(card: Card) {
     .join(", ");
 }
 
-function CardList({ cards, action }: { cards: Card[]; action?: (card: Card) => ReactNode }) {
+function PostRow({ card: c }: { card: Card }) {
+  return (
+    <Link className="row" href={href(c.path)}>
+      <Cover url={c.coverUrl} title={c.title} />
+      <span className="row__text">
+        {(c.topic || c.kind === "series") && <span className="meta">{c.kind === "series" ? "Series" : c.topic}</span>}
+        <span className="row__title">{c.title}</span>
+        <span className="meta">{meta(c)}</span>
+      </span>
+    </Link>
+  );
+}
+
+function WikiRow({ page }: { page: WikiSaved }) {
+  const plain = page.cover.startsWith("#");
+  return (
+    // the wiki is a document of its own, so this is a plain link
+    <a className="row" href={`/wiki/${page.path}`}>
+      {plain ? (
+        <span className="cover cover--icon" style={{ background: page.cover }} aria-hidden="true">
+          {page.icon}
+        </span>
+      ) : (
+        <Cover url={page.cover} title={page.title} />
+      )}
+      <span className="row__text">
+        <span className="meta">{page.from}</span>
+        <span className="row__title">{page.title}</span>
+        <span className="meta">{page.minutes} min read</span>
+      </span>
+    </a>
+  );
+}
+
+function CardList({ cards }: { cards: Card[] }) {
   return (
     <ul className="profile-list">
       {cards.map((c) => (
         <li key={c.id} className="profile-item">
-          <Link className="row" href={href(c.path)}>
-            <Cover url={c.coverUrl} title={c.title} />
-            <span className="row__text">
-              {(c.topic || c.kind === "series") && (
-                <span className="meta">{c.kind === "series" ? "Series" : c.topic}</span>
-              )}
-              <span className="row__title">{c.title}</span>
-              <span className="meta">{meta(c)}</span>
-            </span>
-          </Link>
-          {action?.(c)}
+          <PostRow card={c} />
         </li>
       ))}
     </ul>
   );
 }
 
-function Saved({ cards }: { cards: Data["saved"] }) {
-  const toggle = useMutation(api.bookmarks.toggle).withOptimisticUpdate((store, { postId }) => {
+// Posts and wiki pages in one list, the latest saved first.
+function Saved({ posts, wiki }: { posts: Data["saved"]; wiki: WikiSaved[] }) {
+  const removePost = useMutation(api.bookmarks.toggle).withOptimisticUpdate((store, { postId }) => {
     const page = store.getQuery(api.bookmarks.profile, {});
     if (page) store.setQuery(api.bookmarks.profile, {}, { ...page, saved: page.saved.filter((c) => c.id !== postId) });
   });
-  if (cards.length === 0) {
-    return <Empty title="Nothing saved yet" text="Use Save on any post to keep it here for later." />;
+  const setWiki = useMutation(api.wikiSaves.set).withOptimisticUpdate((store, { path }) => {
+    const list = store.getQuery(api.wikiSaves.list, {});
+    if (list) store.setQuery(api.wikiSaves.list, {}, list.filter((s) => s.path !== path));
+  });
+  if (posts.length + wiki.length === 0) {
+    return <Empty wiki title="Nothing saved yet" text="Use Save on any post or wiki page to keep it here for later." />;
   }
+  const items = [
+    ...posts.map((c) => ({ key: c.id as string, title: c.title, savedAt: c.savedAt ?? 0, row: <PostRow card={c} />, remove: () => removePost({ postId: c.id }) })),
+    ...wiki.map((p) => ({ key: p.path, title: p.title, savedAt: p.savedAt, row: <WikiRow page={p} />, remove: () => setWiki({ path: p.path, saved: false }) })),
+  ].sort((a, b) => b.savedAt - a.savedAt);
   return (
-    <CardList
-      cards={cards}
-      action={(c) => (
-        <button
-          type="button"
-          className="btn btn--small btn--ghost profile-item__action"
-          aria-label={`Remove ${c.title} from saved`}
-          onClick={() => void toggle({ postId: c.id })}
-        >
-          Remove
-        </button>
-      )}
-    />
+    <ul className="profile-list">
+      {items.map((i) => (
+        <li key={i.key} className="profile-item">
+          {i.row}
+          <button type="button" className="btn btn--small btn--ghost profile-item__action" aria-label={`Remove ${i.title} from saved`} onClick={() => void i.remove()}>
+            Remove
+          </button>
+        </li>
+      ))}
+    </ul>
   );
 }
 

@@ -18,7 +18,7 @@ export function watchAccount(load: (signIn: boolean) => Promise<void>): () => vo
       // offline, say: back to the plain buttons, which can be pressed again
       opened = false;
       delete page.dataset.acct;
-      document.querySelectorAll("[data-acct-signin]").forEach((b) => label(b as HTMLButtonElement, "Sign in", false));
+      document.querySelectorAll<HTMLButtonElement>("[data-acct-signin]:disabled").forEach((b) => label(b, b.dataset.was ?? "", false));
     });
   };
   const label = (button: HTMLButtonElement, text: string, busy: boolean) => {
@@ -29,6 +29,7 @@ export function watchAccount(load: (signIn: boolean) => Promise<void>): () => vo
   const onClick = (e: MouseEvent) => {
     const button = (e.target as Element).closest?.<HTMLButtonElement>("[data-acct-signin]");
     if (!button) return;
+    button.dataset.was = button.querySelector("span")?.textContent ?? "";
     label(button, "Opening…", true);
     open(true);
   };

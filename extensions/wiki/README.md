@@ -47,6 +47,9 @@ So does a page that has grown past the limits at the top of `check.ts`.
 - **Sign in** is a plain button. The newsletter's account menu (React and
   Convex, `client/account.tsx`) is fetched only for a reader who is signed in or
   presses it, so other visitors never reach Convex from here.
+- **Save** puts a page on the reader's profile (`/newsletter/profile`). Convex
+  keeps only its address, in `wikiSaves`; the profile takes the title and cover
+  from `cards.json`, made by the build. Renaming a page's slug drops its saves.
 
 Covers come from Unsplash's own addresses. The public-domain ones that Notion
 offers (NASA, museum and USDA pictures) are in `content/covers`; the build makes
